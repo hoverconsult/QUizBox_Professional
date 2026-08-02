@@ -1,0 +1,84 @@
+{
+  "contract_id": "QB-CONTENT-CONTRACT-001",
+  "status": "PROPOSED_FOR_MAPPING_TO_EXISTING_PLATFORM",
+  "principle": "Content-only integration. No new frontend, LMS, authentication, payment system, or database architecture.",
+  "resources": {
+    "track_manifest": {
+      "path": "TRACK_DISCOVERY_MANIFEST.json",
+      "visibility": "PUBLIC"
+    },
+    "track_identity": {
+      "path": "TRACK_IDENTITY.json",
+      "visibility": "PUBLIC"
+    },
+    "course_catalogue": {
+      "path": "COURSE_CATALOGUE.json",
+      "visibility": "PUBLIC"
+    },
+    "role_bundles": {
+      "path": "ROLE_BUNDLES.json",
+      "visibility": "PUBLIC"
+    },
+    "learning_path": {
+      "path": "LEARNING_PATH.json",
+      "visibility": "PUBLIC"
+    },
+    "competency_framework": {
+      "path": "COMPETENCY_FRAMEWORK.json",
+      "visibility": "PUBLIC"
+    },
+    "course_manifest": {
+      "pattern": "{level}/{course_id}/course_manifest.json",
+      "visibility": "ACCESS_CONTROLLED"
+    },
+    "modules": {
+      "pattern": "{level}/{course_id}/modules.json",
+      "visibility": "ACCESS_CONTROLLED"
+    },
+    "lesson": {
+      "pattern": "{level}/{course_id}/modules/{module_dir}/{lesson_file}",
+      "visibility": "ACCESS_CONTROLLED"
+    },
+    "module_prompt_lab": {
+      "pattern": "{level}/{course_id}/modules/{module_dir}/prompt-lab.json",
+      "visibility": "ACCESS_CONTROLLED"
+    },
+    "assessment_public": {
+      "pattern": "{level}/{course_id}/assessment_public.json",
+      "visibility": "ACCESS_CONTROLLED"
+    },
+    "assessment_private": {
+      "pattern": "{level}/{course_id}/answer_keys/assessment_private.json",
+      "visibility": "SERVER_ONLY"
+    },
+    "master_private_banks": {
+      "pattern": "libraries/answer_keys/*.json",
+      "visibility": "SERVER_ONLY"
+    }
+  },
+  "access_logic": {
+    "FOUNDATION": {
+      "access_type": "FREE",
+      "entitlement_required": false
+    },
+    "INTERMEDIATE": {
+      "access_type": "PREMIUM",
+      "entitlement_required": true
+    },
+    "SENIOR": {
+      "access_type": "PREMIUM",
+      "entitlement_required": true
+    }
+  },
+  "payment_resolution": {
+    "rule": "Course content stores access_type and product_id only. Checkout destinations are resolved by the existing QuizBox Payment Link Registry.",
+    "hardcoded_price_allowed": false
+  },
+  "security_rules": [
+    "Never expose answer_keys paths through learner content endpoints.",
+    "Validate assessment responses server-side against private keys.",
+    "Do not infer premium entitlement from client-side state alone.",
+    "Return only authorized course content for premium courses.",
+    "Keep confidential training scenarios synthetic or anonymized."
+  ]
+}

@@ -1,0 +1,478 @@
+{
+  "course_id": "BSG-INT-205",
+  "modules": [
+    {
+      "module_id": "BSG-INT-205-M01",
+      "module_title": "Controlled Governance Records",
+      "module_description": "Develops capability in Controlled Governance Records.",
+      "learning_objectives": [
+        "Apply Controlled Governance Records safely and professionally",
+        "Evaluate AI-supported outputs",
+        "Identify verification and escalation requirements"
+      ],
+      "competencies": [],
+      "source_references": {
+        "course_id": "BSG-INT-205",
+        "source_chapter": [
+          "10-statutory-records-compliance-and-governance-reporting-prompts.md",
+          "12-confidentiality-ethics-and-professional-growth-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Statutory Records",
+          "Compliance",
+          "Governance Reporting",
+          "Ethics and Professional Practice"
+        ],
+        "source_prompt_id": [
+          "P006",
+          "P009",
+          "P017",
+          "P019",
+          "P126",
+          "P127",
+          "P128",
+          "P129",
+          "P133",
+          "P139",
+          "P140",
+          "P141",
+          "P144",
+          "P146",
+          "P147",
+          "P149",
+          "P150",
+          "P181",
+          "P183",
+          "P184",
+          "P227",
+          "P228",
+          "P229"
+        ]
+      },
+      "lessons": [
+        {
+          "lesson_id": "BSG-INT-205-M01-L01",
+          "lesson_title": "Governance Record Classification",
+          "file": "modules/module-01/lesson-01.md"
+        }
+      ],
+      "prompt_lab": "modules/module-01/prompt-lab.json",
+      "assessment": "modules/module-01/assessment_public.json"
+    },
+    {
+      "module_id": "BSG-INT-205-M02",
+      "module_title": "Register and Record Maintenance",
+      "module_description": "Develops capability in Register and Record Maintenance.",
+      "learning_objectives": [
+        "Apply Register and Record Maintenance safely and professionally",
+        "Evaluate AI-supported outputs",
+        "Identify verification and escalation requirements"
+      ],
+      "competencies": [],
+      "source_references": {
+        "course_id": "BSG-INT-205",
+        "source_chapter": [
+          "10-statutory-records-compliance-and-governance-reporting-prompts.md",
+          "12-confidentiality-ethics-and-professional-growth-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Statutory Records",
+          "Compliance",
+          "Governance Reporting",
+          "Ethics and Professional Practice"
+        ],
+        "source_prompt_id": [
+          "P006",
+          "P009",
+          "P017",
+          "P019",
+          "P126",
+          "P127",
+          "P128",
+          "P129",
+          "P133",
+          "P139",
+          "P140",
+          "P141",
+          "P144",
+          "P146",
+          "P147",
+          "P149",
+          "P150",
+          "P181",
+          "P183",
+          "P184",
+          "P227",
+          "P228",
+          "P229"
+        ]
+      },
+      "lessons": [
+        {
+          "lesson_id": "BSG-INT-205-M02-L01",
+          "lesson_title": "Completeness, Consistency and Verification",
+          "file": "modules/module-02/lesson-01.md"
+        }
+      ],
+      "prompt_lab": "modules/module-02/prompt-lab.json",
+      "assessment": "modules/module-02/assessment_public.json"
+    },
+    {
+      "module_id": "BSG-INT-205-M03",
+      "module_title": "Compliance Deadline Support",
+      "module_description": "Develops capability in Compliance Deadline Support.",
+      "learning_objectives": [
+        "Apply Compliance Deadline Support safely and professionally",
+        "Evaluate AI-supported outputs",
+        "Identify verification and escalation requirements"
+      ],
+      "competencies": [],
+      "source_references": {
+        "course_id": "BSG-INT-205",
+        "source_chapter": [
+          "10-statutory-records-compliance-and-governance-reporting-prompts.md",
+          "12-confidentiality-ethics-and-professional-growth-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Statutory Records",
+          "Compliance",
+          "Governance Reporting",
+          "Ethics and Professional Practice"
+        ],
+        "source_prompt_id": [
+          "P006",
+          "P009",
+          "P017",
+          "P019",
+          "P126",
+          "P127",
+          "P128",
+          "P129",
+          "P133",
+          "P139",
+          "P140",
+          "P141",
+          "P144",
+          "P146",
+          "P147",
+          "P149",
+          "P150",
+          "P181",
+          "P183",
+          "P184",
+          "P227",
+          "P228",
+          "P229"
+        ]
+      },
+      "lessons": [
+        {
+          "lesson_id": "BSG-INT-205-M03-L01",
+          "lesson_title": "Tracking Verified Obligations",
+          "file": "modules/module-03/lesson-01.md"
+        }
+      ],
+      "prompt_lab": "modules/module-03/prompt-lab.json",
+      "assessment": "modules/module-03/assessment_public.json"
+    },
+    {
+      "module_id": "BSG-INT-205-M04",
+      "module_title": "Governance Evidence Tracking",
+      "module_description": "Develops capability in Governance Evidence Tracking.",
+      "learning_objectives": [
+        "Apply Governance Evidence Tracking safely and professionally",
+        "Evaluate AI-supported outputs",
+        "Identify verification and escalation requirements"
+      ],
+      "competencies": [],
+      "source_references": {
+        "course_id": "BSG-INT-205",
+        "source_chapter": [
+          "10-statutory-records-compliance-and-governance-reporting-prompts.md",
+          "12-confidentiality-ethics-and-professional-growth-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Statutory Records",
+          "Compliance",
+          "Governance Reporting",
+          "Ethics and Professional Practice"
+        ],
+        "source_prompt_id": [
+          "P006",
+          "P009",
+          "P017",
+          "P019",
+          "P126",
+          "P127",
+          "P128",
+          "P129",
+          "P133",
+          "P139",
+          "P140",
+          "P141",
+          "P144",
+          "P146",
+          "P147",
+          "P149",
+          "P150",
+          "P181",
+          "P183",
+          "P184",
+          "P227",
+          "P228",
+          "P229"
+        ]
+      },
+      "lessons": [
+        {
+          "lesson_id": "BSG-INT-205-M04-L01",
+          "lesson_title": "Evidence Readiness and Record Location",
+          "file": "modules/module-04/lesson-01.md"
+        }
+      ],
+      "prompt_lab": "modules/module-04/prompt-lab.json",
+      "assessment": "modules/module-04/assessment_public.json"
+    },
+    {
+      "module_id": "BSG-INT-205-M05",
+      "module_title": "Conflict and Governance Risk Awareness",
+      "module_description": "Develops capability in Conflict and Governance Risk Awareness.",
+      "learning_objectives": [
+        "Apply Conflict and Governance Risk Awareness safely and professionally",
+        "Evaluate AI-supported outputs",
+        "Identify verification and escalation requirements"
+      ],
+      "competencies": [],
+      "source_references": {
+        "course_id": "BSG-INT-205",
+        "source_chapter": [
+          "10-statutory-records-compliance-and-governance-reporting-prompts.md",
+          "12-confidentiality-ethics-and-professional-growth-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Statutory Records",
+          "Compliance",
+          "Governance Reporting",
+          "Ethics and Professional Practice"
+        ],
+        "source_prompt_id": [
+          "P006",
+          "P009",
+          "P017",
+          "P019",
+          "P126",
+          "P127",
+          "P128",
+          "P129",
+          "P133",
+          "P139",
+          "P140",
+          "P141",
+          "P144",
+          "P146",
+          "P147",
+          "P149",
+          "P150",
+          "P181",
+          "P183",
+          "P184",
+          "P227",
+          "P228",
+          "P229"
+        ]
+      },
+      "lessons": [
+        {
+          "lesson_id": "BSG-INT-205-M05-L01",
+          "lesson_title": "Administrative Issue, Verification and Escalation",
+          "file": "modules/module-05/lesson-01.md"
+        }
+      ],
+      "prompt_lab": "modules/module-05/prompt-lab.json",
+      "assessment": "modules/module-05/assessment_public.json"
+    },
+    {
+      "module_id": "BSG-INT-205-M06",
+      "module_title": "Governance Document Review",
+      "module_description": "Develops capability in Governance Document Review.",
+      "learning_objectives": [
+        "Apply Governance Document Review safely and professionally",
+        "Evaluate AI-supported outputs",
+        "Identify verification and escalation requirements"
+      ],
+      "competencies": [],
+      "source_references": {
+        "course_id": "BSG-INT-205",
+        "source_chapter": [
+          "10-statutory-records-compliance-and-governance-reporting-prompts.md",
+          "12-confidentiality-ethics-and-professional-growth-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Statutory Records",
+          "Compliance",
+          "Governance Reporting",
+          "Ethics and Professional Practice"
+        ],
+        "source_prompt_id": [
+          "P006",
+          "P009",
+          "P017",
+          "P019",
+          "P126",
+          "P127",
+          "P128",
+          "P129",
+          "P133",
+          "P139",
+          "P140",
+          "P141",
+          "P144",
+          "P146",
+          "P147",
+          "P149",
+          "P150",
+          "P181",
+          "P183",
+          "P184",
+          "P227",
+          "P228",
+          "P229"
+        ]
+      },
+      "lessons": [
+        {
+          "lesson_id": "BSG-INT-205-M06-L01",
+          "lesson_title": "Structured Review Without Unsupported Legal Conclusions",
+          "file": "modules/module-06/lesson-01.md"
+        }
+      ],
+      "prompt_lab": "modules/module-06/prompt-lab.json",
+      "assessment": "modules/module-06/assessment_public.json"
+    },
+    {
+      "module_id": "BSG-INT-205-M07",
+      "module_title": "Compliance Records Prompt Chain",
+      "module_description": "Develops capability in Compliance Records Prompt Chain.",
+      "learning_objectives": [
+        "Apply Compliance Records Prompt Chain safely and professionally",
+        "Evaluate AI-supported outputs",
+        "Identify verification and escalation requirements"
+      ],
+      "competencies": [],
+      "source_references": {
+        "course_id": "BSG-INT-205",
+        "source_chapter": [
+          "10-statutory-records-compliance-and-governance-reporting-prompts.md",
+          "12-confidentiality-ethics-and-professional-growth-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Statutory Records",
+          "Compliance",
+          "Governance Reporting",
+          "Ethics and Professional Practice"
+        ],
+        "source_prompt_id": [
+          "P006",
+          "P009",
+          "P017",
+          "P019",
+          "P126",
+          "P127",
+          "P128",
+          "P129",
+          "P133",
+          "P139",
+          "P140",
+          "P141",
+          "P144",
+          "P146",
+          "P147",
+          "P149",
+          "P150",
+          "P181",
+          "P183",
+          "P184",
+          "P227",
+          "P228",
+          "P229"
+        ]
+      },
+      "lessons": [
+        {
+          "lesson_id": "BSG-INT-205-M07-L01",
+          "lesson_title": "Verified Requirement to Evidence Workflow",
+          "file": "modules/module-07/lesson-01.md"
+        }
+      ],
+      "prompt_lab": "modules/module-07/prompt-lab.json",
+      "assessment": "modules/module-07/assessment_public.json"
+    },
+    {
+      "module_id": "BSG-INT-205-M08",
+      "module_title": "Intermediate Integrated Assessment",
+      "module_description": "Develops capability in Intermediate Integrated Assessment.",
+      "learning_objectives": [
+        "Apply Intermediate Integrated Assessment safely and professionally",
+        "Evaluate AI-supported outputs",
+        "Identify verification and escalation requirements"
+      ],
+      "competencies": [],
+      "source_references": {
+        "course_id": "BSG-INT-205",
+        "source_chapter": [
+          "10-statutory-records-compliance-and-governance-reporting-prompts.md",
+          "12-confidentiality-ethics-and-professional-growth-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Statutory Records",
+          "Compliance",
+          "Governance Reporting",
+          "Ethics and Professional Practice"
+        ],
+        "source_prompt_id": [
+          "P006",
+          "P009",
+          "P017",
+          "P019",
+          "P126",
+          "P127",
+          "P128",
+          "P129",
+          "P133",
+          "P139",
+          "P140",
+          "P141",
+          "P144",
+          "P146",
+          "P147",
+          "P149",
+          "P150",
+          "P181",
+          "P183",
+          "P184",
+          "P227",
+          "P228",
+          "P229"
+        ]
+      },
+      "lessons": [
+        {
+          "lesson_id": "BSG-INT-205-M08-L01",
+          "lesson_title": "Northstar Governance Operations Simulation",
+          "file": "modules/module-08/lesson-01.md"
+        }
+      ],
+      "prompt_lab": "modules/module-08/prompt-lab.json",
+      "assessment": "modules/module-08/assessment_public.json"
+    }
+  ],
+  "status": "PRODUCTION_CONTENT_EMITTED"
+}

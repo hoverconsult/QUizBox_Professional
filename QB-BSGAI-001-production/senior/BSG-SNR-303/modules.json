@@ -1,0 +1,398 @@
+{
+  "course_id": "BSG-SNR-303",
+  "modules": [
+    {
+      "module_id": "BSG-SNR-303-M01",
+      "module_title": "Assessing Secretariat AI Readiness",
+      "module_description": "Develops capability in Assessing Secretariat AI Readiness.",
+      "learning_objectives": [
+        "Apply Assessing Secretariat AI Readiness safely and professionally",
+        "Evaluate AI-supported outputs",
+        "Identify verification and escalation requirements"
+      ],
+      "competencies": [],
+      "source_references": {
+        "course_id": "BSG-SNR-303",
+        "source_chapter": [
+          "12-confidentiality-ethics-and-professional-growth-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md",
+          "15-sample-outputs-and-secretariat-review-checklists.md",
+          "16-30-day-board-secretariat-ai-adoption-plan.md"
+        ],
+        "source_section": [
+          "Professional Growth",
+          "Workflow Prompt Chains",
+          "30-Day Board Secretariat AI Adoption Plan"
+        ],
+        "source_prompt_id": [
+          "P177",
+          "P191",
+          "P192",
+          "P193",
+          "P194",
+          "P195",
+          "P196",
+          "P197",
+          "P200",
+          "CHAIN-01",
+          "CHAIN-02",
+          "CHAIN-03",
+          "CHAIN-04"
+        ]
+      },
+      "lessons": [
+        {
+          "lesson_id": "BSG-SNR-303-M01-L01",
+          "lesson_title": "Workflow, Capability and Control Readiness",
+          "file": "modules/module-01/lesson-01.md"
+        }
+      ],
+      "prompt_lab": "modules/module-01/prompt-lab.json",
+      "assessment": "modules/module-01/assessment_public.json"
+    },
+    {
+      "module_id": "BSG-SNR-303-M02",
+      "module_title": "Selecting Approved AI Use Cases",
+      "module_description": "Develops capability in Selecting Approved AI Use Cases.",
+      "learning_objectives": [
+        "Apply Selecting Approved AI Use Cases safely and professionally",
+        "Evaluate AI-supported outputs",
+        "Identify verification and escalation requirements"
+      ],
+      "competencies": [],
+      "source_references": {
+        "course_id": "BSG-SNR-303",
+        "source_chapter": [
+          "12-confidentiality-ethics-and-professional-growth-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md",
+          "15-sample-outputs-and-secretariat-review-checklists.md",
+          "16-30-day-board-secretariat-ai-adoption-plan.md"
+        ],
+        "source_section": [
+          "Professional Growth",
+          "Workflow Prompt Chains",
+          "30-Day Board Secretariat AI Adoption Plan"
+        ],
+        "source_prompt_id": [
+          "P177",
+          "P191",
+          "P192",
+          "P193",
+          "P194",
+          "P195",
+          "P196",
+          "P197",
+          "P200",
+          "CHAIN-01",
+          "CHAIN-02",
+          "CHAIN-03",
+          "CHAIN-04"
+        ]
+      },
+      "lessons": [
+        {
+          "lesson_id": "BSG-SNR-303-M02-L01",
+          "lesson_title": "Prioritizing Value Against Governance Risk",
+          "file": "modules/module-02/lesson-01.md"
+        }
+      ],
+      "prompt_lab": "modules/module-02/prompt-lab.json",
+      "assessment": "modules/module-02/assessment_public.json"
+    },
+    {
+      "module_id": "BSG-SNR-303-M03",
+      "module_title": "Designing Secretariat AI Standards",
+      "module_description": "Develops capability in Designing Secretariat AI Standards.",
+      "learning_objectives": [
+        "Apply Designing Secretariat AI Standards safely and professionally",
+        "Evaluate AI-supported outputs",
+        "Identify verification and escalation requirements"
+      ],
+      "competencies": [],
+      "source_references": {
+        "course_id": "BSG-SNR-303",
+        "source_chapter": [
+          "12-confidentiality-ethics-and-professional-growth-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md",
+          "15-sample-outputs-and-secretariat-review-checklists.md",
+          "16-30-day-board-secretariat-ai-adoption-plan.md"
+        ],
+        "source_section": [
+          "Professional Growth",
+          "Workflow Prompt Chains",
+          "30-Day Board Secretariat AI Adoption Plan"
+        ],
+        "source_prompt_id": [
+          "P177",
+          "P191",
+          "P192",
+          "P193",
+          "P194",
+          "P195",
+          "P196",
+          "P197",
+          "P200",
+          "CHAIN-01",
+          "CHAIN-02",
+          "CHAIN-03",
+          "CHAIN-04"
+        ]
+      },
+      "lessons": [
+        {
+          "lesson_id": "BSG-SNR-303-M03-L01",
+          "lesson_title": "Operational Rules for Controlled AI Use",
+          "file": "modules/module-03/lesson-01.md"
+        }
+      ],
+      "prompt_lab": "modules/module-03/prompt-lab.json",
+      "assessment": "modules/module-03/assessment_public.json"
+    },
+    {
+      "module_id": "BSG-SNR-303-M04",
+      "module_title": "Quality and Review Control Architecture",
+      "module_description": "Develops capability in Quality and Review Control Architecture.",
+      "learning_objectives": [
+        "Apply Quality and Review Control Architecture safely and professionally",
+        "Evaluate AI-supported outputs",
+        "Identify verification and escalation requirements"
+      ],
+      "competencies": [],
+      "source_references": {
+        "course_id": "BSG-SNR-303",
+        "source_chapter": [
+          "12-confidentiality-ethics-and-professional-growth-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md",
+          "15-sample-outputs-and-secretariat-review-checklists.md",
+          "16-30-day-board-secretariat-ai-adoption-plan.md"
+        ],
+        "source_section": [
+          "Professional Growth",
+          "Workflow Prompt Chains",
+          "30-Day Board Secretariat AI Adoption Plan"
+        ],
+        "source_prompt_id": [
+          "P177",
+          "P191",
+          "P192",
+          "P193",
+          "P194",
+          "P195",
+          "P196",
+          "P197",
+          "P200",
+          "CHAIN-01",
+          "CHAIN-02",
+          "CHAIN-03",
+          "CHAIN-04"
+        ]
+      },
+      "lessons": [
+        {
+          "lesson_id": "BSG-SNR-303-M04-L01",
+          "lesson_title": "Tiered Review and Authorization Controls",
+          "file": "modules/module-04/lesson-01.md"
+        }
+      ],
+      "prompt_lab": "modules/module-04/prompt-lab.json",
+      "assessment": "modules/module-04/assessment_public.json"
+    },
+    {
+      "module_id": "BSG-SNR-303-M05",
+      "module_title": "Phased AI Adoption",
+      "module_description": "Develops capability in Phased AI Adoption.",
+      "learning_objectives": [
+        "Apply Phased AI Adoption safely and professionally",
+        "Evaluate AI-supported outputs",
+        "Identify verification and escalation requirements"
+      ],
+      "competencies": [],
+      "source_references": {
+        "course_id": "BSG-SNR-303",
+        "source_chapter": [
+          "12-confidentiality-ethics-and-professional-growth-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md",
+          "15-sample-outputs-and-secretariat-review-checklists.md",
+          "16-30-day-board-secretariat-ai-adoption-plan.md"
+        ],
+        "source_section": [
+          "Professional Growth",
+          "Workflow Prompt Chains",
+          "30-Day Board Secretariat AI Adoption Plan"
+        ],
+        "source_prompt_id": [
+          "P177",
+          "P191",
+          "P192",
+          "P193",
+          "P194",
+          "P195",
+          "P196",
+          "P197",
+          "P200",
+          "CHAIN-01",
+          "CHAIN-02",
+          "CHAIN-03",
+          "CHAIN-04"
+        ]
+      },
+      "lessons": [
+        {
+          "lesson_id": "BSG-SNR-303-M05-L01",
+          "lesson_title": "Designing a 30-Day Adoption Architecture",
+          "file": "modules/module-05/lesson-01.md"
+        }
+      ],
+      "prompt_lab": "modules/module-05/prompt-lab.json",
+      "assessment": "modules/module-05/assessment_public.json"
+    },
+    {
+      "module_id": "BSG-SNR-303-M06",
+      "module_title": "Measuring Workflow Improvement",
+      "module_description": "Develops capability in Measuring Workflow Improvement.",
+      "learning_objectives": [
+        "Apply Measuring Workflow Improvement safely and professionally",
+        "Evaluate AI-supported outputs",
+        "Identify verification and escalation requirements"
+      ],
+      "competencies": [],
+      "source_references": {
+        "course_id": "BSG-SNR-303",
+        "source_chapter": [
+          "12-confidentiality-ethics-and-professional-growth-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md",
+          "15-sample-outputs-and-secretariat-review-checklists.md",
+          "16-30-day-board-secretariat-ai-adoption-plan.md"
+        ],
+        "source_section": [
+          "Professional Growth",
+          "Workflow Prompt Chains",
+          "30-Day Board Secretariat AI Adoption Plan"
+        ],
+        "source_prompt_id": [
+          "P177",
+          "P191",
+          "P192",
+          "P193",
+          "P194",
+          "P195",
+          "P196",
+          "P197",
+          "P200",
+          "CHAIN-01",
+          "CHAIN-02",
+          "CHAIN-03",
+          "CHAIN-04"
+        ]
+      },
+      "lessons": [
+        {
+          "lesson_id": "BSG-SNR-303-M06-L01",
+          "lesson_title": "Operational Measures Beyond Prompt Volume",
+          "file": "modules/module-06/lesson-01.md"
+        }
+      ],
+      "prompt_lab": "modules/module-06/prompt-lab.json",
+      "assessment": "modules/module-06/assessment_public.json"
+    },
+    {
+      "module_id": "BSG-SNR-303-M07",
+      "module_title": "Continuous Improvement and Professional Growth",
+      "module_description": "Develops capability in Continuous Improvement and Professional Growth.",
+      "learning_objectives": [
+        "Apply Continuous Improvement and Professional Growth safely and professionally",
+        "Evaluate AI-supported outputs",
+        "Identify verification and escalation requirements"
+      ],
+      "competencies": [],
+      "source_references": {
+        "course_id": "BSG-SNR-303",
+        "source_chapter": [
+          "12-confidentiality-ethics-and-professional-growth-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md",
+          "15-sample-outputs-and-secretariat-review-checklists.md",
+          "16-30-day-board-secretariat-ai-adoption-plan.md"
+        ],
+        "source_section": [
+          "Professional Growth",
+          "Workflow Prompt Chains",
+          "30-Day Board Secretariat AI Adoption Plan"
+        ],
+        "source_prompt_id": [
+          "P177",
+          "P191",
+          "P192",
+          "P193",
+          "P194",
+          "P195",
+          "P196",
+          "P197",
+          "P200",
+          "CHAIN-01",
+          "CHAIN-02",
+          "CHAIN-03",
+          "CHAIN-04"
+        ]
+      },
+      "lessons": [
+        {
+          "lesson_id": "BSG-SNR-303-M07-L01",
+          "lesson_title": "Use, Review, Learn, Standardize and Improve",
+          "file": "modules/module-07/lesson-01.md"
+        }
+      ],
+      "prompt_lab": "modules/module-07/prompt-lab.json",
+      "assessment": "modules/module-07/assessment_public.json"
+    },
+    {
+      "module_id": "BSG-SNR-303-M08",
+      "module_title": "Senior Capstone",
+      "module_description": "Develops capability in Senior Capstone.",
+      "learning_objectives": [
+        "Apply Senior Capstone safely and professionally",
+        "Evaluate AI-supported outputs",
+        "Identify verification and escalation requirements"
+      ],
+      "competencies": [],
+      "source_references": {
+        "course_id": "BSG-SNR-303",
+        "source_chapter": [
+          "12-confidentiality-ethics-and-professional-growth-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md",
+          "15-sample-outputs-and-secretariat-review-checklists.md",
+          "16-30-day-board-secretariat-ai-adoption-plan.md"
+        ],
+        "source_section": [
+          "Professional Growth",
+          "Workflow Prompt Chains",
+          "30-Day Board Secretariat AI Adoption Plan"
+        ],
+        "source_prompt_id": [
+          "P177",
+          "P191",
+          "P192",
+          "P193",
+          "P194",
+          "P195",
+          "P196",
+          "P197",
+          "P200",
+          "CHAIN-01",
+          "CHAIN-02",
+          "CHAIN-03",
+          "CHAIN-04"
+        ]
+      },
+      "lessons": [
+        {
+          "lesson_id": "BSG-SNR-303-M08-L01",
+          "lesson_title": "Design an AI-Supported Board Secretariat Operating System",
+          "file": "modules/module-08/lesson-01.md"
+        }
+      ],
+      "prompt_lab": "modules/module-08/prompt-lab.json",
+      "assessment": "modules/module-08/assessment_public.json"
+    }
+  ],
+  "status": "PRODUCTION_CONTENT_EMITTED"
+}

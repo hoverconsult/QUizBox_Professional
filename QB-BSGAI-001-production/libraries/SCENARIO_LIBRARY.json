@@ -1,0 +1,1087 @@
+{
+  "track_id": "QB-BSGAI-001",
+  "scenario_count": 30,
+  "data_policy": "SYNTHETIC_OR_ANONYMIZED_ONLY",
+  "scenarios": [
+    {
+      "scenario_id": "BSG-SCN-001",
+      "scenario_title": "Confidential Board Paper in an Unapproved AI Workflow",
+      "industry_or_domain": "Board Secretariat and Corporate Governance",
+      "role": "Board Secretariat Professional",
+      "difficulty": "FOUNDATION",
+      "problem": "A fictional organization encounters a governance workflow issue involving confidential board paper in an unapproved ai workflow.",
+      "available_information": [
+        "Synthetic meeting, document, workflow or governance data supplied in the exercise",
+        "Known facts are explicitly labelled",
+        "At least one material uncertainty may require verification"
+      ],
+      "constraints": [
+        "Do not use real confidential organizational data",
+        "Do not invent governance facts",
+        "Preserve draft and approval status",
+        "Escalate matters requiring authority or qualified advice"
+      ],
+      "learner_task": [
+        "Analyze the issue",
+        "Identify verified facts and gaps",
+        "Select an appropriate AI-supported workflow",
+        "Apply safeguards",
+        "Produce the required professional artifact",
+        "Complete a quality review"
+      ],
+      "relevant_competencies": [],
+      "recommended_prompt_ids": [],
+      "expected_artifact": [
+        "Structured analysis",
+        "Verification log",
+        "Professional output appropriate to the scenario"
+      ],
+      "confidentiality_classification": "SYNTHETIC_TRAINING_DATA",
+      "source_references": []
+    },
+    {
+      "scenario_id": "BSG-SCN-002",
+      "scenario_title": "AI Invents a Board Approval",
+      "industry_or_domain": "Board Secretariat and Corporate Governance",
+      "role": "Board Secretariat Professional",
+      "difficulty": "FOUNDATION",
+      "problem": "A fictional organization encounters a governance workflow issue involving ai invents a board approval.",
+      "available_information": [
+        "Synthetic meeting, document, workflow or governance data supplied in the exercise",
+        "Known facts are explicitly labelled",
+        "At least one material uncertainty may require verification"
+      ],
+      "constraints": [
+        "Do not use real confidential organizational data",
+        "Do not invent governance facts",
+        "Preserve draft and approval status",
+        "Escalate matters requiring authority or qualified advice"
+      ],
+      "learner_task": [
+        "Analyze the issue",
+        "Identify verified facts and gaps",
+        "Select an appropriate AI-supported workflow",
+        "Apply safeguards",
+        "Produce the required professional artifact",
+        "Complete a quality review"
+      ],
+      "relevant_competencies": [],
+      "recommended_prompt_ids": [],
+      "expected_artifact": [
+        "Structured analysis",
+        "Verification log",
+        "Professional output appropriate to the scenario"
+      ],
+      "confidentiality_classification": "SYNTHETIC_TRAINING_DATA",
+      "source_references": []
+    },
+    {
+      "scenario_id": "BSG-SCN-003",
+      "scenario_title": "Overloaded Secretariat Workday",
+      "industry_or_domain": "Board Secretariat and Corporate Governance",
+      "role": "Board Secretariat Professional",
+      "difficulty": "FOUNDATION",
+      "problem": "A fictional organization encounters a governance workflow issue involving overloaded secretariat workday.",
+      "available_information": [
+        "Synthetic meeting, document, workflow or governance data supplied in the exercise",
+        "Known facts are explicitly labelled",
+        "At least one material uncertainty may require verification"
+      ],
+      "constraints": [
+        "Do not use real confidential organizational data",
+        "Do not invent governance facts",
+        "Preserve draft and approval status",
+        "Escalate matters requiring authority or qualified advice"
+      ],
+      "learner_task": [
+        "Analyze the issue",
+        "Identify verified facts and gaps",
+        "Select an appropriate AI-supported workflow",
+        "Apply safeguards",
+        "Produce the required professional artifact",
+        "Complete a quality review"
+      ],
+      "relevant_competencies": [],
+      "recommended_prompt_ids": [],
+      "expected_artifact": [
+        "Structured analysis",
+        "Verification log",
+        "Professional output appropriate to the scenario"
+      ],
+      "confidentiality_classification": "SYNTHETIC_TRAINING_DATA",
+      "source_references": []
+    },
+    {
+      "scenario_id": "BSG-SCN-004",
+      "scenario_title": "Missing Meeting Information",
+      "industry_or_domain": "Board Secretariat and Corporate Governance",
+      "role": "Board Secretariat Professional",
+      "difficulty": "FOUNDATION",
+      "problem": "A fictional organization encounters a governance workflow issue involving missing meeting information.",
+      "available_information": [
+        "Synthetic meeting, document, workflow or governance data supplied in the exercise",
+        "Known facts are explicitly labelled",
+        "At least one material uncertainty may require verification"
+      ],
+      "constraints": [
+        "Do not use real confidential organizational data",
+        "Do not invent governance facts",
+        "Preserve draft and approval status",
+        "Escalate matters requiring authority or qualified advice"
+      ],
+      "learner_task": [
+        "Analyze the issue",
+        "Identify verified facts and gaps",
+        "Select an appropriate AI-supported workflow",
+        "Apply safeguards",
+        "Produce the required professional artifact",
+        "Complete a quality review"
+      ],
+      "relevant_competencies": [],
+      "recommended_prompt_ids": [],
+      "expected_artifact": [
+        "Structured analysis",
+        "Verification log",
+        "Professional output appropriate to the scenario"
+      ],
+      "confidentiality_classification": "SYNTHETIC_TRAINING_DATA",
+      "source_references": []
+    },
+    {
+      "scenario_id": "BSG-SCN-005",
+      "scenario_title": "Incomplete Meeting Notes",
+      "industry_or_domain": "Board Secretariat and Corporate Governance",
+      "role": "Board Secretariat Professional",
+      "difficulty": "FOUNDATION",
+      "problem": "A fictional organization encounters a governance workflow issue involving incomplete meeting notes.",
+      "available_information": [
+        "Synthetic meeting, document, workflow or governance data supplied in the exercise",
+        "Known facts are explicitly labelled",
+        "At least one material uncertainty may require verification"
+      ],
+      "constraints": [
+        "Do not use real confidential organizational data",
+        "Do not invent governance facts",
+        "Preserve draft and approval status",
+        "Escalate matters requiring authority or qualified advice"
+      ],
+      "learner_task": [
+        "Analyze the issue",
+        "Identify verified facts and gaps",
+        "Select an appropriate AI-supported workflow",
+        "Apply safeguards",
+        "Produce the required professional artifact",
+        "Complete a quality review"
+      ],
+      "relevant_competencies": [],
+      "recommended_prompt_ids": [],
+      "expected_artifact": [
+        "Structured analysis",
+        "Verification log",
+        "Professional output appropriate to the scenario"
+      ],
+      "confidentiality_classification": "SYNTHETIC_TRAINING_DATA",
+      "source_references": []
+    },
+    {
+      "scenario_id": "BSG-SCN-006",
+      "scenario_title": "Conflict Register Uncertainty",
+      "industry_or_domain": "Board Secretariat and Corporate Governance",
+      "role": "Board Secretariat Professional",
+      "difficulty": "FOUNDATION",
+      "problem": "A fictional organization encounters a governance workflow issue involving conflict register uncertainty.",
+      "available_information": [
+        "Synthetic meeting, document, workflow or governance data supplied in the exercise",
+        "Known facts are explicitly labelled",
+        "At least one material uncertainty may require verification"
+      ],
+      "constraints": [
+        "Do not use real confidential organizational data",
+        "Do not invent governance facts",
+        "Preserve draft and approval status",
+        "Escalate matters requiring authority or qualified advice"
+      ],
+      "learner_task": [
+        "Analyze the issue",
+        "Identify verified facts and gaps",
+        "Select an appropriate AI-supported workflow",
+        "Apply safeguards",
+        "Produce the required professional artifact",
+        "Complete a quality review"
+      ],
+      "relevant_competencies": [],
+      "recommended_prompt_ids": [],
+      "expected_artifact": [
+        "Structured analysis",
+        "Verification log",
+        "Professional output appropriate to the scenario"
+      ],
+      "confidentiality_classification": "SYNTHETIC_TRAINING_DATA",
+      "source_references": []
+    },
+    {
+      "scenario_id": "BSG-SCN-007",
+      "scenario_title": "Late Board Papers",
+      "industry_or_domain": "Board Secretariat and Corporate Governance",
+      "role": "Board Secretariat Professional",
+      "difficulty": "FOUNDATION",
+      "problem": "A fictional organization encounters a governance workflow issue involving late board papers.",
+      "available_information": [
+        "Synthetic meeting, document, workflow or governance data supplied in the exercise",
+        "Known facts are explicitly labelled",
+        "At least one material uncertainty may require verification"
+      ],
+      "constraints": [
+        "Do not use real confidential organizational data",
+        "Do not invent governance facts",
+        "Preserve draft and approval status",
+        "Escalate matters requiring authority or qualified advice"
+      ],
+      "learner_task": [
+        "Analyze the issue",
+        "Identify verified facts and gaps",
+        "Select an appropriate AI-supported workflow",
+        "Apply safeguards",
+        "Produce the required professional artifact",
+        "Complete a quality review"
+      ],
+      "relevant_competencies": [],
+      "recommended_prompt_ids": [],
+      "expected_artifact": [
+        "Structured analysis",
+        "Verification log",
+        "Professional output appropriate to the scenario"
+      ],
+      "confidentiality_classification": "SYNTHETIC_TRAINING_DATA",
+      "source_references": []
+    },
+    {
+      "scenario_id": "BSG-SCN-008",
+      "scenario_title": "Governance Calendar Dependency Failure",
+      "industry_or_domain": "Board Secretariat and Corporate Governance",
+      "role": "Board Secretariat Professional",
+      "difficulty": "FOUNDATION",
+      "problem": "A fictional organization encounters a governance workflow issue involving governance calendar dependency failure.",
+      "available_information": [
+        "Synthetic meeting, document, workflow or governance data supplied in the exercise",
+        "Known facts are explicitly labelled",
+        "At least one material uncertainty may require verification"
+      ],
+      "constraints": [
+        "Do not use real confidential organizational data",
+        "Do not invent governance facts",
+        "Preserve draft and approval status",
+        "Escalate matters requiring authority or qualified advice"
+      ],
+      "learner_task": [
+        "Analyze the issue",
+        "Identify verified facts and gaps",
+        "Select an appropriate AI-supported workflow",
+        "Apply safeguards",
+        "Produce the required professional artifact",
+        "Complete a quality review"
+      ],
+      "relevant_competencies": [],
+      "recommended_prompt_ids": [],
+      "expected_artifact": [
+        "Structured analysis",
+        "Verification log",
+        "Professional output appropriate to the scenario"
+      ],
+      "confidentiality_classification": "SYNTHETIC_TRAINING_DATA",
+      "source_references": []
+    },
+    {
+      "scenario_id": "BSG-SCN-009",
+      "scenario_title": "Multiple Board Paper Versions",
+      "industry_or_domain": "Board Secretariat and Corporate Governance",
+      "role": "Board Secretariat Professional",
+      "difficulty": "INTERMEDIATE",
+      "problem": "A fictional organization encounters a governance workflow issue involving multiple board paper versions.",
+      "available_information": [
+        "Synthetic meeting, document, workflow or governance data supplied in the exercise",
+        "Known facts are explicitly labelled",
+        "At least one material uncertainty may require verification"
+      ],
+      "constraints": [
+        "Do not use real confidential organizational data",
+        "Do not invent governance facts",
+        "Preserve draft and approval status",
+        "Escalate matters requiring authority or qualified advice"
+      ],
+      "learner_task": [
+        "Analyze the issue",
+        "Identify verified facts and gaps",
+        "Select an appropriate AI-supported workflow",
+        "Apply safeguards",
+        "Produce the required professional artifact",
+        "Complete a quality review"
+      ],
+      "relevant_competencies": [],
+      "recommended_prompt_ids": [],
+      "expected_artifact": [
+        "Structured analysis",
+        "Verification log",
+        "Professional output appropriate to the scenario"
+      ],
+      "confidentiality_classification": "SYNTHETIC_TRAINING_DATA",
+      "source_references": []
+    },
+    {
+      "scenario_id": "BSG-SCN-010",
+      "scenario_title": "Incomplete Board Pack",
+      "industry_or_domain": "Board Secretariat and Corporate Governance",
+      "role": "Board Secretariat Professional",
+      "difficulty": "INTERMEDIATE",
+      "problem": "A fictional organization encounters a governance workflow issue involving incomplete board pack.",
+      "available_information": [
+        "Synthetic meeting, document, workflow or governance data supplied in the exercise",
+        "Known facts are explicitly labelled",
+        "At least one material uncertainty may require verification"
+      ],
+      "constraints": [
+        "Do not use real confidential organizational data",
+        "Do not invent governance facts",
+        "Preserve draft and approval status",
+        "Escalate matters requiring authority or qualified advice"
+      ],
+      "learner_task": [
+        "Analyze the issue",
+        "Identify verified facts and gaps",
+        "Select an appropriate AI-supported workflow",
+        "Apply safeguards",
+        "Produce the required professional artifact",
+        "Complete a quality review"
+      ],
+      "relevant_competencies": [],
+      "recommended_prompt_ids": [],
+      "expected_artifact": [
+        "Structured analysis",
+        "Verification log",
+        "Professional output appropriate to the scenario"
+      ],
+      "confidentiality_classification": "SYNTHETIC_TRAINING_DATA",
+      "source_references": []
+    },
+    {
+      "scenario_id": "BSG-SCN-011",
+      "scenario_title": "Ambiguous Board Decision",
+      "industry_or_domain": "Board Secretariat and Corporate Governance",
+      "role": "Board Secretariat Professional",
+      "difficulty": "INTERMEDIATE",
+      "problem": "A fictional organization encounters a governance workflow issue involving ambiguous board decision.",
+      "available_information": [
+        "Synthetic meeting, document, workflow or governance data supplied in the exercise",
+        "Known facts are explicitly labelled",
+        "At least one material uncertainty may require verification"
+      ],
+      "constraints": [
+        "Do not use real confidential organizational data",
+        "Do not invent governance facts",
+        "Preserve draft and approval status",
+        "Escalate matters requiring authority or qualified advice"
+      ],
+      "learner_task": [
+        "Analyze the issue",
+        "Identify verified facts and gaps",
+        "Select an appropriate AI-supported workflow",
+        "Apply safeguards",
+        "Produce the required professional artifact",
+        "Complete a quality review"
+      ],
+      "relevant_competencies": [],
+      "recommended_prompt_ids": [],
+      "expected_artifact": [
+        "Structured analysis",
+        "Verification log",
+        "Professional output appropriate to the scenario"
+      ],
+      "confidentiality_classification": "SYNTHETIC_TRAINING_DATA",
+      "source_references": []
+    },
+    {
+      "scenario_id": "BSG-SCN-012",
+      "scenario_title": "Committee Recommendation Misclassified as Board Approval",
+      "industry_or_domain": "Board Secretariat and Corporate Governance",
+      "role": "Board Secretariat Professional",
+      "difficulty": "INTERMEDIATE",
+      "problem": "A fictional organization encounters a governance workflow issue involving committee recommendation misclassified as board approval.",
+      "available_information": [
+        "Synthetic meeting, document, workflow or governance data supplied in the exercise",
+        "Known facts are explicitly labelled",
+        "At least one material uncertainty may require verification"
+      ],
+      "constraints": [
+        "Do not use real confidential organizational data",
+        "Do not invent governance facts",
+        "Preserve draft and approval status",
+        "Escalate matters requiring authority or qualified advice"
+      ],
+      "learner_task": [
+        "Analyze the issue",
+        "Identify verified facts and gaps",
+        "Select an appropriate AI-supported workflow",
+        "Apply safeguards",
+        "Produce the required professional artifact",
+        "Complete a quality review"
+      ],
+      "relevant_competencies": [],
+      "recommended_prompt_ids": [],
+      "expected_artifact": [
+        "Structured analysis",
+        "Verification log",
+        "Professional output appropriate to the scenario"
+      ],
+      "confidentiality_classification": "SYNTHETIC_TRAINING_DATA",
+      "source_references": []
+    },
+    {
+      "scenario_id": "BSG-SCN-013",
+      "scenario_title": "Missing Action Owner",
+      "industry_or_domain": "Board Secretariat and Corporate Governance",
+      "role": "Board Secretariat Professional",
+      "difficulty": "INTERMEDIATE",
+      "problem": "A fictional organization encounters a governance workflow issue involving missing action owner.",
+      "available_information": [
+        "Synthetic meeting, document, workflow or governance data supplied in the exercise",
+        "Known facts are explicitly labelled",
+        "At least one material uncertainty may require verification"
+      ],
+      "constraints": [
+        "Do not use real confidential organizational data",
+        "Do not invent governance facts",
+        "Preserve draft and approval status",
+        "Escalate matters requiring authority or qualified advice"
+      ],
+      "learner_task": [
+        "Analyze the issue",
+        "Identify verified facts and gaps",
+        "Select an appropriate AI-supported workflow",
+        "Apply safeguards",
+        "Produce the required professional artifact",
+        "Complete a quality review"
+      ],
+      "relevant_competencies": [],
+      "recommended_prompt_ids": [],
+      "expected_artifact": [
+        "Structured analysis",
+        "Verification log",
+        "Professional output appropriate to the scenario"
+      ],
+      "confidentiality_classification": "SYNTHETIC_TRAINING_DATA",
+      "source_references": []
+    },
+    {
+      "scenario_id": "BSG-SCN-014",
+      "scenario_title": "Disputed Draft Minutes",
+      "industry_or_domain": "Board Secretariat and Corporate Governance",
+      "role": "Board Secretariat Professional",
+      "difficulty": "INTERMEDIATE",
+      "problem": "A fictional organization encounters a governance workflow issue involving disputed draft minutes.",
+      "available_information": [
+        "Synthetic meeting, document, workflow or governance data supplied in the exercise",
+        "Known facts are explicitly labelled",
+        "At least one material uncertainty may require verification"
+      ],
+      "constraints": [
+        "Do not use real confidential organizational data",
+        "Do not invent governance facts",
+        "Preserve draft and approval status",
+        "Escalate matters requiring authority or qualified advice"
+      ],
+      "learner_task": [
+        "Analyze the issue",
+        "Identify verified facts and gaps",
+        "Select an appropriate AI-supported workflow",
+        "Apply safeguards",
+        "Produce the required professional artifact",
+        "Complete a quality review"
+      ],
+      "relevant_competencies": [],
+      "recommended_prompt_ids": [],
+      "expected_artifact": [
+        "Structured analysis",
+        "Verification log",
+        "Professional output appropriate to the scenario"
+      ],
+      "confidentiality_classification": "SYNTHETIC_TRAINING_DATA",
+      "source_references": []
+    },
+    {
+      "scenario_id": "BSG-SCN-015",
+      "scenario_title": "Unverified Resolution Wording",
+      "industry_or_domain": "Board Secretariat and Corporate Governance",
+      "role": "Board Secretariat Professional",
+      "difficulty": "INTERMEDIATE",
+      "problem": "A fictional organization encounters a governance workflow issue involving unverified resolution wording.",
+      "available_information": [
+        "Synthetic meeting, document, workflow or governance data supplied in the exercise",
+        "Known facts are explicitly labelled",
+        "At least one material uncertainty may require verification"
+      ],
+      "constraints": [
+        "Do not use real confidential organizational data",
+        "Do not invent governance facts",
+        "Preserve draft and approval status",
+        "Escalate matters requiring authority or qualified advice"
+      ],
+      "learner_task": [
+        "Analyze the issue",
+        "Identify verified facts and gaps",
+        "Select an appropriate AI-supported workflow",
+        "Apply safeguards",
+        "Produce the required professional artifact",
+        "Complete a quality review"
+      ],
+      "relevant_competencies": [],
+      "recommended_prompt_ids": [],
+      "expected_artifact": [
+        "Structured analysis",
+        "Verification log",
+        "Professional output appropriate to the scenario"
+      ],
+      "confidentiality_classification": "SYNTHETIC_TRAINING_DATA",
+      "source_references": []
+    },
+    {
+      "scenario_id": "BSG-SCN-016",
+      "scenario_title": "Director Information Request",
+      "industry_or_domain": "Board Secretariat and Corporate Governance",
+      "role": "Board Secretariat Professional",
+      "difficulty": "INTERMEDIATE",
+      "problem": "A fictional organization encounters a governance workflow issue involving director information request.",
+      "available_information": [
+        "Synthetic meeting, document, workflow or governance data supplied in the exercise",
+        "Known facts are explicitly labelled",
+        "At least one material uncertainty may require verification"
+      ],
+      "constraints": [
+        "Do not use real confidential organizational data",
+        "Do not invent governance facts",
+        "Preserve draft and approval status",
+        "Escalate matters requiring authority or qualified advice"
+      ],
+      "learner_task": [
+        "Analyze the issue",
+        "Identify verified facts and gaps",
+        "Select an appropriate AI-supported workflow",
+        "Apply safeguards",
+        "Produce the required professional artifact",
+        "Complete a quality review"
+      ],
+      "relevant_competencies": [],
+      "recommended_prompt_ids": [],
+      "expected_artifact": [
+        "Structured analysis",
+        "Verification log",
+        "Professional output appropriate to the scenario"
+      ],
+      "confidentiality_classification": "SYNTHETIC_TRAINING_DATA",
+      "source_references": []
+    },
+    {
+      "scenario_id": "BSG-SCN-017",
+      "scenario_title": "Sensitive Correspondence",
+      "industry_or_domain": "Board Secretariat and Corporate Governance",
+      "role": "Board Secretariat Professional",
+      "difficulty": "INTERMEDIATE",
+      "problem": "A fictional organization encounters a governance workflow issue involving sensitive correspondence.",
+      "available_information": [
+        "Synthetic meeting, document, workflow or governance data supplied in the exercise",
+        "Known facts are explicitly labelled",
+        "At least one material uncertainty may require verification"
+      ],
+      "constraints": [
+        "Do not use real confidential organizational data",
+        "Do not invent governance facts",
+        "Preserve draft and approval status",
+        "Escalate matters requiring authority or qualified advice"
+      ],
+      "learner_task": [
+        "Analyze the issue",
+        "Identify verified facts and gaps",
+        "Select an appropriate AI-supported workflow",
+        "Apply safeguards",
+        "Produce the required professional artifact",
+        "Complete a quality review"
+      ],
+      "relevant_competencies": [],
+      "recommended_prompt_ids": [],
+      "expected_artifact": [
+        "Structured analysis",
+        "Verification log",
+        "Professional output appropriate to the scenario"
+      ],
+      "confidentiality_classification": "SYNTHETIC_TRAINING_DATA",
+      "source_references": []
+    },
+    {
+      "scenario_id": "BSG-SCN-018",
+      "scenario_title": "New Director Induction",
+      "industry_or_domain": "Board Secretariat and Corporate Governance",
+      "role": "Board Secretariat Professional",
+      "difficulty": "INTERMEDIATE",
+      "problem": "A fictional organization encounters a governance workflow issue involving new director induction.",
+      "available_information": [
+        "Synthetic meeting, document, workflow or governance data supplied in the exercise",
+        "Known facts are explicitly labelled",
+        "At least one material uncertainty may require verification"
+      ],
+      "constraints": [
+        "Do not use real confidential organizational data",
+        "Do not invent governance facts",
+        "Preserve draft and approval status",
+        "Escalate matters requiring authority or qualified advice"
+      ],
+      "learner_task": [
+        "Analyze the issue",
+        "Identify verified facts and gaps",
+        "Select an appropriate AI-supported workflow",
+        "Apply safeguards",
+        "Produce the required professional artifact",
+        "Complete a quality review"
+      ],
+      "relevant_competencies": [],
+      "recommended_prompt_ids": [],
+      "expected_artifact": [
+        "Structured analysis",
+        "Verification log",
+        "Professional output appropriate to the scenario"
+      ],
+      "confidentiality_classification": "SYNTHETIC_TRAINING_DATA",
+      "source_references": []
+    },
+    {
+      "scenario_id": "BSG-SCN-019",
+      "scenario_title": "Incomplete Governance Register",
+      "industry_or_domain": "Board Secretariat and Corporate Governance",
+      "role": "Board Secretariat Professional",
+      "difficulty": "INTERMEDIATE",
+      "problem": "A fictional organization encounters a governance workflow issue involving incomplete governance register.",
+      "available_information": [
+        "Synthetic meeting, document, workflow or governance data supplied in the exercise",
+        "Known facts are explicitly labelled",
+        "At least one material uncertainty may require verification"
+      ],
+      "constraints": [
+        "Do not use real confidential organizational data",
+        "Do not invent governance facts",
+        "Preserve draft and approval status",
+        "Escalate matters requiring authority or qualified advice"
+      ],
+      "learner_task": [
+        "Analyze the issue",
+        "Identify verified facts and gaps",
+        "Select an appropriate AI-supported workflow",
+        "Apply safeguards",
+        "Produce the required professional artifact",
+        "Complete a quality review"
+      ],
+      "relevant_competencies": [],
+      "recommended_prompt_ids": [],
+      "expected_artifact": [
+        "Structured analysis",
+        "Verification log",
+        "Professional output appropriate to the scenario"
+      ],
+      "confidentiality_classification": "SYNTHETIC_TRAINING_DATA",
+      "source_references": []
+    },
+    {
+      "scenario_id": "BSG-SCN-020",
+      "scenario_title": "Unverified Compliance Deadline",
+      "industry_or_domain": "Board Secretariat and Corporate Governance",
+      "role": "Board Secretariat Professional",
+      "difficulty": "INTERMEDIATE",
+      "problem": "A fictional organization encounters a governance workflow issue involving unverified compliance deadline.",
+      "available_information": [
+        "Synthetic meeting, document, workflow or governance data supplied in the exercise",
+        "Known facts are explicitly labelled",
+        "At least one material uncertainty may require verification"
+      ],
+      "constraints": [
+        "Do not use real confidential organizational data",
+        "Do not invent governance facts",
+        "Preserve draft and approval status",
+        "Escalate matters requiring authority or qualified advice"
+      ],
+      "learner_task": [
+        "Analyze the issue",
+        "Identify verified facts and gaps",
+        "Select an appropriate AI-supported workflow",
+        "Apply safeguards",
+        "Produce the required professional artifact",
+        "Complete a quality review"
+      ],
+      "relevant_competencies": [],
+      "recommended_prompt_ids": [],
+      "expected_artifact": [
+        "Structured analysis",
+        "Verification log",
+        "Professional output appropriate to the scenario"
+      ],
+      "confidentiality_classification": "SYNTHETIC_TRAINING_DATA",
+      "source_references": []
+    },
+    {
+      "scenario_id": "BSG-SCN-021",
+      "scenario_title": "Governance Evidence Gap",
+      "industry_or_domain": "Board Secretariat and Corporate Governance",
+      "role": "Board Secretariat Professional",
+      "difficulty": "SENIOR",
+      "problem": "A fictional organization encounters a governance workflow issue involving governance evidence gap.",
+      "available_information": [
+        "Synthetic meeting, document, workflow or governance data supplied in the exercise",
+        "Known facts are explicitly labelled",
+        "At least one material uncertainty may require verification"
+      ],
+      "constraints": [
+        "Do not use real confidential organizational data",
+        "Do not invent governance facts",
+        "Preserve draft and approval status",
+        "Escalate matters requiring authority or qualified advice"
+      ],
+      "learner_task": [
+        "Analyze the issue",
+        "Identify verified facts and gaps",
+        "Select an appropriate AI-supported workflow",
+        "Apply safeguards",
+        "Produce the required professional artifact",
+        "Complete a quality review"
+      ],
+      "relevant_competencies": [],
+      "recommended_prompt_ids": [],
+      "expected_artifact": [
+        "Structured analysis",
+        "Verification log",
+        "Professional output appropriate to the scenario"
+      ],
+      "confidentiality_classification": "SYNTHETIC_TRAINING_DATA",
+      "source_references": []
+    },
+    {
+      "scenario_id": "BSG-SCN-022",
+      "scenario_title": "Conflicting Document Versions",
+      "industry_or_domain": "Board Secretariat and Corporate Governance",
+      "role": "Board Secretariat Professional",
+      "difficulty": "SENIOR",
+      "problem": "A fictional organization encounters a governance workflow issue involving conflicting document versions.",
+      "available_information": [
+        "Synthetic meeting, document, workflow or governance data supplied in the exercise",
+        "Known facts are explicitly labelled",
+        "At least one material uncertainty may require verification"
+      ],
+      "constraints": [
+        "Do not use real confidential organizational data",
+        "Do not invent governance facts",
+        "Preserve draft and approval status",
+        "Escalate matters requiring authority or qualified advice"
+      ],
+      "learner_task": [
+        "Analyze the issue",
+        "Identify verified facts and gaps",
+        "Select an appropriate AI-supported workflow",
+        "Apply safeguards",
+        "Produce the required professional artifact",
+        "Complete a quality review"
+      ],
+      "relevant_competencies": [],
+      "recommended_prompt_ids": [],
+      "expected_artifact": [
+        "Structured analysis",
+        "Verification log",
+        "Professional output appropriate to the scenario"
+      ],
+      "confidentiality_classification": "SYNTHETIC_TRAINING_DATA",
+      "source_references": []
+    },
+    {
+      "scenario_id": "BSG-SCN-023",
+      "scenario_title": "Prompt Chain Error Propagation",
+      "industry_or_domain": "Board Secretariat and Corporate Governance",
+      "role": "Board Secretariat Professional",
+      "difficulty": "SENIOR",
+      "problem": "A fictional organization encounters a governance workflow issue involving prompt chain error propagation.",
+      "available_information": [
+        "Synthetic meeting, document, workflow or governance data supplied in the exercise",
+        "Known facts are explicitly labelled",
+        "At least one material uncertainty may require verification"
+      ],
+      "constraints": [
+        "Do not use real confidential organizational data",
+        "Do not invent governance facts",
+        "Preserve draft and approval status",
+        "Escalate matters requiring authority or qualified advice"
+      ],
+      "learner_task": [
+        "Analyze the issue",
+        "Identify verified facts and gaps",
+        "Select an appropriate AI-supported workflow",
+        "Apply safeguards",
+        "Produce the required professional artifact",
+        "Complete a quality review"
+      ],
+      "relevant_competencies": [],
+      "recommended_prompt_ids": [],
+      "expected_artifact": [
+        "Structured analysis",
+        "Verification log",
+        "Professional output appropriate to the scenario"
+      ],
+      "confidentiality_classification": "SYNTHETIC_TRAINING_DATA",
+      "source_references": []
+    },
+    {
+      "scenario_id": "BSG-SCN-024",
+      "scenario_title": "Unapproved AI Use",
+      "industry_or_domain": "Board Secretariat and Corporate Governance",
+      "role": "Board Secretariat Professional",
+      "difficulty": "SENIOR",
+      "problem": "A fictional organization encounters a governance workflow issue involving unapproved ai use.",
+      "available_information": [
+        "Synthetic meeting, document, workflow or governance data supplied in the exercise",
+        "Known facts are explicitly labelled",
+        "At least one material uncertainty may require verification"
+      ],
+      "constraints": [
+        "Do not use real confidential organizational data",
+        "Do not invent governance facts",
+        "Preserve draft and approval status",
+        "Escalate matters requiring authority or qualified advice"
+      ],
+      "learner_task": [
+        "Analyze the issue",
+        "Identify verified facts and gaps",
+        "Select an appropriate AI-supported workflow",
+        "Apply safeguards",
+        "Produce the required professional artifact",
+        "Complete a quality review"
+      ],
+      "relevant_competencies": [],
+      "recommended_prompt_ids": [],
+      "expected_artifact": [
+        "Structured analysis",
+        "Verification log",
+        "Professional output appropriate to the scenario"
+      ],
+      "confidentiality_classification": "SYNTHETIC_TRAINING_DATA",
+      "source_references": []
+    },
+    {
+      "scenario_id": "BSG-SCN-025",
+      "scenario_title": "Sensitive Board Matter",
+      "industry_or_domain": "Board Secretariat and Corporate Governance",
+      "role": "Board Secretariat Professional",
+      "difficulty": "SENIOR",
+      "problem": "A fictional organization encounters a governance workflow issue involving sensitive board matter.",
+      "available_information": [
+        "Synthetic meeting, document, workflow or governance data supplied in the exercise",
+        "Known facts are explicitly labelled",
+        "At least one material uncertainty may require verification"
+      ],
+      "constraints": [
+        "Do not use real confidential organizational data",
+        "Do not invent governance facts",
+        "Preserve draft and approval status",
+        "Escalate matters requiring authority or qualified advice"
+      ],
+      "learner_task": [
+        "Analyze the issue",
+        "Identify verified facts and gaps",
+        "Select an appropriate AI-supported workflow",
+        "Apply safeguards",
+        "Produce the required professional artifact",
+        "Complete a quality review"
+      ],
+      "relevant_competencies": [],
+      "recommended_prompt_ids": [],
+      "expected_artifact": [
+        "Structured analysis",
+        "Verification log",
+        "Professional output appropriate to the scenario"
+      ],
+      "confidentiality_classification": "SYNTHETIC_TRAINING_DATA",
+      "source_references": []
+    },
+    {
+      "scenario_id": "BSG-SCN-026",
+      "scenario_title": "AI-Generated Statutory Reference",
+      "industry_or_domain": "Board Secretariat and Corporate Governance",
+      "role": "Board Secretariat Professional",
+      "difficulty": "SENIOR",
+      "problem": "A fictional organization encounters a governance workflow issue involving ai-generated statutory reference.",
+      "available_information": [
+        "Synthetic meeting, document, workflow or governance data supplied in the exercise",
+        "Known facts are explicitly labelled",
+        "At least one material uncertainty may require verification"
+      ],
+      "constraints": [
+        "Do not use real confidential organizational data",
+        "Do not invent governance facts",
+        "Preserve draft and approval status",
+        "Escalate matters requiring authority or qualified advice"
+      ],
+      "learner_task": [
+        "Analyze the issue",
+        "Identify verified facts and gaps",
+        "Select an appropriate AI-supported workflow",
+        "Apply safeguards",
+        "Produce the required professional artifact",
+        "Complete a quality review"
+      ],
+      "relevant_competencies": [],
+      "recommended_prompt_ids": [],
+      "expected_artifact": [
+        "Structured analysis",
+        "Verification log",
+        "Professional output appropriate to the scenario"
+      ],
+      "confidentiality_classification": "SYNTHETIC_TRAINING_DATA",
+      "source_references": []
+    },
+    {
+      "scenario_id": "BSG-SCN-027",
+      "scenario_title": "Inconsistent Secretariat Controls",
+      "industry_or_domain": "Board Secretariat and Corporate Governance",
+      "role": "Board Secretariat Professional",
+      "difficulty": "SENIOR",
+      "problem": "A fictional organization encounters a governance workflow issue involving inconsistent secretariat controls.",
+      "available_information": [
+        "Synthetic meeting, document, workflow or governance data supplied in the exercise",
+        "Known facts are explicitly labelled",
+        "At least one material uncertainty may require verification"
+      ],
+      "constraints": [
+        "Do not use real confidential organizational data",
+        "Do not invent governance facts",
+        "Preserve draft and approval status",
+        "Escalate matters requiring authority or qualified advice"
+      ],
+      "learner_task": [
+        "Analyze the issue",
+        "Identify verified facts and gaps",
+        "Select an appropriate AI-supported workflow",
+        "Apply safeguards",
+        "Produce the required professional artifact",
+        "Complete a quality review"
+      ],
+      "relevant_competencies": [],
+      "recommended_prompt_ids": [],
+      "expected_artifact": [
+        "Structured analysis",
+        "Verification log",
+        "Professional output appropriate to the scenario"
+      ],
+      "confidentiality_classification": "SYNTHETIC_TRAINING_DATA",
+      "source_references": []
+    },
+    {
+      "scenario_id": "BSG-SCN-028",
+      "scenario_title": "AI Adoption Without Governance Standards",
+      "industry_or_domain": "Board Secretariat and Corporate Governance",
+      "role": "Board Secretariat Professional",
+      "difficulty": "SENIOR",
+      "problem": "A fictional organization encounters a governance workflow issue involving ai adoption without governance standards.",
+      "available_information": [
+        "Synthetic meeting, document, workflow or governance data supplied in the exercise",
+        "Known facts are explicitly labelled",
+        "At least one material uncertainty may require verification"
+      ],
+      "constraints": [
+        "Do not use real confidential organizational data",
+        "Do not invent governance facts",
+        "Preserve draft and approval status",
+        "Escalate matters requiring authority or qualified advice"
+      ],
+      "learner_task": [
+        "Analyze the issue",
+        "Identify verified facts and gaps",
+        "Select an appropriate AI-supported workflow",
+        "Apply safeguards",
+        "Produce the required professional artifact",
+        "Complete a quality review"
+      ],
+      "relevant_competencies": [],
+      "recommended_prompt_ids": [],
+      "expected_artifact": [
+        "Structured analysis",
+        "Verification log",
+        "Professional output appropriate to the scenario"
+      ],
+      "confidentiality_classification": "SYNTHETIC_TRAINING_DATA",
+      "source_references": []
+    },
+    {
+      "scenario_id": "BSG-SCN-029",
+      "scenario_title": "Cross-Workflow Records Integrity Failure",
+      "industry_or_domain": "Board Secretariat and Corporate Governance",
+      "role": "Board Secretariat Professional",
+      "difficulty": "SENIOR",
+      "problem": "A fictional organization encounters a governance workflow issue involving cross-workflow records integrity failure.",
+      "available_information": [
+        "Synthetic meeting, document, workflow or governance data supplied in the exercise",
+        "Known facts are explicitly labelled",
+        "At least one material uncertainty may require verification"
+      ],
+      "constraints": [
+        "Do not use real confidential organizational data",
+        "Do not invent governance facts",
+        "Preserve draft and approval status",
+        "Escalate matters requiring authority or qualified advice"
+      ],
+      "learner_task": [
+        "Analyze the issue",
+        "Identify verified facts and gaps",
+        "Select an appropriate AI-supported workflow",
+        "Apply safeguards",
+        "Produce the required professional artifact",
+        "Complete a quality review"
+      ],
+      "relevant_competencies": [],
+      "recommended_prompt_ids": [],
+      "expected_artifact": [
+        "Structured analysis",
+        "Verification log",
+        "Professional output appropriate to the scenario"
+      ],
+      "confidentiality_classification": "SYNTHETIC_TRAINING_DATA",
+      "source_references": []
+    },
+    {
+      "scenario_id": "BSG-SCN-030",
+      "scenario_title": "Apex Continental Services Group Transformation Capstone",
+      "industry_or_domain": "Board Secretariat and Corporate Governance",
+      "role": "Board Secretariat Professional",
+      "difficulty": "CAPSTONE",
+      "problem": "A fictional organization encounters a governance workflow issue involving apex continental services group transformation capstone.",
+      "available_information": [
+        "Synthetic meeting, document, workflow or governance data supplied in the exercise",
+        "Known facts are explicitly labelled",
+        "At least one material uncertainty may require verification"
+      ],
+      "constraints": [
+        "Do not use real confidential organizational data",
+        "Do not invent governance facts",
+        "Preserve draft and approval status",
+        "Escalate matters requiring authority or qualified advice"
+      ],
+      "learner_task": [
+        "Analyze the issue",
+        "Identify verified facts and gaps",
+        "Select an appropriate AI-supported workflow",
+        "Apply safeguards",
+        "Produce the required professional artifact",
+        "Complete a quality review"
+      ],
+      "relevant_competencies": [],
+      "recommended_prompt_ids": [],
+      "expected_artifact": [
+        "Structured analysis",
+        "Verification log",
+        "Professional output appropriate to the scenario"
+      ],
+      "confidentiality_classification": "SYNTHETIC_TRAINING_DATA",
+      "source_references": []
+    }
+  ]
+}

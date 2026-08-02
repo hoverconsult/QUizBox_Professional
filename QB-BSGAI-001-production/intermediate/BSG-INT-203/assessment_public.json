@@ -1,0 +1,669 @@
+{
+  "assessment_id": "BSG-INT-203-FINAL",
+  "course_id": "BSG-INT-203",
+  "visibility": "PUBLIC",
+  "pass_mark": 70,
+  "question_count": 20,
+  "questions": [
+    {
+      "question_id": "BSG-INT-BANK-Q003",
+      "course_id": "BSG-INT-203",
+      "module_id": "BSG-INT-203-M03",
+      "competency_id": "BSG-C003",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "TRUE_FALSE",
+      "question": "A committee recommendation may be summarized as a board decision when the recommendation is strongly worded.",
+      "options": [
+        "TRUE",
+        "FALSE"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "08-minutes-resolutions-and-action-tracking-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Minutes, Resolutions, and Action Tracking",
+          "Chain 3: Minutes and Action Chain",
+          "Chain 4: Resolution Support Chain"
+        ],
+        "source_prompt_id": [
+          "P007",
+          "P015",
+          "P016",
+          "P076",
+          "P084",
+          "P220"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q008",
+      "course_id": "BSG-INT-203",
+      "module_id": "BSG-INT-203-M01",
+      "competency_id": "BSG-C008",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "TRUE_FALSE",
+      "question": "In the context of resolution support, a committee recommendation may be summarized as a board decision when the recommendation is strongly worded.",
+      "options": [
+        "TRUE",
+        "FALSE"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "08-minutes-resolutions-and-action-tracking-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Minutes, Resolutions, and Action Tracking",
+          "Chain 3: Minutes and Action Chain",
+          "Chain 4: Resolution Support Chain"
+        ],
+        "source_prompt_id": [
+          "P007",
+          "P015",
+          "P016",
+          "P076",
+          "P084",
+          "P220"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q013",
+      "course_id": "BSG-INT-203",
+      "module_id": "BSG-INT-203-M06",
+      "competency_id": "BSG-C013",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "TRUE_FALSE",
+      "question": "In the context of records maintenance, a committee recommendation may be summarized as a board decision when the recommendation is strongly worded.",
+      "options": [
+        "TRUE",
+        "FALSE"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "08-minutes-resolutions-and-action-tracking-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Minutes, Resolutions, and Action Tracking",
+          "Chain 3: Minutes and Action Chain",
+          "Chain 4: Resolution Support Chain"
+        ],
+        "source_prompt_id": [
+          "P007",
+          "P015",
+          "P016",
+          "P076",
+          "P084",
+          "P220"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q018",
+      "course_id": "BSG-INT-203",
+      "module_id": "BSG-INT-203-M04",
+      "competency_id": "BSG-C018",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "TRUE_FALSE",
+      "question": "In the context of version control, a committee recommendation may be summarized as a board decision when the recommendation is strongly worded.",
+      "options": [
+        "TRUE",
+        "FALSE"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "08-minutes-resolutions-and-action-tracking-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Minutes, Resolutions, and Action Tracking",
+          "Chain 3: Minutes and Action Chain",
+          "Chain 4: Resolution Support Chain"
+        ],
+        "source_prompt_id": [
+          "P007",
+          "P015",
+          "P016",
+          "P076",
+          "P084",
+          "P220"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q023",
+      "course_id": "BSG-INT-203",
+      "module_id": "BSG-INT-203-M02",
+      "competency_id": "BSG-C023",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "TRUE_FALSE",
+      "question": "In the context of agenda coordination, a committee recommendation may be summarized as a board decision when the recommendation is strongly worded.",
+      "options": [
+        "TRUE",
+        "FALSE"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "08-minutes-resolutions-and-action-tracking-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Minutes, Resolutions, and Action Tracking",
+          "Chain 3: Minutes and Action Chain",
+          "Chain 4: Resolution Support Chain"
+        ],
+        "source_prompt_id": [
+          "P007",
+          "P015",
+          "P016",
+          "P076",
+          "P084",
+          "P220"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q028",
+      "course_id": "BSG-INT-203",
+      "module_id": "BSG-INT-203-M07",
+      "competency_id": "BSG-C028",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "TRUE_FALSE",
+      "question": "In the context of resolution support, a committee recommendation may be summarized as a board decision when the recommendation is strongly worded.",
+      "options": [
+        "TRUE",
+        "FALSE"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "08-minutes-resolutions-and-action-tracking-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Minutes, Resolutions, and Action Tracking",
+          "Chain 3: Minutes and Action Chain",
+          "Chain 4: Resolution Support Chain"
+        ],
+        "source_prompt_id": [
+          "P007",
+          "P015",
+          "P016",
+          "P076",
+          "P084",
+          "P220"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q033",
+      "course_id": "BSG-INT-203",
+      "module_id": "BSG-INT-203-M05",
+      "competency_id": "BSG-C033",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "TRUE_FALSE",
+      "question": "In the context of records maintenance, a committee recommendation may be summarized as a board decision when the recommendation is strongly worded.",
+      "options": [
+        "TRUE",
+        "FALSE"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "08-minutes-resolutions-and-action-tracking-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Minutes, Resolutions, and Action Tracking",
+          "Chain 3: Minutes and Action Chain",
+          "Chain 4: Resolution Support Chain"
+        ],
+        "source_prompt_id": [
+          "P007",
+          "P015",
+          "P016",
+          "P076",
+          "P084",
+          "P220"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q038",
+      "course_id": "BSG-INT-203",
+      "module_id": "BSG-INT-203-M03",
+      "competency_id": "BSG-C003",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "TRUE_FALSE",
+      "question": "In the context of version control, a committee recommendation may be summarized as a board decision when the recommendation is strongly worded.",
+      "options": [
+        "TRUE",
+        "FALSE"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "08-minutes-resolutions-and-action-tracking-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Minutes, Resolutions, and Action Tracking",
+          "Chain 3: Minutes and Action Chain",
+          "Chain 4: Resolution Support Chain"
+        ],
+        "source_prompt_id": [
+          "P007",
+          "P015",
+          "P016",
+          "P076",
+          "P084",
+          "P220"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q043",
+      "course_id": "BSG-INT-203",
+      "module_id": "BSG-INT-203-M01",
+      "competency_id": "BSG-C008",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "TRUE_FALSE",
+      "question": "In the context of agenda coordination, a committee recommendation may be summarized as a board decision when the recommendation is strongly worded.",
+      "options": [
+        "TRUE",
+        "FALSE"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "08-minutes-resolutions-and-action-tracking-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Minutes, Resolutions, and Action Tracking",
+          "Chain 3: Minutes and Action Chain",
+          "Chain 4: Resolution Support Chain"
+        ],
+        "source_prompt_id": [
+          "P007",
+          "P015",
+          "P016",
+          "P076",
+          "P084",
+          "P220"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q048",
+      "course_id": "BSG-INT-203",
+      "module_id": "BSG-INT-203-M06",
+      "competency_id": "BSG-C013",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "TRUE_FALSE",
+      "question": "In the context of resolution support, a committee recommendation may be summarized as a board decision when the recommendation is strongly worded.",
+      "options": [
+        "TRUE",
+        "FALSE"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "08-minutes-resolutions-and-action-tracking-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Minutes, Resolutions, and Action Tracking",
+          "Chain 3: Minutes and Action Chain",
+          "Chain 4: Resolution Support Chain"
+        ],
+        "source_prompt_id": [
+          "P007",
+          "P015",
+          "P016",
+          "P076",
+          "P084",
+          "P220"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q053",
+      "course_id": "BSG-INT-203",
+      "module_id": "BSG-INT-203-M04",
+      "competency_id": "BSG-C018",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "TRUE_FALSE",
+      "question": "In the context of records maintenance, a committee recommendation may be summarized as a board decision when the recommendation is strongly worded.",
+      "options": [
+        "TRUE",
+        "FALSE"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "08-minutes-resolutions-and-action-tracking-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Minutes, Resolutions, and Action Tracking",
+          "Chain 3: Minutes and Action Chain",
+          "Chain 4: Resolution Support Chain"
+        ],
+        "source_prompt_id": [
+          "P007",
+          "P015",
+          "P016",
+          "P076",
+          "P084",
+          "P220"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q058",
+      "course_id": "BSG-INT-203",
+      "module_id": "BSG-INT-203-M02",
+      "competency_id": "BSG-C023",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "TRUE_FALSE",
+      "question": "In the context of version control, a committee recommendation may be summarized as a board decision when the recommendation is strongly worded.",
+      "options": [
+        "TRUE",
+        "FALSE"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "08-minutes-resolutions-and-action-tracking-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Minutes, Resolutions, and Action Tracking",
+          "Chain 3: Minutes and Action Chain",
+          "Chain 4: Resolution Support Chain"
+        ],
+        "source_prompt_id": [
+          "P007",
+          "P015",
+          "P016",
+          "P076",
+          "P084",
+          "P220"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q063",
+      "course_id": "BSG-INT-203",
+      "module_id": "BSG-INT-203-M07",
+      "competency_id": "BSG-C028",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "TRUE_FALSE",
+      "question": "In the context of agenda coordination, a committee recommendation may be summarized as a board decision when the recommendation is strongly worded.",
+      "options": [
+        "TRUE",
+        "FALSE"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "08-minutes-resolutions-and-action-tracking-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Minutes, Resolutions, and Action Tracking",
+          "Chain 3: Minutes and Action Chain",
+          "Chain 4: Resolution Support Chain"
+        ],
+        "source_prompt_id": [
+          "P007",
+          "P015",
+          "P016",
+          "P076",
+          "P084",
+          "P220"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q068",
+      "course_id": "BSG-INT-203",
+      "module_id": "BSG-INT-203-M05",
+      "competency_id": "BSG-C033",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "TRUE_FALSE",
+      "question": "In the context of resolution support, a committee recommendation may be summarized as a board decision when the recommendation is strongly worded.",
+      "options": [
+        "TRUE",
+        "FALSE"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "08-minutes-resolutions-and-action-tracking-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Minutes, Resolutions, and Action Tracking",
+          "Chain 3: Minutes and Action Chain",
+          "Chain 4: Resolution Support Chain"
+        ],
+        "source_prompt_id": [
+          "P007",
+          "P015",
+          "P016",
+          "P076",
+          "P084",
+          "P220"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q073",
+      "course_id": "BSG-INT-203",
+      "module_id": "BSG-INT-203-M03",
+      "competency_id": "BSG-C003",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "TRUE_FALSE",
+      "question": "In the context of records maintenance, a committee recommendation may be summarized as a board decision when the recommendation is strongly worded.",
+      "options": [
+        "TRUE",
+        "FALSE"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "08-minutes-resolutions-and-action-tracking-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Minutes, Resolutions, and Action Tracking",
+          "Chain 3: Minutes and Action Chain",
+          "Chain 4: Resolution Support Chain"
+        ],
+        "source_prompt_id": [
+          "P007",
+          "P015",
+          "P016",
+          "P076",
+          "P084",
+          "P220"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q078",
+      "course_id": "BSG-INT-203",
+      "module_id": "BSG-INT-203-M01",
+      "competency_id": "BSG-C008",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "TRUE_FALSE",
+      "question": "In the context of version control, a committee recommendation may be summarized as a board decision when the recommendation is strongly worded.",
+      "options": [
+        "TRUE",
+        "FALSE"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "08-minutes-resolutions-and-action-tracking-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Minutes, Resolutions, and Action Tracking",
+          "Chain 3: Minutes and Action Chain",
+          "Chain 4: Resolution Support Chain"
+        ],
+        "source_prompt_id": [
+          "P007",
+          "P015",
+          "P016",
+          "P076",
+          "P084",
+          "P220"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q083",
+      "course_id": "BSG-INT-203",
+      "module_id": "BSG-INT-203-M06",
+      "competency_id": "BSG-C013",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "TRUE_FALSE",
+      "question": "In the context of agenda coordination, a committee recommendation may be summarized as a board decision when the recommendation is strongly worded.",
+      "options": [
+        "TRUE",
+        "FALSE"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "08-minutes-resolutions-and-action-tracking-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Minutes, Resolutions, and Action Tracking",
+          "Chain 3: Minutes and Action Chain",
+          "Chain 4: Resolution Support Chain"
+        ],
+        "source_prompt_id": [
+          "P007",
+          "P015",
+          "P016",
+          "P076",
+          "P084",
+          "P220"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q088",
+      "course_id": "BSG-INT-203",
+      "module_id": "BSG-INT-203-M04",
+      "competency_id": "BSG-C018",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "TRUE_FALSE",
+      "question": "In the context of resolution support, a committee recommendation may be summarized as a board decision when the recommendation is strongly worded.",
+      "options": [
+        "TRUE",
+        "FALSE"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "08-minutes-resolutions-and-action-tracking-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Minutes, Resolutions, and Action Tracking",
+          "Chain 3: Minutes and Action Chain",
+          "Chain 4: Resolution Support Chain"
+        ],
+        "source_prompt_id": [
+          "P007",
+          "P015",
+          "P016",
+          "P076",
+          "P084",
+          "P220"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q093",
+      "course_id": "BSG-INT-203",
+      "module_id": "BSG-INT-203-M02",
+      "competency_id": "BSG-C023",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "TRUE_FALSE",
+      "question": "In the context of records maintenance, a committee recommendation may be summarized as a board decision when the recommendation is strongly worded.",
+      "options": [
+        "TRUE",
+        "FALSE"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "08-minutes-resolutions-and-action-tracking-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Minutes, Resolutions, and Action Tracking",
+          "Chain 3: Minutes and Action Chain",
+          "Chain 4: Resolution Support Chain"
+        ],
+        "source_prompt_id": [
+          "P007",
+          "P015",
+          "P016",
+          "P076",
+          "P084",
+          "P220"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q098",
+      "course_id": "BSG-INT-203",
+      "module_id": "BSG-INT-203-M07",
+      "competency_id": "BSG-C028",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "TRUE_FALSE",
+      "question": "In the context of version control, a committee recommendation may be summarized as a board decision when the recommendation is strongly worded.",
+      "options": [
+        "TRUE",
+        "FALSE"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "08-minutes-resolutions-and-action-tracking-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Minutes, Resolutions, and Action Tracking",
+          "Chain 3: Minutes and Action Chain",
+          "Chain 4: Resolution Support Chain"
+        ],
+        "source_prompt_id": [
+          "P007",
+          "P015",
+          "P016",
+          "P076",
+          "P084",
+          "P220"
+        ]
+      }
+    }
+  ]
+}

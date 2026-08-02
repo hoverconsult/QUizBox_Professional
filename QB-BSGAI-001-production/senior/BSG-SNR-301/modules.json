@@ -1,0 +1,240 @@
+{
+  "course_id": "BSG-SNR-301",
+  "modules": [
+    {
+      "module_id": "BSG-SNR-301-M01",
+      "module_title": "The Secretariat as a Governance System",
+      "module_description": "Develops capability in The Secretariat as a Governance System.",
+      "learning_objectives": [
+        "Apply The Secretariat as a Governance System safely and professionally",
+        "Evaluate AI-supported outputs",
+        "Identify verification and escalation requirements"
+      ],
+      "competencies": [],
+      "source_references": {
+        "course_id": "BSG-SNR-301",
+        "source_chapter": [
+          "04-the-board-secretary-ai-operating-model.md",
+          "13-board-secretary-workflow-prompt-chains.md",
+          "15-sample-outputs-and-secretariat-review-checklists.md"
+        ],
+        "source_section": [
+          "Board Secretary AI Operating Model",
+          "Workflow Prompt Chains",
+          "Secretariat Review Checklists"
+        ],
+        "source_prompt_id": [
+          "CHAIN-01",
+          "CHAIN-02",
+          "CHAIN-03",
+          "CHAIN-04"
+        ]
+      },
+      "lessons": [
+        {
+          "lesson_id": "BSG-SNR-301-M01-L01",
+          "lesson_title": "Mapping Governance Requirements to Evidence and Follow-Through",
+          "file": "modules/module-01/lesson-01.md"
+        }
+      ],
+      "prompt_lab": "modules/module-01/prompt-lab.json",
+      "assessment": "modules/module-01/assessment_public.json"
+    },
+    {
+      "module_id": "BSG-SNR-301-M02",
+      "module_title": "Prompt Chain Architecture",
+      "module_description": "Develops capability in Prompt Chain Architecture.",
+      "learning_objectives": [
+        "Apply Prompt Chain Architecture safely and professionally",
+        "Evaluate AI-supported outputs",
+        "Identify verification and escalation requirements"
+      ],
+      "competencies": [],
+      "source_references": {
+        "course_id": "BSG-SNR-301",
+        "source_chapter": [
+          "04-the-board-secretary-ai-operating-model.md",
+          "13-board-secretary-workflow-prompt-chains.md",
+          "15-sample-outputs-and-secretariat-review-checklists.md"
+        ],
+        "source_section": [
+          "Board Secretary AI Operating Model",
+          "Workflow Prompt Chains",
+          "Secretariat Review Checklists"
+        ],
+        "source_prompt_id": [
+          "CHAIN-01",
+          "CHAIN-02",
+          "CHAIN-03",
+          "CHAIN-04"
+        ]
+      },
+      "lessons": [
+        {
+          "lesson_id": "BSG-SNR-301-M02-L01",
+          "lesson_title": "Designing Controlled Multi-Step AI Workflows",
+          "file": "modules/module-02/lesson-01.md"
+        }
+      ],
+      "prompt_lab": "modules/module-02/prompt-lab.json",
+      "assessment": "modules/module-02/assessment_public.json"
+    },
+    {
+      "module_id": "BSG-SNR-301-M03",
+      "module_title": "Control Points and Verification Gates",
+      "module_description": "Develops capability in Control Points and Verification Gates.",
+      "learning_objectives": [
+        "Apply Control Points and Verification Gates safely and professionally",
+        "Evaluate AI-supported outputs",
+        "Identify verification and escalation requirements"
+      ],
+      "competencies": [],
+      "source_references": {
+        "course_id": "BSG-SNR-301",
+        "source_chapter": [
+          "04-the-board-secretary-ai-operating-model.md",
+          "13-board-secretary-workflow-prompt-chains.md",
+          "15-sample-outputs-and-secretariat-review-checklists.md"
+        ],
+        "source_section": [
+          "Board Secretary AI Operating Model",
+          "Workflow Prompt Chains",
+          "Secretariat Review Checklists"
+        ],
+        "source_prompt_id": [
+          "CHAIN-01",
+          "CHAIN-02",
+          "CHAIN-03",
+          "CHAIN-04"
+        ]
+      },
+      "lessons": [
+        {
+          "lesson_id": "BSG-SNR-301-M03-L01",
+          "lesson_title": "Input, Process, Output and Approval Controls",
+          "file": "modules/module-03/lesson-01.md"
+        }
+      ],
+      "prompt_lab": "modules/module-03/prompt-lab.json",
+      "assessment": "modules/module-03/assessment_public.json"
+    },
+    {
+      "module_id": "BSG-SNR-301-M04",
+      "module_title": "Ownership, Dependencies and Escalation",
+      "module_description": "Develops capability in Ownership, Dependencies and Escalation.",
+      "learning_objectives": [
+        "Apply Ownership, Dependencies and Escalation safely and professionally",
+        "Evaluate AI-supported outputs",
+        "Identify verification and escalation requirements"
+      ],
+      "competencies": [],
+      "source_references": {
+        "course_id": "BSG-SNR-301",
+        "source_chapter": [
+          "04-the-board-secretary-ai-operating-model.md",
+          "13-board-secretary-workflow-prompt-chains.md",
+          "15-sample-outputs-and-secretariat-review-checklists.md"
+        ],
+        "source_section": [
+          "Board Secretary AI Operating Model",
+          "Workflow Prompt Chains",
+          "Secretariat Review Checklists"
+        ],
+        "source_prompt_id": [
+          "CHAIN-01",
+          "CHAIN-02",
+          "CHAIN-03",
+          "CHAIN-04"
+        ]
+      },
+      "lessons": [
+        {
+          "lesson_id": "BSG-SNR-301-M04-L01",
+          "lesson_title": "Accountability Across Governance Workflows",
+          "file": "modules/module-04/lesson-01.md"
+        }
+      ],
+      "prompt_lab": "modules/module-04/prompt-lab.json",
+      "assessment": "modules/module-04/assessment_public.json"
+    },
+    {
+      "module_id": "BSG-SNR-301-M05",
+      "module_title": "Record Location and Approval-State Design",
+      "module_description": "Develops capability in Record Location and Approval-State Design.",
+      "learning_objectives": [
+        "Apply Record Location and Approval-State Design safely and professionally",
+        "Evaluate AI-supported outputs",
+        "Identify verification and escalation requirements"
+      ],
+      "competencies": [],
+      "source_references": {
+        "course_id": "BSG-SNR-301",
+        "source_chapter": [
+          "04-the-board-secretary-ai-operating-model.md",
+          "13-board-secretary-workflow-prompt-chains.md",
+          "15-sample-outputs-and-secretariat-review-checklists.md"
+        ],
+        "source_section": [
+          "Board Secretary AI Operating Model",
+          "Workflow Prompt Chains",
+          "Secretariat Review Checklists"
+        ],
+        "source_prompt_id": [
+          "CHAIN-01",
+          "CHAIN-02",
+          "CHAIN-03",
+          "CHAIN-04"
+        ]
+      },
+      "lessons": [
+        {
+          "lesson_id": "BSG-SNR-301-M05-L01",
+          "lesson_title": "Designing Traceable Document States",
+          "file": "modules/module-05/lesson-01.md"
+        }
+      ],
+      "prompt_lab": "modules/module-05/prompt-lab.json",
+      "assessment": "modules/module-05/assessment_public.json"
+    },
+    {
+      "module_id": "BSG-SNR-301-M06",
+      "module_title": "End-to-End Workflow Design Laboratory",
+      "module_description": "Develops capability in End-to-End Workflow Design Laboratory.",
+      "learning_objectives": [
+        "Apply End-to-End Workflow Design Laboratory safely and professionally",
+        "Evaluate AI-supported outputs",
+        "Identify verification and escalation requirements"
+      ],
+      "competencies": [],
+      "source_references": {
+        "course_id": "BSG-SNR-301",
+        "source_chapter": [
+          "04-the-board-secretary-ai-operating-model.md",
+          "13-board-secretary-workflow-prompt-chains.md",
+          "15-sample-outputs-and-secretariat-review-checklists.md"
+        ],
+        "source_section": [
+          "Board Secretary AI Operating Model",
+          "Workflow Prompt Chains",
+          "Secretariat Review Checklists"
+        ],
+        "source_prompt_id": [
+          "CHAIN-01",
+          "CHAIN-02",
+          "CHAIN-03",
+          "CHAIN-04"
+        ]
+      },
+      "lessons": [
+        {
+          "lesson_id": "BSG-SNR-301-M06-L01",
+          "lesson_title": "Senior Governance Workflow Architecture",
+          "file": "modules/module-06/lesson-01.md"
+        }
+      ],
+      "prompt_lab": "modules/module-06/prompt-lab.json",
+      "assessment": "modules/module-06/assessment_public.json"
+    }
+  ],
+  "status": "PRODUCTION_CONTENT_EMITTED"
+}

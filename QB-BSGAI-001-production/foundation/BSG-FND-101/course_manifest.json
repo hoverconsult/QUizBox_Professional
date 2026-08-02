@@ -1,0 +1,29 @@
+{
+  "course_id": "BSG-FND-101",
+  "track_id": "QB-BSGAI-001",
+  "course_slug": "responsible-ai-for-board-secretariat",
+  "title": "Responsible AI for Board Secretariat & Governance Work",
+  "level": "FOUNDATION",
+  "access_type": "FREE",
+  "product_id": null,
+  "target_roles": [
+    "Board Secretary",
+    "Company Secretary",
+    "Governance Officer",
+    "Committee Secretary",
+    "Board Administrator",
+    "Head of Governance"
+  ],
+  "prerequisites": [],
+  "estimated_duration": "4-20 hours depending on course",
+  "learning_outcomes": [],
+  "competencies": [],
+  "source_chapters": [],
+  "source_prompt_ids": [],
+  "modules": [],
+  "assessment_model": "Competency-based; knowledge, scenario, Prompt Lab and practical assessment as applicable.",
+  "completion_requirements": {
+    "pass_mark": 70
+  },
+  "recommended_next_course": null
+}

@@ -1,0 +1,1224 @@
+{
+  "assessment_id": "BSG-FND-102-FINAL",
+  "course_id": "BSG-FND-102",
+  "visibility": "PUBLIC",
+  "pass_mark": 70,
+  "question_count": 30,
+  "questions": [
+    {
+      "question_id": "BSG-FOU-BANK-Q002",
+      "course_id": "BSG-FND-102",
+      "module_id": "BSG-FND-102-M02",
+      "competency_id": "BSG-C002",
+      "difficulty": "EASY",
+      "question_type": "MULTIPLE_ANSWER_MCQ",
+      "question": "Which controls are appropriate before relying on an AI-assisted governance output?",
+      "options": [
+        "Verify material facts",
+        "Check confidentiality handling",
+        "Confirm draft or approval status",
+        "Assume missing dates from context",
+        "Identify unresolved verification gaps"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "05-daily-board-secretariat-productivity-prompts.md",
+          "06-governance-calendar-and-meeting-planning-prompts.md",
+          "07-agenda-board-pack-and-paper-coordination-prompts.md",
+          "08-minutes-resolutions-and-action-tracking-prompts.md",
+          "11-board-correspondence-evaluation-and-induction-prompts.md"
+        ],
+        "source_section": [
+          "Secretariat Operations",
+          "Planning",
+          "Agenda and Board Pack Coordination",
+          "Minutes and Actions",
+          "Board Correspondence"
+        ],
+        "source_prompt_id": [
+          "P001",
+          "P002",
+          "P003",
+          "P006",
+          "P007",
+          "P008"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-FOU-BANK-Q004",
+      "course_id": "BSG-FND-102",
+      "module_id": "BSG-FND-102-M04",
+      "competency_id": "BSG-C004",
+      "difficulty": "EASY",
+      "question_type": "SCENARIO_QUESTION",
+      "question": "A meeting note records discussion and a request for further information, but the AI draft states that the board approved the proposal. What should the learner do?",
+      "options": [
+        "Accept the statement if the proposal was generally supported",
+        "Change 'approved' to 'noted' without checking",
+        "Return to the source, remove the unsupported approval, and flag the decision status for verification",
+        "Delete the entire minute"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "05-daily-board-secretariat-productivity-prompts.md",
+          "06-governance-calendar-and-meeting-planning-prompts.md",
+          "07-agenda-board-pack-and-paper-coordination-prompts.md",
+          "08-minutes-resolutions-and-action-tracking-prompts.md",
+          "11-board-correspondence-evaluation-and-induction-prompts.md"
+        ],
+        "source_section": [
+          "Secretariat Operations",
+          "Planning",
+          "Agenda and Board Pack Coordination",
+          "Minutes and Actions",
+          "Board Correspondence"
+        ],
+        "source_prompt_id": [
+          "P001",
+          "P002",
+          "P003",
+          "P006",
+          "P007",
+          "P008"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-FOU-BANK-Q006",
+      "course_id": "BSG-FND-102",
+      "module_id": "BSG-FND-102-M06",
+      "competency_id": "BSG-C006",
+      "difficulty": "EASY",
+      "question_type": "MULTIPLE_ANSWER_MCQ",
+      "question": "In the context of minutes drafting, which controls are appropriate before relying on an AI-assisted governance output?",
+      "options": [
+        "Verify material facts",
+        "Check confidentiality handling",
+        "Confirm draft or approval status",
+        "Assume missing dates from context",
+        "Identify unresolved verification gaps"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "05-daily-board-secretariat-productivity-prompts.md",
+          "06-governance-calendar-and-meeting-planning-prompts.md",
+          "07-agenda-board-pack-and-paper-coordination-prompts.md",
+          "08-minutes-resolutions-and-action-tracking-prompts.md",
+          "11-board-correspondence-evaluation-and-induction-prompts.md"
+        ],
+        "source_section": [
+          "Secretariat Operations",
+          "Planning",
+          "Agenda and Board Pack Coordination",
+          "Minutes and Actions",
+          "Board Correspondence"
+        ],
+        "source_prompt_id": [
+          "P001",
+          "P002",
+          "P003",
+          "P006",
+          "P007",
+          "P008"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-FOU-BANK-Q008",
+      "course_id": "BSG-FND-102",
+      "module_id": "BSG-FND-102-M02",
+      "competency_id": "BSG-C008",
+      "difficulty": "EASY",
+      "question_type": "SCENARIO_QUESTION",
+      "question": "In the context of resolution support, a meeting note records discussion and a request for further information, but the AI draft states that the board approved the proposal. What should the learner do?",
+      "options": [
+        "Accept the statement if the proposal was generally supported",
+        "Change 'approved' to 'noted' without checking",
+        "Return to the source, remove the unsupported approval, and flag the decision status for verification",
+        "Delete the entire minute"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "05-daily-board-secretariat-productivity-prompts.md",
+          "06-governance-calendar-and-meeting-planning-prompts.md",
+          "07-agenda-board-pack-and-paper-coordination-prompts.md",
+          "08-minutes-resolutions-and-action-tracking-prompts.md",
+          "11-board-correspondence-evaluation-and-induction-prompts.md"
+        ],
+        "source_section": [
+          "Secretariat Operations",
+          "Planning",
+          "Agenda and Board Pack Coordination",
+          "Minutes and Actions",
+          "Board Correspondence"
+        ],
+        "source_prompt_id": [
+          "P001",
+          "P002",
+          "P003",
+          "P006",
+          "P007",
+          "P008"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-FOU-BANK-Q010",
+      "course_id": "BSG-FND-102",
+      "module_id": "BSG-FND-102-M04",
+      "competency_id": "BSG-C010",
+      "difficulty": "EASY",
+      "question_type": "MULTIPLE_ANSWER_MCQ",
+      "question": "In the context of committee reporting, which controls are appropriate before relying on an AI-assisted governance output?",
+      "options": [
+        "Verify material facts",
+        "Check confidentiality handling",
+        "Confirm draft or approval status",
+        "Assume missing dates from context",
+        "Identify unresolved verification gaps"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "05-daily-board-secretariat-productivity-prompts.md",
+          "06-governance-calendar-and-meeting-planning-prompts.md",
+          "07-agenda-board-pack-and-paper-coordination-prompts.md",
+          "08-minutes-resolutions-and-action-tracking-prompts.md",
+          "11-board-correspondence-evaluation-and-induction-prompts.md"
+        ],
+        "source_section": [
+          "Secretariat Operations",
+          "Planning",
+          "Agenda and Board Pack Coordination",
+          "Minutes and Actions",
+          "Board Correspondence"
+        ],
+        "source_prompt_id": [
+          "P001",
+          "P002",
+          "P003",
+          "P006",
+          "P007",
+          "P008"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-FOU-BANK-Q012",
+      "course_id": "BSG-FND-102",
+      "module_id": "BSG-FND-102-M06",
+      "competency_id": "BSG-C012",
+      "difficulty": "EASY",
+      "question_type": "SCENARIO_QUESTION",
+      "question": "In the context of governance correspondence, a meeting note records discussion and a request for further information, but the AI draft states that the board approved the proposal. What should the learner do?",
+      "options": [
+        "Accept the statement if the proposal was generally supported",
+        "Change 'approved' to 'noted' without checking",
+        "Return to the source, remove the unsupported approval, and flag the decision status for verification",
+        "Delete the entire minute"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "05-daily-board-secretariat-productivity-prompts.md",
+          "06-governance-calendar-and-meeting-planning-prompts.md",
+          "07-agenda-board-pack-and-paper-coordination-prompts.md",
+          "08-minutes-resolutions-and-action-tracking-prompts.md",
+          "11-board-correspondence-evaluation-and-induction-prompts.md"
+        ],
+        "source_section": [
+          "Secretariat Operations",
+          "Planning",
+          "Agenda and Board Pack Coordination",
+          "Minutes and Actions",
+          "Board Correspondence"
+        ],
+        "source_prompt_id": [
+          "P001",
+          "P002",
+          "P003",
+          "P006",
+          "P007",
+          "P008"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-FOU-BANK-Q014",
+      "course_id": "BSG-FND-102",
+      "module_id": "BSG-FND-102-M02",
+      "competency_id": "BSG-C014",
+      "difficulty": "EASY",
+      "question_type": "MULTIPLE_ANSWER_MCQ",
+      "question": "In the context of compliance support, which controls are appropriate before relying on an AI-assisted governance output?",
+      "options": [
+        "Verify material facts",
+        "Check confidentiality handling",
+        "Confirm draft or approval status",
+        "Assume missing dates from context",
+        "Identify unresolved verification gaps"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "05-daily-board-secretariat-productivity-prompts.md",
+          "06-governance-calendar-and-meeting-planning-prompts.md",
+          "07-agenda-board-pack-and-paper-coordination-prompts.md",
+          "08-minutes-resolutions-and-action-tracking-prompts.md",
+          "11-board-correspondence-evaluation-and-induction-prompts.md"
+        ],
+        "source_section": [
+          "Secretariat Operations",
+          "Planning",
+          "Agenda and Board Pack Coordination",
+          "Minutes and Actions",
+          "Board Correspondence"
+        ],
+        "source_prompt_id": [
+          "P001",
+          "P002",
+          "P003",
+          "P006",
+          "P007",
+          "P008"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-FOU-BANK-Q016",
+      "course_id": "BSG-FND-102",
+      "module_id": "BSG-FND-102-M04",
+      "competency_id": "BSG-C016",
+      "difficulty": "EASY",
+      "question_type": "SCENARIO_QUESTION",
+      "question": "In the context of director induction, a meeting note records discussion and a request for further information, but the AI draft states that the board approved the proposal. What should the learner do?",
+      "options": [
+        "Accept the statement if the proposal was generally supported",
+        "Change 'approved' to 'noted' without checking",
+        "Return to the source, remove the unsupported approval, and flag the decision status for verification",
+        "Delete the entire minute"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "05-daily-board-secretariat-productivity-prompts.md",
+          "06-governance-calendar-and-meeting-planning-prompts.md",
+          "07-agenda-board-pack-and-paper-coordination-prompts.md",
+          "08-minutes-resolutions-and-action-tracking-prompts.md",
+          "11-board-correspondence-evaluation-and-induction-prompts.md"
+        ],
+        "source_section": [
+          "Secretariat Operations",
+          "Planning",
+          "Agenda and Board Pack Coordination",
+          "Minutes and Actions",
+          "Board Correspondence"
+        ],
+        "source_prompt_id": [
+          "P001",
+          "P002",
+          "P003",
+          "P006",
+          "P007",
+          "P008"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-FOU-BANK-Q018",
+      "course_id": "BSG-FND-102",
+      "module_id": "BSG-FND-102-M06",
+      "competency_id": "BSG-C018",
+      "difficulty": "EASY",
+      "question_type": "MULTIPLE_ANSWER_MCQ",
+      "question": "In the context of version control, which controls are appropriate before relying on an AI-assisted governance output?",
+      "options": [
+        "Verify material facts",
+        "Check confidentiality handling",
+        "Confirm draft or approval status",
+        "Assume missing dates from context",
+        "Identify unresolved verification gaps"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "05-daily-board-secretariat-productivity-prompts.md",
+          "06-governance-calendar-and-meeting-planning-prompts.md",
+          "07-agenda-board-pack-and-paper-coordination-prompts.md",
+          "08-minutes-resolutions-and-action-tracking-prompts.md",
+          "11-board-correspondence-evaluation-and-induction-prompts.md"
+        ],
+        "source_section": [
+          "Secretariat Operations",
+          "Planning",
+          "Agenda and Board Pack Coordination",
+          "Minutes and Actions",
+          "Board Correspondence"
+        ],
+        "source_prompt_id": [
+          "P001",
+          "P002",
+          "P003",
+          "P006",
+          "P007",
+          "P008"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-FOU-BANK-Q020",
+      "course_id": "BSG-FND-102",
+      "module_id": "BSG-FND-102-M02",
+      "competency_id": "BSG-C020",
+      "difficulty": "EASY",
+      "question_type": "SCENARIO_QUESTION",
+      "question": "In the context of records auditability, a meeting note records discussion and a request for further information, but the AI draft states that the board approved the proposal. What should the learner do?",
+      "options": [
+        "Accept the statement if the proposal was generally supported",
+        "Change 'approved' to 'noted' without checking",
+        "Return to the source, remove the unsupported approval, and flag the decision status for verification",
+        "Delete the entire minute"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "05-daily-board-secretariat-productivity-prompts.md",
+          "06-governance-calendar-and-meeting-planning-prompts.md",
+          "07-agenda-board-pack-and-paper-coordination-prompts.md",
+          "08-minutes-resolutions-and-action-tracking-prompts.md",
+          "11-board-correspondence-evaluation-and-induction-prompts.md"
+        ],
+        "source_section": [
+          "Secretariat Operations",
+          "Planning",
+          "Agenda and Board Pack Coordination",
+          "Minutes and Actions",
+          "Board Correspondence"
+        ],
+        "source_prompt_id": [
+          "P001",
+          "P002",
+          "P003",
+          "P006",
+          "P007",
+          "P008"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-FOU-BANK-Q022",
+      "course_id": "BSG-FND-102",
+      "module_id": "BSG-FND-102-M04",
+      "competency_id": "BSG-C022",
+      "difficulty": "MODERATE",
+      "question_type": "MULTIPLE_ANSWER_MCQ",
+      "question": "In the context of governance calendar, which controls are appropriate before relying on an AI-assisted governance output?",
+      "options": [
+        "Verify material facts",
+        "Check confidentiality handling",
+        "Confirm draft or approval status",
+        "Assume missing dates from context",
+        "Identify unresolved verification gaps"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "05-daily-board-secretariat-productivity-prompts.md",
+          "06-governance-calendar-and-meeting-planning-prompts.md",
+          "07-agenda-board-pack-and-paper-coordination-prompts.md",
+          "08-minutes-resolutions-and-action-tracking-prompts.md",
+          "11-board-correspondence-evaluation-and-induction-prompts.md"
+        ],
+        "source_section": [
+          "Secretariat Operations",
+          "Planning",
+          "Agenda and Board Pack Coordination",
+          "Minutes and Actions",
+          "Board Correspondence"
+        ],
+        "source_prompt_id": [
+          "P001",
+          "P002",
+          "P003",
+          "P006",
+          "P007",
+          "P008"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-FOU-BANK-Q024",
+      "course_id": "BSG-FND-102",
+      "module_id": "BSG-FND-102-M06",
+      "competency_id": "BSG-C024",
+      "difficulty": "MODERATE",
+      "question_type": "SCENARIO_QUESTION",
+      "question": "In the context of board paper workflow, a meeting note records discussion and a request for further information, but the AI draft states that the board approved the proposal. What should the learner do?",
+      "options": [
+        "Accept the statement if the proposal was generally supported",
+        "Change 'approved' to 'noted' without checking",
+        "Return to the source, remove the unsupported approval, and flag the decision status for verification",
+        "Delete the entire minute"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "05-daily-board-secretariat-productivity-prompts.md",
+          "06-governance-calendar-and-meeting-planning-prompts.md",
+          "07-agenda-board-pack-and-paper-coordination-prompts.md",
+          "08-minutes-resolutions-and-action-tracking-prompts.md",
+          "11-board-correspondence-evaluation-and-induction-prompts.md"
+        ],
+        "source_section": [
+          "Secretariat Operations",
+          "Planning",
+          "Agenda and Board Pack Coordination",
+          "Minutes and Actions",
+          "Board Correspondence"
+        ],
+        "source_prompt_id": [
+          "P001",
+          "P002",
+          "P003",
+          "P006",
+          "P007",
+          "P008"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-FOU-BANK-Q026",
+      "course_id": "BSG-FND-102",
+      "module_id": "BSG-FND-102-M02",
+      "competency_id": "BSG-C026",
+      "difficulty": "MODERATE",
+      "question_type": "MULTIPLE_ANSWER_MCQ",
+      "question": "In the context of minutes drafting, which controls are appropriate before relying on an AI-assisted governance output?",
+      "options": [
+        "Verify material facts",
+        "Check confidentiality handling",
+        "Confirm draft or approval status",
+        "Assume missing dates from context",
+        "Identify unresolved verification gaps"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "05-daily-board-secretariat-productivity-prompts.md",
+          "06-governance-calendar-and-meeting-planning-prompts.md",
+          "07-agenda-board-pack-and-paper-coordination-prompts.md",
+          "08-minutes-resolutions-and-action-tracking-prompts.md",
+          "11-board-correspondence-evaluation-and-induction-prompts.md"
+        ],
+        "source_section": [
+          "Secretariat Operations",
+          "Planning",
+          "Agenda and Board Pack Coordination",
+          "Minutes and Actions",
+          "Board Correspondence"
+        ],
+        "source_prompt_id": [
+          "P001",
+          "P002",
+          "P003",
+          "P006",
+          "P007",
+          "P008"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-FOU-BANK-Q028",
+      "course_id": "BSG-FND-102",
+      "module_id": "BSG-FND-102-M04",
+      "competency_id": "BSG-C028",
+      "difficulty": "MODERATE",
+      "question_type": "SCENARIO_QUESTION",
+      "question": "In the context of resolution support, a meeting note records discussion and a request for further information, but the AI draft states that the board approved the proposal. What should the learner do?",
+      "options": [
+        "Accept the statement if the proposal was generally supported",
+        "Change 'approved' to 'noted' without checking",
+        "Return to the source, remove the unsupported approval, and flag the decision status for verification",
+        "Delete the entire minute"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "05-daily-board-secretariat-productivity-prompts.md",
+          "06-governance-calendar-and-meeting-planning-prompts.md",
+          "07-agenda-board-pack-and-paper-coordination-prompts.md",
+          "08-minutes-resolutions-and-action-tracking-prompts.md",
+          "11-board-correspondence-evaluation-and-induction-prompts.md"
+        ],
+        "source_section": [
+          "Secretariat Operations",
+          "Planning",
+          "Agenda and Board Pack Coordination",
+          "Minutes and Actions",
+          "Board Correspondence"
+        ],
+        "source_prompt_id": [
+          "P001",
+          "P002",
+          "P003",
+          "P006",
+          "P007",
+          "P008"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-FOU-BANK-Q030",
+      "course_id": "BSG-FND-102",
+      "module_id": "BSG-FND-102-M06",
+      "competency_id": "BSG-C030",
+      "difficulty": "MODERATE",
+      "question_type": "MULTIPLE_ANSWER_MCQ",
+      "question": "In the context of committee reporting, which controls are appropriate before relying on an AI-assisted governance output?",
+      "options": [
+        "Verify material facts",
+        "Check confidentiality handling",
+        "Confirm draft or approval status",
+        "Assume missing dates from context",
+        "Identify unresolved verification gaps"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "05-daily-board-secretariat-productivity-prompts.md",
+          "06-governance-calendar-and-meeting-planning-prompts.md",
+          "07-agenda-board-pack-and-paper-coordination-prompts.md",
+          "08-minutes-resolutions-and-action-tracking-prompts.md",
+          "11-board-correspondence-evaluation-and-induction-prompts.md"
+        ],
+        "source_section": [
+          "Secretariat Operations",
+          "Planning",
+          "Agenda and Board Pack Coordination",
+          "Minutes and Actions",
+          "Board Correspondence"
+        ],
+        "source_prompt_id": [
+          "P001",
+          "P002",
+          "P003",
+          "P006",
+          "P007",
+          "P008"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-FOU-BANK-Q032",
+      "course_id": "BSG-FND-102",
+      "module_id": "BSG-FND-102-M02",
+      "competency_id": "BSG-C032",
+      "difficulty": "MODERATE",
+      "question_type": "SCENARIO_QUESTION",
+      "question": "In the context of governance correspondence, a meeting note records discussion and a request for further information, but the AI draft states that the board approved the proposal. What should the learner do?",
+      "options": [
+        "Accept the statement if the proposal was generally supported",
+        "Change 'approved' to 'noted' without checking",
+        "Return to the source, remove the unsupported approval, and flag the decision status for verification",
+        "Delete the entire minute"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "05-daily-board-secretariat-productivity-prompts.md",
+          "06-governance-calendar-and-meeting-planning-prompts.md",
+          "07-agenda-board-pack-and-paper-coordination-prompts.md",
+          "08-minutes-resolutions-and-action-tracking-prompts.md",
+          "11-board-correspondence-evaluation-and-induction-prompts.md"
+        ],
+        "source_section": [
+          "Secretariat Operations",
+          "Planning",
+          "Agenda and Board Pack Coordination",
+          "Minutes and Actions",
+          "Board Correspondence"
+        ],
+        "source_prompt_id": [
+          "P001",
+          "P002",
+          "P003",
+          "P006",
+          "P007",
+          "P008"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-FOU-BANK-Q034",
+      "course_id": "BSG-FND-102",
+      "module_id": "BSG-FND-102-M04",
+      "competency_id": "BSG-C034",
+      "difficulty": "MODERATE",
+      "question_type": "MULTIPLE_ANSWER_MCQ",
+      "question": "In the context of compliance support, which controls are appropriate before relying on an AI-assisted governance output?",
+      "options": [
+        "Verify material facts",
+        "Check confidentiality handling",
+        "Confirm draft or approval status",
+        "Assume missing dates from context",
+        "Identify unresolved verification gaps"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "05-daily-board-secretariat-productivity-prompts.md",
+          "06-governance-calendar-and-meeting-planning-prompts.md",
+          "07-agenda-board-pack-and-paper-coordination-prompts.md",
+          "08-minutes-resolutions-and-action-tracking-prompts.md",
+          "11-board-correspondence-evaluation-and-induction-prompts.md"
+        ],
+        "source_section": [
+          "Secretariat Operations",
+          "Planning",
+          "Agenda and Board Pack Coordination",
+          "Minutes and Actions",
+          "Board Correspondence"
+        ],
+        "source_prompt_id": [
+          "P001",
+          "P002",
+          "P003",
+          "P006",
+          "P007",
+          "P008"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-FOU-BANK-Q036",
+      "course_id": "BSG-FND-102",
+      "module_id": "BSG-FND-102-M06",
+      "competency_id": "BSG-C001",
+      "difficulty": "MODERATE",
+      "question_type": "SCENARIO_QUESTION",
+      "question": "In the context of director induction, a meeting note records discussion and a request for further information, but the AI draft states that the board approved the proposal. What should the learner do?",
+      "options": [
+        "Accept the statement if the proposal was generally supported",
+        "Change 'approved' to 'noted' without checking",
+        "Return to the source, remove the unsupported approval, and flag the decision status for verification",
+        "Delete the entire minute"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "05-daily-board-secretariat-productivity-prompts.md",
+          "06-governance-calendar-and-meeting-planning-prompts.md",
+          "07-agenda-board-pack-and-paper-coordination-prompts.md",
+          "08-minutes-resolutions-and-action-tracking-prompts.md",
+          "11-board-correspondence-evaluation-and-induction-prompts.md"
+        ],
+        "source_section": [
+          "Secretariat Operations",
+          "Planning",
+          "Agenda and Board Pack Coordination",
+          "Minutes and Actions",
+          "Board Correspondence"
+        ],
+        "source_prompt_id": [
+          "P001",
+          "P002",
+          "P003",
+          "P006",
+          "P007",
+          "P008"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-FOU-BANK-Q038",
+      "course_id": "BSG-FND-102",
+      "module_id": "BSG-FND-102-M02",
+      "competency_id": "BSG-C003",
+      "difficulty": "MODERATE",
+      "question_type": "MULTIPLE_ANSWER_MCQ",
+      "question": "In the context of version control, which controls are appropriate before relying on an AI-assisted governance output?",
+      "options": [
+        "Verify material facts",
+        "Check confidentiality handling",
+        "Confirm draft or approval status",
+        "Assume missing dates from context",
+        "Identify unresolved verification gaps"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "05-daily-board-secretariat-productivity-prompts.md",
+          "06-governance-calendar-and-meeting-planning-prompts.md",
+          "07-agenda-board-pack-and-paper-coordination-prompts.md",
+          "08-minutes-resolutions-and-action-tracking-prompts.md",
+          "11-board-correspondence-evaluation-and-induction-prompts.md"
+        ],
+        "source_section": [
+          "Secretariat Operations",
+          "Planning",
+          "Agenda and Board Pack Coordination",
+          "Minutes and Actions",
+          "Board Correspondence"
+        ],
+        "source_prompt_id": [
+          "P001",
+          "P002",
+          "P003",
+          "P006",
+          "P007",
+          "P008"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-FOU-BANK-Q040",
+      "course_id": "BSG-FND-102",
+      "module_id": "BSG-FND-102-M04",
+      "competency_id": "BSG-C005",
+      "difficulty": "MODERATE",
+      "question_type": "SCENARIO_QUESTION",
+      "question": "In the context of records auditability, a meeting note records discussion and a request for further information, but the AI draft states that the board approved the proposal. What should the learner do?",
+      "options": [
+        "Accept the statement if the proposal was generally supported",
+        "Change 'approved' to 'noted' without checking",
+        "Return to the source, remove the unsupported approval, and flag the decision status for verification",
+        "Delete the entire minute"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "05-daily-board-secretariat-productivity-prompts.md",
+          "06-governance-calendar-and-meeting-planning-prompts.md",
+          "07-agenda-board-pack-and-paper-coordination-prompts.md",
+          "08-minutes-resolutions-and-action-tracking-prompts.md",
+          "11-board-correspondence-evaluation-and-induction-prompts.md"
+        ],
+        "source_section": [
+          "Secretariat Operations",
+          "Planning",
+          "Agenda and Board Pack Coordination",
+          "Minutes and Actions",
+          "Board Correspondence"
+        ],
+        "source_prompt_id": [
+          "P001",
+          "P002",
+          "P003",
+          "P006",
+          "P007",
+          "P008"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-FOU-BANK-Q042",
+      "course_id": "BSG-FND-102",
+      "module_id": "BSG-FND-102-M06",
+      "competency_id": "BSG-C007",
+      "difficulty": "MODERATE",
+      "question_type": "MULTIPLE_ANSWER_MCQ",
+      "question": "In the context of governance calendar, which controls are appropriate before relying on an AI-assisted governance output?",
+      "options": [
+        "Verify material facts",
+        "Check confidentiality handling",
+        "Confirm draft or approval status",
+        "Assume missing dates from context",
+        "Identify unresolved verification gaps"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "05-daily-board-secretariat-productivity-prompts.md",
+          "06-governance-calendar-and-meeting-planning-prompts.md",
+          "07-agenda-board-pack-and-paper-coordination-prompts.md",
+          "08-minutes-resolutions-and-action-tracking-prompts.md",
+          "11-board-correspondence-evaluation-and-induction-prompts.md"
+        ],
+        "source_section": [
+          "Secretariat Operations",
+          "Planning",
+          "Agenda and Board Pack Coordination",
+          "Minutes and Actions",
+          "Board Correspondence"
+        ],
+        "source_prompt_id": [
+          "P001",
+          "P002",
+          "P003",
+          "P006",
+          "P007",
+          "P008"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-FOU-BANK-Q044",
+      "course_id": "BSG-FND-102",
+      "module_id": "BSG-FND-102-M02",
+      "competency_id": "BSG-C009",
+      "difficulty": "MODERATE",
+      "question_type": "SCENARIO_QUESTION",
+      "question": "In the context of board paper workflow, a meeting note records discussion and a request for further information, but the AI draft states that the board approved the proposal. What should the learner do?",
+      "options": [
+        "Accept the statement if the proposal was generally supported",
+        "Change 'approved' to 'noted' without checking",
+        "Return to the source, remove the unsupported approval, and flag the decision status for verification",
+        "Delete the entire minute"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "05-daily-board-secretariat-productivity-prompts.md",
+          "06-governance-calendar-and-meeting-planning-prompts.md",
+          "07-agenda-board-pack-and-paper-coordination-prompts.md",
+          "08-minutes-resolutions-and-action-tracking-prompts.md",
+          "11-board-correspondence-evaluation-and-induction-prompts.md"
+        ],
+        "source_section": [
+          "Secretariat Operations",
+          "Planning",
+          "Agenda and Board Pack Coordination",
+          "Minutes and Actions",
+          "Board Correspondence"
+        ],
+        "source_prompt_id": [
+          "P001",
+          "P002",
+          "P003",
+          "P006",
+          "P007",
+          "P008"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-FOU-BANK-Q046",
+      "course_id": "BSG-FND-102",
+      "module_id": "BSG-FND-102-M04",
+      "competency_id": "BSG-C011",
+      "difficulty": "MODERATE",
+      "question_type": "MULTIPLE_ANSWER_MCQ",
+      "question": "In the context of minutes drafting, which controls are appropriate before relying on an AI-assisted governance output?",
+      "options": [
+        "Verify material facts",
+        "Check confidentiality handling",
+        "Confirm draft or approval status",
+        "Assume missing dates from context",
+        "Identify unresolved verification gaps"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "05-daily-board-secretariat-productivity-prompts.md",
+          "06-governance-calendar-and-meeting-planning-prompts.md",
+          "07-agenda-board-pack-and-paper-coordination-prompts.md",
+          "08-minutes-resolutions-and-action-tracking-prompts.md",
+          "11-board-correspondence-evaluation-and-induction-prompts.md"
+        ],
+        "source_section": [
+          "Secretariat Operations",
+          "Planning",
+          "Agenda and Board Pack Coordination",
+          "Minutes and Actions",
+          "Board Correspondence"
+        ],
+        "source_prompt_id": [
+          "P001",
+          "P002",
+          "P003",
+          "P006",
+          "P007",
+          "P008"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-FOU-BANK-Q048",
+      "course_id": "BSG-FND-102",
+      "module_id": "BSG-FND-102-M06",
+      "competency_id": "BSG-C013",
+      "difficulty": "MODERATE",
+      "question_type": "SCENARIO_QUESTION",
+      "question": "In the context of resolution support, a meeting note records discussion and a request for further information, but the AI draft states that the board approved the proposal. What should the learner do?",
+      "options": [
+        "Accept the statement if the proposal was generally supported",
+        "Change 'approved' to 'noted' without checking",
+        "Return to the source, remove the unsupported approval, and flag the decision status for verification",
+        "Delete the entire minute"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "05-daily-board-secretariat-productivity-prompts.md",
+          "06-governance-calendar-and-meeting-planning-prompts.md",
+          "07-agenda-board-pack-and-paper-coordination-prompts.md",
+          "08-minutes-resolutions-and-action-tracking-prompts.md",
+          "11-board-correspondence-evaluation-and-induction-prompts.md"
+        ],
+        "source_section": [
+          "Secretariat Operations",
+          "Planning",
+          "Agenda and Board Pack Coordination",
+          "Minutes and Actions",
+          "Board Correspondence"
+        ],
+        "source_prompt_id": [
+          "P001",
+          "P002",
+          "P003",
+          "P006",
+          "P007",
+          "P008"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-FOU-BANK-Q050",
+      "course_id": "BSG-FND-102",
+      "module_id": "BSG-FND-102-M02",
+      "competency_id": "BSG-C015",
+      "difficulty": "MODERATE",
+      "question_type": "MULTIPLE_ANSWER_MCQ",
+      "question": "In the context of committee reporting, which controls are appropriate before relying on an AI-assisted governance output?",
+      "options": [
+        "Verify material facts",
+        "Check confidentiality handling",
+        "Confirm draft or approval status",
+        "Assume missing dates from context",
+        "Identify unresolved verification gaps"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "05-daily-board-secretariat-productivity-prompts.md",
+          "06-governance-calendar-and-meeting-planning-prompts.md",
+          "07-agenda-board-pack-and-paper-coordination-prompts.md",
+          "08-minutes-resolutions-and-action-tracking-prompts.md",
+          "11-board-correspondence-evaluation-and-induction-prompts.md"
+        ],
+        "source_section": [
+          "Secretariat Operations",
+          "Planning",
+          "Agenda and Board Pack Coordination",
+          "Minutes and Actions",
+          "Board Correspondence"
+        ],
+        "source_prompt_id": [
+          "P001",
+          "P002",
+          "P003",
+          "P006",
+          "P007",
+          "P008"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-FOU-BANK-Q052",
+      "course_id": "BSG-FND-102",
+      "module_id": "BSG-FND-102-M04",
+      "competency_id": "BSG-C017",
+      "difficulty": "MODERATE",
+      "question_type": "SCENARIO_QUESTION",
+      "question": "In the context of governance correspondence, a meeting note records discussion and a request for further information, but the AI draft states that the board approved the proposal. What should the learner do?",
+      "options": [
+        "Accept the statement if the proposal was generally supported",
+        "Change 'approved' to 'noted' without checking",
+        "Return to the source, remove the unsupported approval, and flag the decision status for verification",
+        "Delete the entire minute"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "05-daily-board-secretariat-productivity-prompts.md",
+          "06-governance-calendar-and-meeting-planning-prompts.md",
+          "07-agenda-board-pack-and-paper-coordination-prompts.md",
+          "08-minutes-resolutions-and-action-tracking-prompts.md",
+          "11-board-correspondence-evaluation-and-induction-prompts.md"
+        ],
+        "source_section": [
+          "Secretariat Operations",
+          "Planning",
+          "Agenda and Board Pack Coordination",
+          "Minutes and Actions",
+          "Board Correspondence"
+        ],
+        "source_prompt_id": [
+          "P001",
+          "P002",
+          "P003",
+          "P006",
+          "P007",
+          "P008"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-FOU-BANK-Q054",
+      "course_id": "BSG-FND-102",
+      "module_id": "BSG-FND-102-M06",
+      "competency_id": "BSG-C019",
+      "difficulty": "MODERATE",
+      "question_type": "MULTIPLE_ANSWER_MCQ",
+      "question": "In the context of compliance support, which controls are appropriate before relying on an AI-assisted governance output?",
+      "options": [
+        "Verify material facts",
+        "Check confidentiality handling",
+        "Confirm draft or approval status",
+        "Assume missing dates from context",
+        "Identify unresolved verification gaps"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "05-daily-board-secretariat-productivity-prompts.md",
+          "06-governance-calendar-and-meeting-planning-prompts.md",
+          "07-agenda-board-pack-and-paper-coordination-prompts.md",
+          "08-minutes-resolutions-and-action-tracking-prompts.md",
+          "11-board-correspondence-evaluation-and-induction-prompts.md"
+        ],
+        "source_section": [
+          "Secretariat Operations",
+          "Planning",
+          "Agenda and Board Pack Coordination",
+          "Minutes and Actions",
+          "Board Correspondence"
+        ],
+        "source_prompt_id": [
+          "P001",
+          "P002",
+          "P003",
+          "P006",
+          "P007",
+          "P008"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-FOU-BANK-Q056",
+      "course_id": "BSG-FND-102",
+      "module_id": "BSG-FND-102-M02",
+      "competency_id": "BSG-C021",
+      "difficulty": "MODERATE",
+      "question_type": "SCENARIO_QUESTION",
+      "question": "In the context of director induction, a meeting note records discussion and a request for further information, but the AI draft states that the board approved the proposal. What should the learner do?",
+      "options": [
+        "Accept the statement if the proposal was generally supported",
+        "Change 'approved' to 'noted' without checking",
+        "Return to the source, remove the unsupported approval, and flag the decision status for verification",
+        "Delete the entire minute"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "05-daily-board-secretariat-productivity-prompts.md",
+          "06-governance-calendar-and-meeting-planning-prompts.md",
+          "07-agenda-board-pack-and-paper-coordination-prompts.md",
+          "08-minutes-resolutions-and-action-tracking-prompts.md",
+          "11-board-correspondence-evaluation-and-induction-prompts.md"
+        ],
+        "source_section": [
+          "Secretariat Operations",
+          "Planning",
+          "Agenda and Board Pack Coordination",
+          "Minutes and Actions",
+          "Board Correspondence"
+        ],
+        "source_prompt_id": [
+          "P001",
+          "P002",
+          "P003",
+          "P006",
+          "P007",
+          "P008"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-FOU-BANK-Q058",
+      "course_id": "BSG-FND-102",
+      "module_id": "BSG-FND-102-M04",
+      "competency_id": "BSG-C023",
+      "difficulty": "MODERATE",
+      "question_type": "MULTIPLE_ANSWER_MCQ",
+      "question": "In the context of version control, which controls are appropriate before relying on an AI-assisted governance output?",
+      "options": [
+        "Verify material facts",
+        "Check confidentiality handling",
+        "Confirm draft or approval status",
+        "Assume missing dates from context",
+        "Identify unresolved verification gaps"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "05-daily-board-secretariat-productivity-prompts.md",
+          "06-governance-calendar-and-meeting-planning-prompts.md",
+          "07-agenda-board-pack-and-paper-coordination-prompts.md",
+          "08-minutes-resolutions-and-action-tracking-prompts.md",
+          "11-board-correspondence-evaluation-and-induction-prompts.md"
+        ],
+        "source_section": [
+          "Secretariat Operations",
+          "Planning",
+          "Agenda and Board Pack Coordination",
+          "Minutes and Actions",
+          "Board Correspondence"
+        ],
+        "source_prompt_id": [
+          "P001",
+          "P002",
+          "P003",
+          "P006",
+          "P007",
+          "P008"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-FOU-BANK-Q060",
+      "course_id": "BSG-FND-102",
+      "module_id": "BSG-FND-102-M06",
+      "competency_id": "BSG-C025",
+      "difficulty": "MODERATE",
+      "question_type": "SCENARIO_QUESTION",
+      "question": "In the context of records auditability, a meeting note records discussion and a request for further information, but the AI draft states that the board approved the proposal. What should the learner do?",
+      "options": [
+        "Accept the statement if the proposal was generally supported",
+        "Change 'approved' to 'noted' without checking",
+        "Return to the source, remove the unsupported approval, and flag the decision status for verification",
+        "Delete the entire minute"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "05-daily-board-secretariat-productivity-prompts.md",
+          "06-governance-calendar-and-meeting-planning-prompts.md",
+          "07-agenda-board-pack-and-paper-coordination-prompts.md",
+          "08-minutes-resolutions-and-action-tracking-prompts.md",
+          "11-board-correspondence-evaluation-and-induction-prompts.md"
+        ],
+        "source_section": [
+          "Secretariat Operations",
+          "Planning",
+          "Agenda and Board Pack Coordination",
+          "Minutes and Actions",
+          "Board Correspondence"
+        ],
+        "source_prompt_id": [
+          "P001",
+          "P002",
+          "P003",
+          "P006",
+          "P007",
+          "P008"
+        ]
+      }
+    }
+  ]
+}

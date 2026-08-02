@@ -1,0 +1,356 @@
+{
+  "course_id": "BSG-SNR-302",
+  "modules": [
+    {
+      "module_id": "BSG-SNR-302-M01",
+      "module_title": "Advanced Professional Governance Judgment",
+      "module_description": "Develops capability in Advanced Professional Governance Judgment.",
+      "learning_objectives": [
+        "Apply Advanced Professional Governance Judgment safely and professionally",
+        "Evaluate AI-supported outputs",
+        "Identify verification and escalation requirements"
+      ],
+      "competencies": [],
+      "source_references": {
+        "course_id": "BSG-SNR-302",
+        "source_chapter": [
+          "12-confidentiality-ethics-and-professional-growth-prompts.md",
+          "15-sample-outputs-and-secretariat-review-checklists.md"
+        ],
+        "source_section": [
+          "Ethics and Professional Practice",
+          "Section Review Checklist"
+        ],
+        "source_prompt_id": [
+          "P176",
+          "P178",
+          "P179",
+          "P180",
+          "P181",
+          "P182",
+          "P183",
+          "P184",
+          "P185",
+          "P186",
+          "P187",
+          "P188",
+          "P189",
+          "P190",
+          "P198",
+          "P199",
+          "P200"
+        ]
+      },
+      "lessons": [
+        {
+          "lesson_id": "BSG-SNR-302-M01-L01",
+          "lesson_title": "Facts, Authority, Risk, Options and Escalation",
+          "file": "modules/module-01/lesson-01.md"
+        }
+      ],
+      "prompt_lab": "modules/module-01/prompt-lab.json",
+      "assessment": "modules/module-01/assessment_public.json"
+    },
+    {
+      "module_id": "BSG-SNR-302-M02",
+      "module_title": "AI Output Assurance",
+      "module_description": "Develops capability in AI Output Assurance.",
+      "learning_objectives": [
+        "Apply AI Output Assurance safely and professionally",
+        "Evaluate AI-supported outputs",
+        "Identify verification and escalation requirements"
+      ],
+      "competencies": [],
+      "source_references": {
+        "course_id": "BSG-SNR-302",
+        "source_chapter": [
+          "12-confidentiality-ethics-and-professional-growth-prompts.md",
+          "15-sample-outputs-and-secretariat-review-checklists.md"
+        ],
+        "source_section": [
+          "Ethics and Professional Practice",
+          "Section Review Checklist"
+        ],
+        "source_prompt_id": [
+          "P176",
+          "P178",
+          "P179",
+          "P180",
+          "P181",
+          "P182",
+          "P183",
+          "P184",
+          "P185",
+          "P186",
+          "P187",
+          "P188",
+          "P189",
+          "P190",
+          "P198",
+          "P199",
+          "P200"
+        ]
+      },
+      "lessons": [
+        {
+          "lesson_id": "BSG-SNR-302-M02-L01",
+          "lesson_title": "Designing an AI Output Assurance Protocol",
+          "file": "modules/module-02/lesson-01.md"
+        }
+      ],
+      "prompt_lab": "modules/module-02/prompt-lab.json",
+      "assessment": "modules/module-02/assessment_public.json"
+    },
+    {
+      "module_id": "BSG-SNR-302-M03",
+      "module_title": "Sensitive Matter Control",
+      "module_description": "Develops capability in Sensitive Matter Control.",
+      "learning_objectives": [
+        "Apply Sensitive Matter Control safely and professionally",
+        "Evaluate AI-supported outputs",
+        "Identify verification and escalation requirements"
+      ],
+      "competencies": [],
+      "source_references": {
+        "course_id": "BSG-SNR-302",
+        "source_chapter": [
+          "12-confidentiality-ethics-and-professional-growth-prompts.md",
+          "15-sample-outputs-and-secretariat-review-checklists.md"
+        ],
+        "source_section": [
+          "Ethics and Professional Practice",
+          "Section Review Checklist"
+        ],
+        "source_prompt_id": [
+          "P176",
+          "P178",
+          "P179",
+          "P180",
+          "P181",
+          "P182",
+          "P183",
+          "P184",
+          "P185",
+          "P186",
+          "P187",
+          "P188",
+          "P189",
+          "P190",
+          "P198",
+          "P199",
+          "P200"
+        ]
+      },
+      "lessons": [
+        {
+          "lesson_id": "BSG-SNR-302-M03-L01",
+          "lesson_title": "AI Use Decisions for Restricted Information",
+          "file": "modules/module-03/lesson-01.md"
+        }
+      ],
+      "prompt_lab": "modules/module-03/prompt-lab.json",
+      "assessment": "modules/module-03/assessment_public.json"
+    },
+    {
+      "module_id": "BSG-SNR-302-M04",
+      "module_title": "Conflict and Governance Risk",
+      "module_description": "Develops capability in Conflict and Governance Risk.",
+      "learning_objectives": [
+        "Apply Conflict and Governance Risk safely and professionally",
+        "Evaluate AI-supported outputs",
+        "Identify verification and escalation requirements"
+      ],
+      "competencies": [],
+      "source_references": {
+        "course_id": "BSG-SNR-302",
+        "source_chapter": [
+          "12-confidentiality-ethics-and-professional-growth-prompts.md",
+          "15-sample-outputs-and-secretariat-review-checklists.md"
+        ],
+        "source_section": [
+          "Ethics and Professional Practice",
+          "Section Review Checklist"
+        ],
+        "source_prompt_id": [
+          "P176",
+          "P178",
+          "P179",
+          "P180",
+          "P181",
+          "P182",
+          "P183",
+          "P184",
+          "P185",
+          "P186",
+          "P187",
+          "P188",
+          "P189",
+          "P190",
+          "P198",
+          "P199",
+          "P200"
+        ]
+      },
+      "lessons": [
+        {
+          "lesson_id": "BSG-SNR-302-M04-L01",
+          "lesson_title": "Preserving Tentative and Verified Conflict Information",
+          "file": "modules/module-04/lesson-01.md"
+        }
+      ],
+      "prompt_lab": "modules/module-04/prompt-lab.json",
+      "assessment": "modules/module-04/assessment_public.json"
+    },
+    {
+      "module_id": "BSG-SNR-302-M05",
+      "module_title": "Records Integrity and Auditability",
+      "module_description": "Develops capability in Records Integrity and Auditability.",
+      "learning_objectives": [
+        "Apply Records Integrity and Auditability safely and professionally",
+        "Evaluate AI-supported outputs",
+        "Identify verification and escalation requirements"
+      ],
+      "competencies": [],
+      "source_references": {
+        "course_id": "BSG-SNR-302",
+        "source_chapter": [
+          "12-confidentiality-ethics-and-professional-growth-prompts.md",
+          "15-sample-outputs-and-secretariat-review-checklists.md"
+        ],
+        "source_section": [
+          "Ethics and Professional Practice",
+          "Section Review Checklist"
+        ],
+        "source_prompt_id": [
+          "P176",
+          "P178",
+          "P179",
+          "P180",
+          "P181",
+          "P182",
+          "P183",
+          "P184",
+          "P185",
+          "P186",
+          "P187",
+          "P188",
+          "P189",
+          "P190",
+          "P198",
+          "P199",
+          "P200"
+        ]
+      },
+      "lessons": [
+        {
+          "lesson_id": "BSG-SNR-302-M05-L01",
+          "lesson_title": "Source-to-Record Traceability",
+          "file": "modules/module-05/lesson-01.md"
+        }
+      ],
+      "prompt_lab": "modules/module-05/prompt-lab.json",
+      "assessment": "modules/module-05/assessment_public.json"
+    },
+    {
+      "module_id": "BSG-SNR-302-M06",
+      "module_title": "Governance Review and Escalation",
+      "module_description": "Develops capability in Governance Review and Escalation.",
+      "learning_objectives": [
+        "Apply Governance Review and Escalation safely and professionally",
+        "Evaluate AI-supported outputs",
+        "Identify verification and escalation requirements"
+      ],
+      "competencies": [],
+      "source_references": {
+        "course_id": "BSG-SNR-302",
+        "source_chapter": [
+          "12-confidentiality-ethics-and-professional-growth-prompts.md",
+          "15-sample-outputs-and-secretariat-review-checklists.md"
+        ],
+        "source_section": [
+          "Ethics and Professional Practice",
+          "Section Review Checklist"
+        ],
+        "source_prompt_id": [
+          "P176",
+          "P178",
+          "P179",
+          "P180",
+          "P181",
+          "P182",
+          "P183",
+          "P184",
+          "P185",
+          "P186",
+          "P187",
+          "P188",
+          "P189",
+          "P190",
+          "P198",
+          "P199",
+          "P200"
+        ]
+      },
+      "lessons": [
+        {
+          "lesson_id": "BSG-SNR-302-M06-L01",
+          "lesson_title": "Escalation Matrix Design",
+          "file": "modules/module-06/lesson-01.md"
+        }
+      ],
+      "prompt_lab": "modules/module-06/prompt-lab.json",
+      "assessment": "modules/module-06/assessment_public.json"
+    },
+    {
+      "module_id": "BSG-SNR-302-M07",
+      "module_title": "Senior Judgment Simulation",
+      "module_description": "Develops capability in Senior Judgment Simulation.",
+      "learning_objectives": [
+        "Apply Senior Judgment Simulation safely and professionally",
+        "Evaluate AI-supported outputs",
+        "Identify verification and escalation requirements"
+      ],
+      "competencies": [],
+      "source_references": {
+        "course_id": "BSG-SNR-302",
+        "source_chapter": [
+          "12-confidentiality-ethics-and-professional-growth-prompts.md",
+          "15-sample-outputs-and-secretariat-review-checklists.md"
+        ],
+        "source_section": [
+          "Ethics and Professional Practice",
+          "Section Review Checklist"
+        ],
+        "source_prompt_id": [
+          "P176",
+          "P178",
+          "P179",
+          "P180",
+          "P181",
+          "P182",
+          "P183",
+          "P184",
+          "P185",
+          "P186",
+          "P187",
+          "P188",
+          "P189",
+          "P190",
+          "P198",
+          "P199",
+          "P200"
+        ]
+      },
+      "lessons": [
+        {
+          "lesson_id": "BSG-SNR-302-M07-L01",
+          "lesson_title": "Ardent Infrastructure Holdings Governance Week",
+          "file": "modules/module-07/lesson-01.md"
+        }
+      ],
+      "prompt_lab": "modules/module-07/prompt-lab.json",
+      "assessment": "modules/module-07/assessment_public.json"
+    }
+  ],
+  "status": "PRODUCTION_CONTENT_EMITTED"
+}

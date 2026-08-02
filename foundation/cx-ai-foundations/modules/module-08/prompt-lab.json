@@ -1,0 +1,5 @@
+{
+  "module_id": "M08",
+  "status": "CURATION_REQUIRED",
+  "instruction": "Bind exact source Prompt OS prompt IDs during the source-curation pass; use only fictional/anonymized data."
+}

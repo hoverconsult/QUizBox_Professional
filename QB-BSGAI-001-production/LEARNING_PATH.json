@@ -1,0 +1,41 @@
+{
+  "track_id": "QB-BSGAI-001",
+  "default_sequence": [
+    "BSG-FND-101",
+    "BSG-FND-102",
+    "BSG-INT-201",
+    "BSG-INT-202",
+    "BSG-INT-203",
+    "BSG-INT-204",
+    "BSG-INT-205",
+    "BSG-SNR-301",
+    "BSG-SNR-302",
+    "BSG-SNR-303"
+  ],
+  "levels": {
+    "FOUNDATION": [
+      "BSG-FND-101",
+      "BSG-FND-102"
+    ],
+    "INTERMEDIATE": [
+      "BSG-INT-201",
+      "BSG-INT-202",
+      "BSG-INT-203",
+      "BSG-INT-204",
+      "BSG-INT-205"
+    ],
+    "SENIOR": [
+      "BSG-SNR-301",
+      "BSG-SNR-302",
+      "BSG-SNR-303"
+    ]
+  },
+  "competency_states": [
+    "NOT_STARTED",
+    "DEVELOPING",
+    "DEMONSTRATED",
+    "PROFICIENT",
+    "ADVANCED"
+  ],
+  "capstone": "BSG-CAP-301"
+}

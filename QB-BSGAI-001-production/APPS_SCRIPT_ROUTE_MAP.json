@@ -1,0 +1,53 @@
+{
+  "status": "REFERENCE_MAPPING_NOT_LIVE_ENDPOINTS",
+  "routes": [
+    {
+      "operation": "discover_tracks",
+      "method": "GET",
+      "logical_route": "/tracks",
+      "returns": "Array of TRACK_DISCOVERY_MANIFEST objects"
+    },
+    {
+      "operation": "get_track",
+      "method": "GET",
+      "logical_route": "/tracks/{track_id}",
+      "returns": "Track identity, levels, role bundles and course references"
+    },
+    {
+      "operation": "get_course",
+      "method": "GET",
+      "logical_route": "/tracks/{track_id}/courses/{course_id}",
+      "returns": "Authorized course manifest"
+    },
+    {
+      "operation": "get_modules",
+      "method": "GET",
+      "logical_route": "/tracks/{track_id}/courses/{course_id}/modules",
+      "returns": "Authorized module index"
+    },
+    {
+      "operation": "get_lesson",
+      "method": "GET",
+      "logical_route": "/tracks/{track_id}/courses/{course_id}/modules/{module_id}/lessons/{lesson_id}",
+      "returns": "Authorized lesson content"
+    },
+    {
+      "operation": "get_assessment",
+      "method": "GET",
+      "logical_route": "/tracks/{track_id}/courses/{course_id}/assessment",
+      "returns": "Public assessment only"
+    },
+    {
+      "operation": "submit_assessment",
+      "method": "POST",
+      "logical_route": "/tracks/{track_id}/courses/{course_id}/assessment/submit",
+      "returns": "Score, competency evidence, remediation state; private keys remain server-side"
+    },
+    {
+      "operation": "get_progress",
+      "method": "GET",
+      "logical_route": "/tracks/{track_id}/progress",
+      "returns": "Course and competency progress using existing platform persistence"
+    }
+  ]
+}

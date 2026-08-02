@@ -1,0 +1,419 @@
+{
+  "course_id": "BSG-INT-204",
+  "modules": [
+    {
+      "module_id": "BSG-INT-204-M01",
+      "module_title": "Committee Secretariat Workflows",
+      "module_description": "Develops capability in Committee Secretariat Workflows.",
+      "learning_objectives": [
+        "Apply Committee Secretariat Workflows safely and professionally",
+        "Evaluate AI-supported outputs",
+        "Identify verification and escalation requirements"
+      ],
+      "competencies": [],
+      "source_references": {
+        "course_id": "BSG-INT-204",
+        "source_chapter": [
+          "09-committee-coordination-and-director-support-prompts.md",
+          "11-board-correspondence-evaluation-and-induction-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Committee Coordination",
+          "Director Support",
+          "Board Correspondence",
+          "Evaluation",
+          "Induction"
+        ],
+        "source_prompt_id": [
+          "P004",
+          "P010",
+          "P018",
+          "P022",
+          "P110",
+          "P116",
+          "P117",
+          "P119",
+          "P121",
+          "P123",
+          "P124",
+          "P151",
+          "P152",
+          "P155",
+          "P157",
+          "P159",
+          "P161",
+          "P162",
+          "P223",
+          "P224",
+          "P225",
+          "P226"
+        ]
+      },
+      "lessons": [
+        {
+          "lesson_id": "BSG-INT-204-M01-L01",
+          "lesson_title": "Committee Meeting Cycle Coordination",
+          "file": "modules/module-01/lesson-01.md"
+        }
+      ],
+      "prompt_lab": "modules/module-01/prompt-lab.json",
+      "assessment": "modules/module-01/assessment_public.json"
+    },
+    {
+      "module_id": "BSG-INT-204-M02",
+      "module_title": "Committee-to-Board Reporting",
+      "module_description": "Develops capability in Committee-to-Board Reporting.",
+      "learning_objectives": [
+        "Apply Committee-to-Board Reporting safely and professionally",
+        "Evaluate AI-supported outputs",
+        "Identify verification and escalation requirements"
+      ],
+      "competencies": [],
+      "source_references": {
+        "course_id": "BSG-INT-204",
+        "source_chapter": [
+          "09-committee-coordination-and-director-support-prompts.md",
+          "11-board-correspondence-evaluation-and-induction-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Committee Coordination",
+          "Director Support",
+          "Board Correspondence",
+          "Evaluation",
+          "Induction"
+        ],
+        "source_prompt_id": [
+          "P004",
+          "P010",
+          "P018",
+          "P022",
+          "P110",
+          "P116",
+          "P117",
+          "P119",
+          "P121",
+          "P123",
+          "P124",
+          "P151",
+          "P152",
+          "P155",
+          "P157",
+          "P159",
+          "P161",
+          "P162",
+          "P223",
+          "P224",
+          "P225",
+          "P226"
+        ]
+      },
+      "lessons": [
+        {
+          "lesson_id": "BSG-INT-204-M02-L01",
+          "lesson_title": "Preserving Recommendation and Decision Boundaries",
+          "file": "modules/module-02/lesson-01.md"
+        }
+      ],
+      "prompt_lab": "modules/module-02/prompt-lab.json",
+      "assessment": "modules/module-02/assessment_public.json"
+    },
+    {
+      "module_id": "BSG-INT-204-M03",
+      "module_title": "Director Information and Chair Support",
+      "module_description": "Develops capability in Director Information and Chair Support.",
+      "learning_objectives": [
+        "Apply Director Information and Chair Support safely and professionally",
+        "Evaluate AI-supported outputs",
+        "Identify verification and escalation requirements"
+      ],
+      "competencies": [],
+      "source_references": {
+        "course_id": "BSG-INT-204",
+        "source_chapter": [
+          "09-committee-coordination-and-director-support-prompts.md",
+          "11-board-correspondence-evaluation-and-induction-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Committee Coordination",
+          "Director Support",
+          "Board Correspondence",
+          "Evaluation",
+          "Induction"
+        ],
+        "source_prompt_id": [
+          "P004",
+          "P010",
+          "P018",
+          "P022",
+          "P110",
+          "P116",
+          "P117",
+          "P119",
+          "P121",
+          "P123",
+          "P124",
+          "P151",
+          "P152",
+          "P155",
+          "P157",
+          "P159",
+          "P161",
+          "P162",
+          "P223",
+          "P224",
+          "P225",
+          "P226"
+        ]
+      },
+      "lessons": [
+        {
+          "lesson_id": "BSG-INT-204-M03-L01",
+          "lesson_title": "Director Request Triage and Escalation",
+          "file": "modules/module-03/lesson-01.md"
+        }
+      ],
+      "prompt_lab": "modules/module-03/prompt-lab.json",
+      "assessment": "modules/module-03/assessment_public.json"
+    },
+    {
+      "module_id": "BSG-INT-204-M04",
+      "module_title": "Formal and Confidential Correspondence",
+      "module_description": "Develops capability in Formal and Confidential Correspondence.",
+      "learning_objectives": [
+        "Apply Formal and Confidential Correspondence safely and professionally",
+        "Evaluate AI-supported outputs",
+        "Identify verification and escalation requirements"
+      ],
+      "competencies": [],
+      "source_references": {
+        "course_id": "BSG-INT-204",
+        "source_chapter": [
+          "09-committee-coordination-and-director-support-prompts.md",
+          "11-board-correspondence-evaluation-and-induction-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Committee Coordination",
+          "Director Support",
+          "Board Correspondence",
+          "Evaluation",
+          "Induction"
+        ],
+        "source_prompt_id": [
+          "P004",
+          "P010",
+          "P018",
+          "P022",
+          "P110",
+          "P116",
+          "P117",
+          "P119",
+          "P121",
+          "P123",
+          "P124",
+          "P151",
+          "P152",
+          "P155",
+          "P157",
+          "P159",
+          "P161",
+          "P162",
+          "P223",
+          "P224",
+          "P225",
+          "P226"
+        ]
+      },
+      "lessons": [
+        {
+          "lesson_id": "BSG-INT-204-M04-L01",
+          "lesson_title": "Sensitive Governance Communication",
+          "file": "modules/module-04/lesson-01.md"
+        }
+      ],
+      "prompt_lab": "modules/module-04/prompt-lab.json",
+      "assessment": "modules/module-04/assessment_public.json"
+    },
+    {
+      "module_id": "BSG-INT-204-M05",
+      "module_title": "Board Evaluation Administration",
+      "module_description": "Develops capability in Board Evaluation Administration.",
+      "learning_objectives": [
+        "Apply Board Evaluation Administration safely and professionally",
+        "Evaluate AI-supported outputs",
+        "Identify verification and escalation requirements"
+      ],
+      "competencies": [],
+      "source_references": {
+        "course_id": "BSG-INT-204",
+        "source_chapter": [
+          "09-committee-coordination-and-director-support-prompts.md",
+          "11-board-correspondence-evaluation-and-induction-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Committee Coordination",
+          "Director Support",
+          "Board Correspondence",
+          "Evaluation",
+          "Induction"
+        ],
+        "source_prompt_id": [
+          "P004",
+          "P010",
+          "P018",
+          "P022",
+          "P110",
+          "P116",
+          "P117",
+          "P119",
+          "P121",
+          "P123",
+          "P124",
+          "P151",
+          "P152",
+          "P155",
+          "P157",
+          "P159",
+          "P161",
+          "P162",
+          "P223",
+          "P224",
+          "P225",
+          "P226"
+        ]
+      },
+      "lessons": [
+        {
+          "lesson_id": "BSG-INT-204-M05-L01",
+          "lesson_title": "Evaluation Logistics and Evidence Control",
+          "file": "modules/module-05/lesson-01.md"
+        }
+      ],
+      "prompt_lab": "modules/module-05/prompt-lab.json",
+      "assessment": "modules/module-05/assessment_public.json"
+    },
+    {
+      "module_id": "BSG-INT-204-M06",
+      "module_title": "Director Induction Coordination",
+      "module_description": "Develops capability in Director Induction Coordination.",
+      "learning_objectives": [
+        "Apply Director Induction Coordination safely and professionally",
+        "Evaluate AI-supported outputs",
+        "Identify verification and escalation requirements"
+      ],
+      "competencies": [],
+      "source_references": {
+        "course_id": "BSG-INT-204",
+        "source_chapter": [
+          "09-committee-coordination-and-director-support-prompts.md",
+          "11-board-correspondence-evaluation-and-induction-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Committee Coordination",
+          "Director Support",
+          "Board Correspondence",
+          "Evaluation",
+          "Induction"
+        ],
+        "source_prompt_id": [
+          "P004",
+          "P010",
+          "P018",
+          "P022",
+          "P110",
+          "P116",
+          "P117",
+          "P119",
+          "P121",
+          "P123",
+          "P124",
+          "P151",
+          "P152",
+          "P155",
+          "P157",
+          "P159",
+          "P161",
+          "P162",
+          "P223",
+          "P224",
+          "P225",
+          "P226"
+        ]
+      },
+      "lessons": [
+        {
+          "lesson_id": "BSG-INT-204-M06-L01",
+          "lesson_title": "Induction Planning and Completion Tracking",
+          "file": "modules/module-06/lesson-01.md"
+        }
+      ],
+      "prompt_lab": "modules/module-06/prompt-lab.json",
+      "assessment": "modules/module-06/assessment_public.json"
+    },
+    {
+      "module_id": "BSG-INT-204-M07",
+      "module_title": "Integrated Committee and Director Simulation",
+      "module_description": "Develops capability in Integrated Committee and Director Simulation.",
+      "learning_objectives": [
+        "Apply Integrated Committee and Director Simulation safely and professionally",
+        "Evaluate AI-supported outputs",
+        "Identify verification and escalation requirements"
+      ],
+      "competencies": [],
+      "source_references": {
+        "course_id": "BSG-INT-204",
+        "source_chapter": [
+          "09-committee-coordination-and-director-support-prompts.md",
+          "11-board-correspondence-evaluation-and-induction-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Committee Coordination",
+          "Director Support",
+          "Board Correspondence",
+          "Evaluation",
+          "Induction"
+        ],
+        "source_prompt_id": [
+          "P004",
+          "P010",
+          "P018",
+          "P022",
+          "P110",
+          "P116",
+          "P117",
+          "P119",
+          "P121",
+          "P123",
+          "P124",
+          "P151",
+          "P152",
+          "P155",
+          "P157",
+          "P159",
+          "P161",
+          "P162",
+          "P223",
+          "P224",
+          "P225",
+          "P226"
+        ]
+      },
+      "lessons": [
+        {
+          "lesson_id": "BSG-INT-204-M07-L01",
+          "lesson_title": "Risk and Governance Committee Practical Assignment",
+          "file": "modules/module-07/lesson-01.md"
+        }
+      ],
+      "prompt_lab": "modules/module-07/prompt-lab.json",
+      "assessment": "modules/module-07/assessment_public.json"
+    }
+  ],
+  "status": "PRODUCTION_CONTENT_EMITTED"
+}

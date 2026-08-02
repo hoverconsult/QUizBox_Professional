@@ -1,0 +1,54 @@
+{
+  "track_id": "QB-BSGAI-001",
+  "track_slug": "board-secretariat-governance-ai-capability",
+  "track_name": "Board Secretariat & Governance AI Capability Track",
+  "academy_name": "Board Secretariat & Governance Academy",
+  "professional_domain": "Board Secretariat and Corporate Governance",
+  "industry": "Cross-industry corporate governance",
+  "target_professions": [
+    "Board Secretary",
+    "Company Secretary",
+    "Governance Officer",
+    "Committee Secretary",
+    "Board Administrator",
+    "Head of Governance"
+  ],
+  "foundation_course_name": "Board Secretariat AI Foundations Practitioner",
+  "intermediate_program_name": "Applied Board Secretariat & Governance AI Professional",
+  "senior_program_name": "Board Governance AI Strategy & Secretariat Transformation Leader",
+  "short_description": "A progressive AI capability track for safe, controlled and professionally accountable board secretariat and governance work.",
+  "source_book": "Board Secretary Prompt OS",
+  "source_author": "Ransford Eddy Mensah",
+  "source_publisher": "Dataformatic",
+  "available_levels": [
+    "FOUNDATION",
+    "INTERMEDIATE",
+    "SENIOR"
+  ],
+  "foundation_course": [
+    "BSG-FND-101",
+    "BSG-FND-102"
+  ],
+  "intermediate_courses": [
+    "BSG-INT-201",
+    "BSG-INT-202",
+    "BSG-INT-203",
+    "BSG-INT-204",
+    "BSG-INT-205"
+  ],
+  "senior_courses": [
+    "BSG-SNR-301",
+    "BSG-SNR-302",
+    "BSG-SNR-303"
+  ],
+  "role_bundles": [
+    "BSG-BND-001",
+    "BSG-BND-002",
+    "BSG-BND-003",
+    "BSG-BND-004",
+    "BSG-BND-005",
+    "BSG-BND-006"
+  ],
+  "status": "ACTIVE",
+  "cover_image": null
+}

@@ -1,0 +1,36 @@
+{
+  "scriptId": "REPLACE_WITH_SCRIPT_ID_FROM_PROJECT_SETTINGS",
+  "rootDir": "apps-script",
+  "filePushOrder": [
+    "apps-script/Config.gs",
+    "apps-script/Utils.gs",
+    "apps-script/Response.gs",
+    "apps-script/SheetsStore.gs",
+    "apps-script/Audit.gs",
+    "apps-script/Auth.gs",
+    "apps-script/Registry.gs",
+    "apps-script/Courses.gs",
+    "apps-script/Commercial.gs",
+    "apps-script/Enrollments.gs",
+    "apps-script/Progress.gs",
+    "apps-script/Competencies.gs",
+    "apps-script/Assessments.gs",
+    "apps-script/Certificates.gs",
+    "apps-script/PromptLabs.gs",
+    "apps-script/Users.gs",
+    "apps-script/Dashboard.gs",
+    "apps-script/Admin.gs",
+    "apps-script/Router.gs",
+    "apps-script/Setup.gs",
+    "apps-script/Code.gs"
+  ],
+  "scriptExtensions": [
+    ".gs"
+  ],
+  "htmlExtensions": [
+    ".html"
+  ],
+  "jsonExtensions": [
+    ".json"
+  ]
+}

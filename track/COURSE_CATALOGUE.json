@@ -1,0 +1,109 @@
+{
+  "track_id": "QB-CX",
+  "courses": [
+    {
+      "course_id": "QB-CX-FND-001",
+      "title": "CX & AI Foundations Practitioner",
+      "level": "foundation",
+      "access_type": "FREE",
+      "product_id": null,
+      "status": "draft"
+    },
+    {
+      "course_id": "QB-CX-INT-001",
+      "title": "Voice of Customer & Customer Feedback",
+      "level": "intermediate",
+      "access_type": "PREMIUM",
+      "product_id": "QB-CX-INT-001",
+      "status": "draft"
+    },
+    {
+      "course_id": "QB-CX-INT-002",
+      "title": "Complaint Management & Service Recovery",
+      "level": "intermediate",
+      "access_type": "PREMIUM",
+      "product_id": "QB-CX-INT-002",
+      "status": "draft"
+    },
+    {
+      "course_id": "QB-CX-INT-003",
+      "title": "Customer Journey Mapping & Service Design",
+      "level": "intermediate",
+      "access_type": "PREMIUM",
+      "product_id": "QB-CX-INT-003",
+      "status": "draft"
+    },
+    {
+      "course_id": "QB-CX-INT-004",
+      "title": "CX Analytics, Reporting & Insight",
+      "level": "intermediate",
+      "access_type": "PREMIUM",
+      "product_id": "QB-CX-INT-004",
+      "status": "draft"
+    },
+    {
+      "course_id": "QB-CX-INT-005",
+      "title": "Frontline Coaching & Quality Management",
+      "level": "intermediate",
+      "access_type": "PREMIUM",
+      "product_id": "QB-CX-INT-005",
+      "status": "draft"
+    },
+    {
+      "course_id": "QB-CX-INT-006",
+      "title": "Retention, Loyalty & Customer Education",
+      "level": "intermediate",
+      "access_type": "PREMIUM",
+      "product_id": "QB-CX-INT-006",
+      "status": "draft"
+    },
+    {
+      "course_id": "QB-CX-INT-007",
+      "title": "Root Cause & Experience Improvement",
+      "level": "intermediate",
+      "access_type": "PREMIUM",
+      "product_id": "QB-CX-INT-007",
+      "status": "draft"
+    },
+    {
+      "course_id": "QB-CX-SNR-001",
+      "title": "CX Strategy & Management",
+      "level": "senior",
+      "access_type": "PREMIUM",
+      "product_id": "QB-CX-SNR-001",
+      "status": "draft"
+    },
+    {
+      "course_id": "QB-CX-SNR-002",
+      "title": "CX Leadership & Governance",
+      "level": "senior",
+      "access_type": "PREMIUM",
+      "product_id": "QB-CX-SNR-002",
+      "status": "draft"
+    },
+    {
+      "course_id": "QB-CX-SNR-003",
+      "title": "360\u00b0 Experience Management",
+      "level": "senior",
+      "access_type": "PREMIUM",
+      "product_id": "QB-CX-SNR-003",
+      "status": "draft"
+    },
+    {
+      "course_id": "QB-CX-SNR-004",
+      "title": "CX Transformation & Maturity",
+      "level": "senior",
+      "access_type": "PREMIUM",
+      "product_id": "QB-CX-SNR-004",
+      "status": "draft"
+    },
+    {
+      "course_id": "QB-CX-SNR-005",
+      "title": "Enterprise Experience Design",
+      "level": "senior",
+      "access_type": "PREMIUM",
+      "product_id": "QB-CX-SNR-005",
+      "status": "draft"
+    }
+  ]
+}

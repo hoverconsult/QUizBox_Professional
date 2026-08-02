@@ -1,0 +1,11 @@
+{
+  "name": "QuizBox Solutions",
+  "short_name": "QuizBox",
+  "description": "Multi-track professional capability learning.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f7f4ed",
+  "theme_color": "#132f2b",
+  "icons": []
+}
+

@@ -1,0 +1,56 @@
+{
+  "suite_id": "QB-BSGAI-001-INTEGRATION",
+  "status": "TO_RUN_IN_LIVE_OR_STAGING_QUIZBOX_ENVIRONMENT",
+  "test_cases": [
+    {
+      "id": "IT-001",
+      "name": "Track discovery",
+      "expected": "QB-BSGAI-001 appears once with all three levels."
+    },
+    {
+      "id": "IT-002",
+      "name": "Foundation free access",
+      "expected": "BSG-FND-101 and BSG-FND-102 content opens without premium entitlement."
+    },
+    {
+      "id": "IT-003",
+      "name": "Intermediate access denial",
+      "expected": "Non-entitled learner cannot retrieve premium lesson content."
+    },
+    {
+      "id": "IT-004",
+      "name": "Senior access denial",
+      "expected": "Non-entitled learner cannot retrieve senior lesson content."
+    },
+    {
+      "id": "IT-005",
+      "name": "Premium entitlement",
+      "expected": "Entitled learner can retrieve authorized premium course content."
+    },
+    {
+      "id": "IT-006",
+      "name": "Payment registry resolution",
+      "expected": "Premium product_id resolves through existing registry; course JSON contains no price."
+    },
+    {
+      "id": "IT-007",
+      "name": "Answer key isolation",
+      "expected": "No learner-facing response contains private answer keys or their file identifiers."
+    },
+    {
+      "id": "IT-008",
+      "name": "Assessment scoring",
+      "expected": "Submission is checked server-side and returns score/progress without exposing answers."
+    },
+    {
+      "id": "IT-009",
+      "name": "Lesson routing",
+      "expected": "All 84 emitted lessons resolve through existing content routing."
+    },
+    {
+      "id": "IT-010",
+      "name": "Regression",
+      "expected": "Previously published tracks and user progress remain unaffected."
+    }
+  ]
+}

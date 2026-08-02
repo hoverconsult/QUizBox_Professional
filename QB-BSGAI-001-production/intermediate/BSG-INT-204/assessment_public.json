@@ -1,0 +1,769 @@
+{
+  "assessment_id": "BSG-INT-204-FINAL",
+  "course_id": "BSG-INT-204",
+  "visibility": "PUBLIC",
+  "pass_mark": 70,
+  "question_count": 20,
+  "questions": [
+    {
+      "question_id": "BSG-INT-BANK-Q004",
+      "course_id": "BSG-INT-204",
+      "module_id": "BSG-INT-204-M04",
+      "competency_id": "BSG-C004",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "SCENARIO_QUESTION",
+      "question": "An AI-generated action tracker assigns an owner who was not named in the source notes. What is the correct workflow?",
+      "options": [
+        "Keep the owner because every action needs one",
+        "Mark the owner as unverified and obtain confirmation before treating the assignment as authoritative",
+        "Delete the action",
+        "Assign the meeting chair"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "09-committee-coordination-and-director-support-prompts.md",
+          "11-board-correspondence-evaluation-and-induction-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Committee Coordination",
+          "Director Support",
+          "Board Correspondence",
+          "Evaluation",
+          "Induction"
+        ],
+        "source_prompt_id": [
+          "P004",
+          "P010",
+          "P018",
+          "P022",
+          "P110",
+          "P116"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q009",
+      "course_id": "BSG-INT-204",
+      "module_id": "BSG-INT-204-M02",
+      "competency_id": "BSG-C009",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "SCENARIO_QUESTION",
+      "question": "In the context of action tracking, an AI-generated action tracker assigns an owner who was not named in the source notes. What is the correct workflow?",
+      "options": [
+        "Keep the owner because every action needs one",
+        "Mark the owner as unverified and obtain confirmation before treating the assignment as authoritative",
+        "Delete the action",
+        "Assign the meeting chair"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "09-committee-coordination-and-director-support-prompts.md",
+          "11-board-correspondence-evaluation-and-induction-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Committee Coordination",
+          "Director Support",
+          "Board Correspondence",
+          "Evaluation",
+          "Induction"
+        ],
+        "source_prompt_id": [
+          "P004",
+          "P010",
+          "P018",
+          "P022",
+          "P110",
+          "P116"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q014",
+      "course_id": "BSG-INT-204",
+      "module_id": "BSG-INT-204-M07",
+      "competency_id": "BSG-C014",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "SCENARIO_QUESTION",
+      "question": "In the context of compliance support, an AI-generated action tracker assigns an owner who was not named in the source notes. What is the correct workflow?",
+      "options": [
+        "Keep the owner because every action needs one",
+        "Mark the owner as unverified and obtain confirmation before treating the assignment as authoritative",
+        "Delete the action",
+        "Assign the meeting chair"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "09-committee-coordination-and-director-support-prompts.md",
+          "11-board-correspondence-evaluation-and-induction-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Committee Coordination",
+          "Director Support",
+          "Board Correspondence",
+          "Evaluation",
+          "Induction"
+        ],
+        "source_prompt_id": [
+          "P004",
+          "P010",
+          "P018",
+          "P022",
+          "P110",
+          "P116"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q019",
+      "course_id": "BSG-INT-204",
+      "module_id": "BSG-INT-204-M05",
+      "competency_id": "BSG-C019",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "SCENARIO_QUESTION",
+      "question": "In the context of AI adoption, an AI-generated action tracker assigns an owner who was not named in the source notes. What is the correct workflow?",
+      "options": [
+        "Keep the owner because every action needs one",
+        "Mark the owner as unverified and obtain confirmation before treating the assignment as authoritative",
+        "Delete the action",
+        "Assign the meeting chair"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "09-committee-coordination-and-director-support-prompts.md",
+          "11-board-correspondence-evaluation-and-induction-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Committee Coordination",
+          "Director Support",
+          "Board Correspondence",
+          "Evaluation",
+          "Induction"
+        ],
+        "source_prompt_id": [
+          "P004",
+          "P010",
+          "P018",
+          "P022",
+          "P110",
+          "P116"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q024",
+      "course_id": "BSG-INT-204",
+      "module_id": "BSG-INT-204-M03",
+      "competency_id": "BSG-C024",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "SCENARIO_QUESTION",
+      "question": "In the context of board paper workflow, an AI-generated action tracker assigns an owner who was not named in the source notes. What is the correct workflow?",
+      "options": [
+        "Keep the owner because every action needs one",
+        "Mark the owner as unverified and obtain confirmation before treating the assignment as authoritative",
+        "Delete the action",
+        "Assign the meeting chair"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "09-committee-coordination-and-director-support-prompts.md",
+          "11-board-correspondence-evaluation-and-induction-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Committee Coordination",
+          "Director Support",
+          "Board Correspondence",
+          "Evaluation",
+          "Induction"
+        ],
+        "source_prompt_id": [
+          "P004",
+          "P010",
+          "P018",
+          "P022",
+          "P110",
+          "P116"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q029",
+      "course_id": "BSG-INT-204",
+      "module_id": "BSG-INT-204-M01",
+      "competency_id": "BSG-C029",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "SCENARIO_QUESTION",
+      "question": "In the context of action tracking, an AI-generated action tracker assigns an owner who was not named in the source notes. What is the correct workflow?",
+      "options": [
+        "Keep the owner because every action needs one",
+        "Mark the owner as unverified and obtain confirmation before treating the assignment as authoritative",
+        "Delete the action",
+        "Assign the meeting chair"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "09-committee-coordination-and-director-support-prompts.md",
+          "11-board-correspondence-evaluation-and-induction-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Committee Coordination",
+          "Director Support",
+          "Board Correspondence",
+          "Evaluation",
+          "Induction"
+        ],
+        "source_prompt_id": [
+          "P004",
+          "P010",
+          "P018",
+          "P022",
+          "P110",
+          "P116"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q034",
+      "course_id": "BSG-INT-204",
+      "module_id": "BSG-INT-204-M06",
+      "competency_id": "BSG-C034",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "SCENARIO_QUESTION",
+      "question": "In the context of compliance support, an AI-generated action tracker assigns an owner who was not named in the source notes. What is the correct workflow?",
+      "options": [
+        "Keep the owner because every action needs one",
+        "Mark the owner as unverified and obtain confirmation before treating the assignment as authoritative",
+        "Delete the action",
+        "Assign the meeting chair"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "09-committee-coordination-and-director-support-prompts.md",
+          "11-board-correspondence-evaluation-and-induction-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Committee Coordination",
+          "Director Support",
+          "Board Correspondence",
+          "Evaluation",
+          "Induction"
+        ],
+        "source_prompt_id": [
+          "P004",
+          "P010",
+          "P018",
+          "P022",
+          "P110",
+          "P116"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q039",
+      "course_id": "BSG-INT-204",
+      "module_id": "BSG-INT-204-M04",
+      "competency_id": "BSG-C004",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "SCENARIO_QUESTION",
+      "question": "In the context of AI adoption, an AI-generated action tracker assigns an owner who was not named in the source notes. What is the correct workflow?",
+      "options": [
+        "Keep the owner because every action needs one",
+        "Mark the owner as unverified and obtain confirmation before treating the assignment as authoritative",
+        "Delete the action",
+        "Assign the meeting chair"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "09-committee-coordination-and-director-support-prompts.md",
+          "11-board-correspondence-evaluation-and-induction-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Committee Coordination",
+          "Director Support",
+          "Board Correspondence",
+          "Evaluation",
+          "Induction"
+        ],
+        "source_prompt_id": [
+          "P004",
+          "P010",
+          "P018",
+          "P022",
+          "P110",
+          "P116"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q044",
+      "course_id": "BSG-INT-204",
+      "module_id": "BSG-INT-204-M02",
+      "competency_id": "BSG-C009",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "SCENARIO_QUESTION",
+      "question": "In the context of board paper workflow, an AI-generated action tracker assigns an owner who was not named in the source notes. What is the correct workflow?",
+      "options": [
+        "Keep the owner because every action needs one",
+        "Mark the owner as unverified and obtain confirmation before treating the assignment as authoritative",
+        "Delete the action",
+        "Assign the meeting chair"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "09-committee-coordination-and-director-support-prompts.md",
+          "11-board-correspondence-evaluation-and-induction-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Committee Coordination",
+          "Director Support",
+          "Board Correspondence",
+          "Evaluation",
+          "Induction"
+        ],
+        "source_prompt_id": [
+          "P004",
+          "P010",
+          "P018",
+          "P022",
+          "P110",
+          "P116"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q049",
+      "course_id": "BSG-INT-204",
+      "module_id": "BSG-INT-204-M07",
+      "competency_id": "BSG-C014",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "SCENARIO_QUESTION",
+      "question": "In the context of action tracking, an AI-generated action tracker assigns an owner who was not named in the source notes. What is the correct workflow?",
+      "options": [
+        "Keep the owner because every action needs one",
+        "Mark the owner as unverified and obtain confirmation before treating the assignment as authoritative",
+        "Delete the action",
+        "Assign the meeting chair"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "09-committee-coordination-and-director-support-prompts.md",
+          "11-board-correspondence-evaluation-and-induction-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Committee Coordination",
+          "Director Support",
+          "Board Correspondence",
+          "Evaluation",
+          "Induction"
+        ],
+        "source_prompt_id": [
+          "P004",
+          "P010",
+          "P018",
+          "P022",
+          "P110",
+          "P116"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q054",
+      "course_id": "BSG-INT-204",
+      "module_id": "BSG-INT-204-M05",
+      "competency_id": "BSG-C019",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "SCENARIO_QUESTION",
+      "question": "In the context of compliance support, an AI-generated action tracker assigns an owner who was not named in the source notes. What is the correct workflow?",
+      "options": [
+        "Keep the owner because every action needs one",
+        "Mark the owner as unverified and obtain confirmation before treating the assignment as authoritative",
+        "Delete the action",
+        "Assign the meeting chair"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "09-committee-coordination-and-director-support-prompts.md",
+          "11-board-correspondence-evaluation-and-induction-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Committee Coordination",
+          "Director Support",
+          "Board Correspondence",
+          "Evaluation",
+          "Induction"
+        ],
+        "source_prompt_id": [
+          "P004",
+          "P010",
+          "P018",
+          "P022",
+          "P110",
+          "P116"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q059",
+      "course_id": "BSG-INT-204",
+      "module_id": "BSG-INT-204-M03",
+      "competency_id": "BSG-C024",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "SCENARIO_QUESTION",
+      "question": "In the context of AI adoption, an AI-generated action tracker assigns an owner who was not named in the source notes. What is the correct workflow?",
+      "options": [
+        "Keep the owner because every action needs one",
+        "Mark the owner as unverified and obtain confirmation before treating the assignment as authoritative",
+        "Delete the action",
+        "Assign the meeting chair"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "09-committee-coordination-and-director-support-prompts.md",
+          "11-board-correspondence-evaluation-and-induction-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Committee Coordination",
+          "Director Support",
+          "Board Correspondence",
+          "Evaluation",
+          "Induction"
+        ],
+        "source_prompt_id": [
+          "P004",
+          "P010",
+          "P018",
+          "P022",
+          "P110",
+          "P116"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q064",
+      "course_id": "BSG-INT-204",
+      "module_id": "BSG-INT-204-M01",
+      "competency_id": "BSG-C029",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "SCENARIO_QUESTION",
+      "question": "In the context of board paper workflow, an AI-generated action tracker assigns an owner who was not named in the source notes. What is the correct workflow?",
+      "options": [
+        "Keep the owner because every action needs one",
+        "Mark the owner as unverified and obtain confirmation before treating the assignment as authoritative",
+        "Delete the action",
+        "Assign the meeting chair"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "09-committee-coordination-and-director-support-prompts.md",
+          "11-board-correspondence-evaluation-and-induction-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Committee Coordination",
+          "Director Support",
+          "Board Correspondence",
+          "Evaluation",
+          "Induction"
+        ],
+        "source_prompt_id": [
+          "P004",
+          "P010",
+          "P018",
+          "P022",
+          "P110",
+          "P116"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q069",
+      "course_id": "BSG-INT-204",
+      "module_id": "BSG-INT-204-M06",
+      "competency_id": "BSG-C034",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "SCENARIO_QUESTION",
+      "question": "In the context of action tracking, an AI-generated action tracker assigns an owner who was not named in the source notes. What is the correct workflow?",
+      "options": [
+        "Keep the owner because every action needs one",
+        "Mark the owner as unverified and obtain confirmation before treating the assignment as authoritative",
+        "Delete the action",
+        "Assign the meeting chair"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "09-committee-coordination-and-director-support-prompts.md",
+          "11-board-correspondence-evaluation-and-induction-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Committee Coordination",
+          "Director Support",
+          "Board Correspondence",
+          "Evaluation",
+          "Induction"
+        ],
+        "source_prompt_id": [
+          "P004",
+          "P010",
+          "P018",
+          "P022",
+          "P110",
+          "P116"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q074",
+      "course_id": "BSG-INT-204",
+      "module_id": "BSG-INT-204-M04",
+      "competency_id": "BSG-C004",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "SCENARIO_QUESTION",
+      "question": "In the context of compliance support, an AI-generated action tracker assigns an owner who was not named in the source notes. What is the correct workflow?",
+      "options": [
+        "Keep the owner because every action needs one",
+        "Mark the owner as unverified and obtain confirmation before treating the assignment as authoritative",
+        "Delete the action",
+        "Assign the meeting chair"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "09-committee-coordination-and-director-support-prompts.md",
+          "11-board-correspondence-evaluation-and-induction-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Committee Coordination",
+          "Director Support",
+          "Board Correspondence",
+          "Evaluation",
+          "Induction"
+        ],
+        "source_prompt_id": [
+          "P004",
+          "P010",
+          "P018",
+          "P022",
+          "P110",
+          "P116"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q079",
+      "course_id": "BSG-INT-204",
+      "module_id": "BSG-INT-204-M02",
+      "competency_id": "BSG-C009",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "SCENARIO_QUESTION",
+      "question": "In the context of AI adoption, an AI-generated action tracker assigns an owner who was not named in the source notes. What is the correct workflow?",
+      "options": [
+        "Keep the owner because every action needs one",
+        "Mark the owner as unverified and obtain confirmation before treating the assignment as authoritative",
+        "Delete the action",
+        "Assign the meeting chair"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "09-committee-coordination-and-director-support-prompts.md",
+          "11-board-correspondence-evaluation-and-induction-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Committee Coordination",
+          "Director Support",
+          "Board Correspondence",
+          "Evaluation",
+          "Induction"
+        ],
+        "source_prompt_id": [
+          "P004",
+          "P010",
+          "P018",
+          "P022",
+          "P110",
+          "P116"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q084",
+      "course_id": "BSG-INT-204",
+      "module_id": "BSG-INT-204-M07",
+      "competency_id": "BSG-C014",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "SCENARIO_QUESTION",
+      "question": "In the context of board paper workflow, an AI-generated action tracker assigns an owner who was not named in the source notes. What is the correct workflow?",
+      "options": [
+        "Keep the owner because every action needs one",
+        "Mark the owner as unverified and obtain confirmation before treating the assignment as authoritative",
+        "Delete the action",
+        "Assign the meeting chair"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "09-committee-coordination-and-director-support-prompts.md",
+          "11-board-correspondence-evaluation-and-induction-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Committee Coordination",
+          "Director Support",
+          "Board Correspondence",
+          "Evaluation",
+          "Induction"
+        ],
+        "source_prompt_id": [
+          "P004",
+          "P010",
+          "P018",
+          "P022",
+          "P110",
+          "P116"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q089",
+      "course_id": "BSG-INT-204",
+      "module_id": "BSG-INT-204-M05",
+      "competency_id": "BSG-C019",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "SCENARIO_QUESTION",
+      "question": "In the context of action tracking, an AI-generated action tracker assigns an owner who was not named in the source notes. What is the correct workflow?",
+      "options": [
+        "Keep the owner because every action needs one",
+        "Mark the owner as unverified and obtain confirmation before treating the assignment as authoritative",
+        "Delete the action",
+        "Assign the meeting chair"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "09-committee-coordination-and-director-support-prompts.md",
+          "11-board-correspondence-evaluation-and-induction-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Committee Coordination",
+          "Director Support",
+          "Board Correspondence",
+          "Evaluation",
+          "Induction"
+        ],
+        "source_prompt_id": [
+          "P004",
+          "P010",
+          "P018",
+          "P022",
+          "P110",
+          "P116"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q094",
+      "course_id": "BSG-INT-204",
+      "module_id": "BSG-INT-204-M03",
+      "competency_id": "BSG-C024",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "SCENARIO_QUESTION",
+      "question": "In the context of compliance support, an AI-generated action tracker assigns an owner who was not named in the source notes. What is the correct workflow?",
+      "options": [
+        "Keep the owner because every action needs one",
+        "Mark the owner as unverified and obtain confirmation before treating the assignment as authoritative",
+        "Delete the action",
+        "Assign the meeting chair"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "09-committee-coordination-and-director-support-prompts.md",
+          "11-board-correspondence-evaluation-and-induction-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Committee Coordination",
+          "Director Support",
+          "Board Correspondence",
+          "Evaluation",
+          "Induction"
+        ],
+        "source_prompt_id": [
+          "P004",
+          "P010",
+          "P018",
+          "P022",
+          "P110",
+          "P116"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q099",
+      "course_id": "BSG-INT-204",
+      "module_id": "BSG-INT-204-M01",
+      "competency_id": "BSG-C029",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "SCENARIO_QUESTION",
+      "question": "In the context of AI adoption, an AI-generated action tracker assigns an owner who was not named in the source notes. What is the correct workflow?",
+      "options": [
+        "Keep the owner because every action needs one",
+        "Mark the owner as unverified and obtain confirmation before treating the assignment as authoritative",
+        "Delete the action",
+        "Assign the meeting chair"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "09-committee-coordination-and-director-support-prompts.md",
+          "11-board-correspondence-evaluation-and-induction-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Committee Coordination",
+          "Director Support",
+          "Board Correspondence",
+          "Evaluation",
+          "Induction"
+        ],
+        "source_prompt_id": [
+          "P004",
+          "P010",
+          "P018",
+          "P022",
+          "P110",
+          "P116"
+        ]
+      }
+    }
+  ]
+}

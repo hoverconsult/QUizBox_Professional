@@ -1,0 +1,43 @@
+{
+  "track_id": "QB-CX",
+  "mapping": {
+    "03-why-quality-prompting-matters.md": [
+      "M02"
+    ],
+    "04-the-cx-manager-ai-operating-model.md": [
+      "M01",
+      "M02",
+      "M10"
+    ],
+    "06-customer-feedback-and-voice-of-customer-prompts.md": [
+      "M03"
+    ],
+    "07-complaint-handling-and-service-recovery-prompts.md": [
+      "M04"
+    ],
+    "08-customer-journey-and-service-design-prompts.md": [
+      "M05"
+    ],
+    "09-cx-analytics-reporting-and-insight-prompts.md": [
+      "M06"
+    ],
+    "10-frontline-coaching-scripts-and-quality-prompts.md": [
+      "M07"
+    ],
+    "11-retention-loyalty-and-customer-education-prompts.md": [
+      "M08"
+    ],
+    "12-cx-strategy-and-management-prompts.md": [
+      "M09",
+      "M10"
+    ],
+    "13-cx-workflow-prompt-chains.md": [
+      "M08",
+      "M10"
+    ],
+    "16-30-day-cx-ai-adoption-plan.md": [
+      "M10"
+    ]
+  },
+  "note": "Chapter-level initial map. Codex must bind exact prompt IDs from canonical Markdown during controlled content curation."
+}

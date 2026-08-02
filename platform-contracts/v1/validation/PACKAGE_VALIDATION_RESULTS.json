@@ -1,0 +1,102 @@
+{
+  "schema_version": "quizbox.package-validation.v1",
+  "validated_at": "2026-07-24T00:00:00Z",
+  "target_schema_version": "quizbox.content.v1",
+  "overall_status": "PASS_WITH_MIGRATIONS_REQUIRED",
+  "packages": [
+    {
+      "track_id": "QB-CX",
+      "source_path": ".",
+      "source_integrity": {
+        "status": "PASS",
+        "canonical_markdown_files": 18,
+        "prompt_headings": 230,
+        "json_files": 51,
+        "invalid_json_files": 0,
+        "catalogue_courses": 13,
+        "course_manifests": 13,
+        "course_id_collisions": 0,
+        "public_answer_key_leaks": 0
+      },
+      "raw_schema_validation": "FAIL",
+      "normalization_profile": "CX_V0_1_TO_QB_V1",
+      "required_track_migrations": [
+        "academy_id",
+        "schema_version",
+        "description",
+        "default_locale",
+        "source ownership and license metadata",
+        "resource references",
+        "created_at",
+        "updated_at"
+      ],
+      "required_course_migrations": [
+        "slug",
+        "content_version",
+        "estimated_duration_minutes",
+        "target_roles",
+        "prerequisite_course_ids",
+        "learning_outcomes",
+        "competency_ids",
+        "ordered modules",
+        "assessment_model",
+        "completion_requirements",
+        "source_references",
+        "created_at",
+        "updated_at"
+      ],
+      "publication_blockers": [
+        "Exact source prompt-to-lesson binding is incomplete",
+        "Intermediate and Senior content is CURATION_REQUIRED",
+        "Drive resources and checksums are unbound"
+      ]
+    },
+    {
+      "track_id": "QB-BSGAI-001",
+      "source_path": "QB-BSGAI-001-production",
+      "source_integrity": {
+        "status": "PASS",
+        "json_files": 214,
+        "invalid_json_files": 0,
+        "catalogue_courses": 10,
+        "course_manifests": 10,
+        "lesson_markdown_files": 84,
+        "private_key_files": 13,
+        "course_id_collisions": 0
+      },
+      "raw_schema_validation": "FAIL",
+      "normalization_profile": "BSGAI_V1_TO_QB_V1",
+      "required_track_migrations": [
+        "academy_id",
+        "canonical schema_version",
+        "default_locale",
+        "source license reference",
+        "canonical resource references",
+        "created_at",
+        "updated_at"
+      ],
+      "required_course_migrations": [
+        "lifecycle_status",
+        "content_version",
+        "integer estimated_duration_minutes",
+        "canonical competency_ids",
+        "canonical assessment_model object",
+        "source_references object",
+        "created_at",
+        "updated_at"
+      ],
+      "publication_blockers": [
+        "Course lifecycle status and semantic content versions are absent",
+        "Drive resources and checksums are unbound",
+        "Platform-specific import has not been executed"
+      ]
+    }
+  ],
+  "cross_package_checks": {
+    "track_id_collisions": 0,
+    "course_id_collisions": 0,
+    "registered_track_count": 2,
+    "default_track_id": null,
+    "multi_track_registry_status": "PASS"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "schema_version": "quizbox.learning_track.v1",
+  "track_id": "QB-BSGAI-001",
+  "academy_name": "Board Secretariat & Governance Academy",
+  "track_name": "Board Secretariat & Governance AI Capability Track",
+  "description": "A progressive AI capability track for safe, controlled and professionally accountable board secretariat and governance work.",
+  "cover_image": null,
+  "target_roles": [
+    "Board Secretary",
+    "Company Secretary",
+    "Governance Officer",
+    "Committee Secretary",
+    "Board Administrator",
+    "Head of Governance"
+  ],
+  "available_levels": [
+    "FOUNDATION",
+    "INTERMEDIATE",
+    "SENIOR"
+  ],
+  "foundation_course": [
+    "BSG-FND-101",
+    "BSG-FND-102"
+  ],
+  "intermediate_courses": [
+    "BSG-INT-201",
+    "BSG-INT-202",
+    "BSG-INT-203",
+    "BSG-INT-204",
+    "BSG-INT-205"
+  ],
+  "senior_courses": [
+    "BSG-SNR-301",
+    "BSG-SNR-302",
+    "BSG-SNR-303"
+  ],
+  "role_bundles": [
+    "BSG-BND-001",
+    "BSG-BND-002",
+    "BSG-BND-003",
+    "BSG-BND-004",
+    "BSG-BND-005",
+    "BSG-BND-006"
+  ],
+  "status": "STAGING",
+  "content_root": "/quizbox-learning-tracks/QB-BSGAI-001/"
+}

@@ -1,0 +1,64 @@
+{
+  "schema_version": "quizbox.content-registry.v1",
+  "registry_id": "QB-GLOBAL-CONTENT",
+  "registry_version": 1,
+  "status": "PROPOSED_STABLE",
+  "generated_at": "2026-07-24T00:00:00Z",
+  "academies": [
+    {
+      "academy_id": "ACAD-CX",
+      "slug": "customer-experience",
+      "name": "Customer Experience Academy",
+      "status": "DRAFT",
+      "track_ids": ["QB-CX"]
+    },
+    {
+      "academy_id": "ACAD-BSG",
+      "slug": "board-secretariat-governance",
+      "name": "Board Secretariat & Governance Academy",
+      "status": "STAGING",
+      "track_ids": ["QB-BSGAI-001"]
+    }
+  ],
+  "tracks": [
+    {
+      "track_id": "QB-CX",
+      "academy_id": "ACAD-CX",
+      "slug": "customer-experience-ai-capability",
+      "name": "Customer Experience AI Capability Track",
+      "description": "AI-assisted professional capability development for customer experience practice.",
+      "lifecycle_status": "DRAFT",
+      "source_package_path": ".",
+      "track_manifest_source": "track/TRACK_IDENTITY.json",
+      "catalogue_source": "track/COURSE_CATALOGUE.json",
+      "course_count": 13,
+      "available_levels": ["FOUNDATION", "INTERMEDIATE", "SENIOR"],
+      "normalization_profile": "CX_V0_1_TO_QB_V1",
+      "validation_status": "MIGRATION_REQUIRED"
+    },
+    {
+      "track_id": "QB-BSGAI-001",
+      "academy_id": "ACAD-BSG",
+      "slug": "board-secretariat-governance-ai-capability",
+      "name": "Board Secretariat & Governance AI Capability Track",
+      "description": "Progressive AI capability for professionally accountable board secretariat and governance work.",
+      "lifecycle_status": "STAGING",
+      "source_package_path": "QB-BSGAI-001-production",
+      "track_manifest_source": "QB-BSGAI-001-production/TRACK_DISCOVERY_MANIFEST.json",
+      "catalogue_source": "QB-BSGAI-001-production/COURSE_CATALOGUE.json",
+      "course_count": 10,
+      "available_levels": ["FOUNDATION", "INTERMEDIATE", "SENIOR"],
+      "normalization_profile": "BSGAI_V1_TO_QB_V1",
+      "validation_status": "MIGRATION_REQUIRED"
+    }
+  ],
+  "invariants": {
+    "default_track_id": null,
+    "track_selection_required": true,
+    "payment_registry_scope": "PLATFORM",
+    "entitlement_registry_scope": "PLATFORM",
+    "assessment_service_scope": "PLATFORM",
+    "ghana_cx_measurement_in_scope": false
+  }
+}
+

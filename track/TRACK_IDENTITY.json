@@ -1,0 +1,16 @@
+{
+  "track_id": "QB-CX",
+  "track_slug": "customer-experience-ai-capability",
+  "track_name": "Customer Experience AI Capability Track",
+  "academy_name": "Customer Experience Academy",
+  "professional_domain": "Customer Experience Management",
+  "foundation_course_name": "CX & AI Foundations Practitioner",
+  "intermediate_program_name": "Applied CX AI Professional",
+  "senior_program_name": "CX AI Strategy & Transformation Leader",
+  "available_levels": [
+    "foundation",
+    "intermediate",
+    "senior"
+  ],
+  "status": "draft"
+}

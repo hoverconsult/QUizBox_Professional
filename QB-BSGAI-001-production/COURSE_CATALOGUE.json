@@ -1,0 +1,295 @@
+{
+  "track_id": "QB-BSGAI-001",
+  "courses": [
+    {
+      "course_id": "BSG-FND-101",
+      "track_id": "QB-BSGAI-001",
+      "course_slug": "responsible-ai-for-board-secretariat",
+      "title": "Responsible AI for Board Secretariat & Governance Work",
+      "level": "FOUNDATION",
+      "access_type": "FREE",
+      "product_id": null,
+      "target_roles": [
+        "Board Secretary",
+        "Company Secretary",
+        "Governance Officer",
+        "Committee Secretary",
+        "Board Administrator",
+        "Head of Governance"
+      ],
+      "prerequisites": [],
+      "estimated_duration": "4-20 hours depending on course",
+      "learning_outcomes": [],
+      "competencies": [],
+      "source_chapters": [],
+      "source_prompt_ids": [],
+      "modules": [],
+      "assessment_model": "Competency-based; knowledge, scenario, Prompt Lab and practical assessment as applicable.",
+      "completion_requirements": {
+        "pass_mark": 70
+      },
+      "recommended_next_course": null
+    },
+    {
+      "course_id": "BSG-FND-102",
+      "track_id": "QB-BSGAI-001",
+      "course_slug": "board-secretariat-ai-workflow-foundations",
+      "title": "Board Secretariat AI Workflow Foundations",
+      "level": "FOUNDATION",
+      "access_type": "FREE",
+      "product_id": null,
+      "target_roles": [
+        "Board Secretary",
+        "Company Secretary",
+        "Governance Officer",
+        "Committee Secretary",
+        "Board Administrator",
+        "Head of Governance"
+      ],
+      "prerequisites": [],
+      "estimated_duration": "4-20 hours depending on course",
+      "learning_outcomes": [],
+      "competencies": [],
+      "source_chapters": [],
+      "source_prompt_ids": [],
+      "modules": [],
+      "assessment_model": "Competency-based; knowledge, scenario, Prompt Lab and practical assessment as applicable.",
+      "completion_requirements": {
+        "pass_mark": 70
+      },
+      "recommended_next_course": null
+    },
+    {
+      "course_id": "BSG-INT-201",
+      "track_id": "QB-BSGAI-001",
+      "course_slug": "ai-enabled-board-meeting-cycle",
+      "title": "AI-Enabled Board Meeting Cycle Management",
+      "level": "INTERMEDIATE",
+      "access_type": "PREMIUM",
+      "product_id": "QB-BSGAI-201",
+      "target_roles": [
+        "Board Secretary",
+        "Company Secretary",
+        "Governance Officer",
+        "Committee Secretary",
+        "Board Administrator",
+        "Head of Governance"
+      ],
+      "prerequisites": [],
+      "estimated_duration": "4-20 hours depending on course",
+      "learning_outcomes": [],
+      "competencies": [],
+      "source_chapters": [],
+      "source_prompt_ids": [],
+      "modules": [],
+      "assessment_model": "Competency-based; knowledge, scenario, Prompt Lab and practical assessment as applicable.",
+      "completion_requirements": {
+        "pass_mark": 70
+      },
+      "recommended_next_course": null
+    },
+    {
+      "course_id": "BSG-INT-202",
+      "track_id": "QB-BSGAI-001",
+      "course_slug": "board-papers-and-pack-intelligence",
+      "title": "Board Papers & Pack Intelligence",
+      "level": "INTERMEDIATE",
+      "access_type": "PREMIUM",
+      "product_id": "QB-BSGAI-202",
+      "target_roles": [
+        "Board Secretary",
+        "Company Secretary",
+        "Governance Officer",
+        "Committee Secretary",
+        "Board Administrator",
+        "Head of Governance"
+      ],
+      "prerequisites": [],
+      "estimated_duration": "4-20 hours depending on course",
+      "learning_outcomes": [],
+      "competencies": [],
+      "source_chapters": [],
+      "source_prompt_ids": [],
+      "modules": [],
+      "assessment_model": "Competency-based; knowledge, scenario, Prompt Lab and practical assessment as applicable.",
+      "completion_requirements": {
+        "pass_mark": 70
+      },
+      "recommended_next_course": null
+    },
+    {
+      "course_id": "BSG-INT-203",
+      "track_id": "QB-BSGAI-001",
+      "course_slug": "minutes-resolutions-and-action-accountability",
+      "title": "Minutes, Resolutions & Action Accountability",
+      "level": "INTERMEDIATE",
+      "access_type": "PREMIUM",
+      "product_id": "QB-BSGAI-203",
+      "target_roles": [
+        "Board Secretary",
+        "Company Secretary",
+        "Governance Officer",
+        "Committee Secretary",
+        "Board Administrator",
+        "Head of Governance"
+      ],
+      "prerequisites": [],
+      "estimated_duration": "4-20 hours depending on course",
+      "learning_outcomes": [],
+      "competencies": [],
+      "source_chapters": [],
+      "source_prompt_ids": [],
+      "modules": [],
+      "assessment_model": "Competency-based; knowledge, scenario, Prompt Lab and practical assessment as applicable.",
+      "completion_requirements": {
+        "pass_mark": 70
+      },
+      "recommended_next_course": null
+    },
+    {
+      "course_id": "BSG-INT-204",
+      "track_id": "QB-BSGAI-001",
+      "course_slug": "committee-director-and-governance-communication",
+      "title": "Committee, Director & Governance Communication",
+      "level": "INTERMEDIATE",
+      "access_type": "PREMIUM",
+      "product_id": "QB-BSGAI-204",
+      "target_roles": [
+        "Board Secretary",
+        "Company Secretary",
+        "Governance Officer",
+        "Committee Secretary",
+        "Board Administrator",
+        "Head of Governance"
+      ],
+      "prerequisites": [],
+      "estimated_duration": "4-20 hours depending on course",
+      "learning_outcomes": [],
+      "competencies": [],
+      "source_chapters": [],
+      "source_prompt_ids": [],
+      "modules": [],
+      "assessment_model": "Competency-based; knowledge, scenario, Prompt Lab and practical assessment as applicable.",
+      "completion_requirements": {
+        "pass_mark": 70
+      },
+      "recommended_next_course": null
+    },
+    {
+      "course_id": "BSG-INT-205",
+      "track_id": "QB-BSGAI-001",
+      "course_slug": "governance-records-compliance-and-assurance",
+      "title": "Governance Records, Compliance Support & Assurance",
+      "level": "INTERMEDIATE",
+      "access_type": "PREMIUM",
+      "product_id": "QB-BSGAI-205",
+      "target_roles": [
+        "Board Secretary",
+        "Company Secretary",
+        "Governance Officer",
+        "Committee Secretary",
+        "Board Administrator",
+        "Head of Governance"
+      ],
+      "prerequisites": [],
+      "estimated_duration": "4-20 hours depending on course",
+      "learning_outcomes": [],
+      "competencies": [],
+      "source_chapters": [],
+      "source_prompt_ids": [],
+      "modules": [],
+      "assessment_model": "Competency-based; knowledge, scenario, Prompt Lab and practical assessment as applicable.",
+      "completion_requirements": {
+        "pass_mark": 70
+      },
+      "recommended_next_course": null
+    },
+    {
+      "course_id": "BSG-SNR-301",
+      "track_id": "QB-BSGAI-001",
+      "course_slug": "advanced-governance-workflow-orchestration",
+      "title": "Advanced Governance Workflow Orchestration",
+      "level": "SENIOR",
+      "access_type": "PREMIUM",
+      "product_id": "QB-BSGAI-301",
+      "target_roles": [
+        "Board Secretary",
+        "Company Secretary",
+        "Governance Officer",
+        "Committee Secretary",
+        "Board Administrator",
+        "Head of Governance"
+      ],
+      "prerequisites": [],
+      "estimated_duration": "4-20 hours depending on course",
+      "learning_outcomes": [],
+      "competencies": [],
+      "source_chapters": [],
+      "source_prompt_ids": [],
+      "modules": [],
+      "assessment_model": "Competency-based; knowledge, scenario, Prompt Lab and practical assessment as applicable.",
+      "completion_requirements": {
+        "pass_mark": 70
+      },
+      "recommended_next_course": null
+    },
+    {
+      "course_id": "BSG-SNR-302",
+      "track_id": "QB-BSGAI-001",
+      "course_slug": "governance-assurance-and-professional-judgment",
+      "title": "Governance Assurance & Professional Judgment",
+      "level": "SENIOR",
+      "access_type": "PREMIUM",
+      "product_id": "QB-BSGAI-302",
+      "target_roles": [
+        "Board Secretary",
+        "Company Secretary",
+        "Governance Officer",
+        "Committee Secretary",
+        "Board Administrator",
+        "Head of Governance"
+      ],
+      "prerequisites": [],
+      "estimated_duration": "4-20 hours depending on course",
+      "learning_outcomes": [],
+      "competencies": [],
+      "source_chapters": [],
+      "source_prompt_ids": [],
+      "modules": [],
+      "assessment_model": "Competency-based; knowledge, scenario, Prompt Lab and practical assessment as applicable.",
+      "completion_requirements": {
+        "pass_mark": 70
+      },
+      "recommended_next_course": null
+    },
+    {
+      "course_id": "BSG-SNR-303",
+      "track_id": "QB-BSGAI-001",
+      "course_slug": "ai-enabled-secretariat-transformation",
+      "title": "AI-Enabled Secretariat Transformation & Leadership",
+      "level": "SENIOR",
+      "access_type": "PREMIUM",
+      "product_id": "QB-BSGAI-303",
+      "target_roles": [
+        "Board Secretary",
+        "Company Secretary",
+        "Governance Officer",
+        "Committee Secretary",
+        "Board Administrator",
+        "Head of Governance"
+      ],
+      "prerequisites": [],
+      "estimated_duration": "4-20 hours depending on course",
+      "learning_outcomes": [],
+      "competencies": [],
+      "source_chapters": [],
+      "source_prompt_ids": [],
+      "modules": [],
+      "assessment_model": "Competency-based; knowledge, scenario, Prompt Lab and practical assessment as applicable.",
+      "completion_requirements": {
+        "pass_mark": 70
+      },
+      "recommended_next_course": null
+    }
+  ]
+}

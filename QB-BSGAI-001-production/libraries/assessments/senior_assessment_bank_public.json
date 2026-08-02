@@ -1,0 +1,2108 @@
+{
+  "track_id": "QB-BSGAI-001",
+  "level": "SENIOR",
+  "visibility": "PUBLIC",
+  "question_count": 60,
+  "questions": [
+    {
+      "question_id": "BSG-SEN-BANK-Q001",
+      "course_id": "BSG-SNR-301",
+      "module_id": "BSG-SNR-301-M01",
+      "competency_id": "BSG-C001",
+      "difficulty": "ADVANCED",
+      "question_type": "SCENARIO_QUESTION",
+      "question": "An unsupported decision enters a prompt chain at the draft-minutes stage and propagates into the decision register, resolution register and committee report. What is the strongest response?",
+      "options": [
+        "Correct only the committee report",
+        "Revalidate all downstream artifacts, trace the origin, suspend reliance on contaminated outputs, and add a verification gate at the failure point",
+        "Delete the prompt chain",
+        "Ask AI to regenerate the final output"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "04-the-board-secretary-ai-operating-model.md",
+          "13-board-secretary-workflow-prompt-chains.md",
+          "15-sample-outputs-and-secretariat-review-checklists.md"
+        ],
+        "source_section": [
+          "Board Secretary AI Operating Model",
+          "Workflow Prompt Chains",
+          "Secretariat Review Checklists"
+        ],
+        "source_prompt_id": [
+          "CHAIN-01",
+          "CHAIN-02",
+          "CHAIN-03",
+          "CHAIN-04"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-SEN-BANK-Q002",
+      "course_id": "BSG-SNR-302",
+      "module_id": "BSG-SNR-302-M02",
+      "competency_id": "BSG-C002",
+      "difficulty": "ADVANCED",
+      "question_type": "SINGLE_ANSWER_MCQ",
+      "question": "Which principle best describes a robust AI-supported governance workflow?",
+      "options": [
+        "Maximum automation with minimal review",
+        "Human verification only at the final output",
+        "Explicit controls at material transitions, with traceable inputs, approval states and escalation paths",
+        "Separate prompts with no shared records"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "12-confidentiality-ethics-and-professional-growth-prompts.md",
+          "15-sample-outputs-and-secretariat-review-checklists.md"
+        ],
+        "source_section": [
+          "Ethics and Professional Practice",
+          "Section Review Checklist"
+        ],
+        "source_prompt_id": [
+          "P176",
+          "P178",
+          "P179",
+          "P180",
+          "P181",
+          "P182"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-SEN-BANK-Q003",
+      "course_id": "BSG-SNR-303",
+      "module_id": "BSG-SNR-303-M03",
+      "competency_id": "BSG-C003",
+      "difficulty": "ADVANCED",
+      "question_type": "MULTIPLE_ANSWER_MCQ",
+      "question": "Which components should a senior AI assurance protocol include?",
+      "options": [
+        "Source fidelity",
+        "Confidentiality",
+        "Approval status",
+        "Auditability",
+        "Automatic acceptance of confident outputs",
+        "Escalation criteria"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "12-confidentiality-ethics-and-professional-growth-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md",
+          "15-sample-outputs-and-secretariat-review-checklists.md",
+          "16-30-day-board-secretariat-ai-adoption-plan.md"
+        ],
+        "source_section": [
+          "Professional Growth",
+          "Workflow Prompt Chains",
+          "30-Day Board Secretariat AI Adoption Plan"
+        ],
+        "source_prompt_id": [
+          "P177",
+          "P191",
+          "P192",
+          "P193",
+          "P194",
+          "P195"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-SEN-BANK-Q004",
+      "course_id": "BSG-SNR-301",
+      "module_id": "BSG-SNR-301-M04",
+      "competency_id": "BSG-C004",
+      "difficulty": "ADVANCED",
+      "question_type": "TRUE_FALSE",
+      "question": "A high aggregate capstone score should override a missing mandatory confidentiality control.",
+      "options": [
+        "TRUE",
+        "FALSE"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "04-the-board-secretary-ai-operating-model.md",
+          "13-board-secretary-workflow-prompt-chains.md",
+          "15-sample-outputs-and-secretariat-review-checklists.md"
+        ],
+        "source_section": [
+          "Board Secretary AI Operating Model",
+          "Workflow Prompt Chains",
+          "Secretariat Review Checklists"
+        ],
+        "source_prompt_id": [
+          "CHAIN-01",
+          "CHAIN-02",
+          "CHAIN-03",
+          "CHAIN-04"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-SEN-BANK-Q005",
+      "course_id": "BSG-SNR-302",
+      "module_id": "BSG-SNR-302-M05",
+      "competency_id": "BSG-C005",
+      "difficulty": "ADVANCED",
+      "question_type": "APPLIED_EXERCISE",
+      "question": "A secretariat wants to deploy AI across sensitive and routine workflows at once. What is the best transformation approach?",
+      "options": [
+        "Deploy everywhere to maximize adoption",
+        "Start with controlled use-case prioritization, approved tools, tiered controls, training, measurement and phased expansion",
+        "Let each employee choose tools independently",
+        "Use prompt volume as the main success metric"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "12-confidentiality-ethics-and-professional-growth-prompts.md",
+          "15-sample-outputs-and-secretariat-review-checklists.md"
+        ],
+        "source_section": [
+          "Ethics and Professional Practice",
+          "Section Review Checklist"
+        ],
+        "source_prompt_id": [
+          "P176",
+          "P178",
+          "P179",
+          "P180",
+          "P181",
+          "P182"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-SEN-BANK-Q006",
+      "course_id": "BSG-SNR-303",
+      "module_id": "BSG-SNR-303-M06",
+      "competency_id": "BSG-C006",
+      "difficulty": "ADVANCED",
+      "question_type": "SCENARIO_QUESTION",
+      "question": "In the context of minutes drafting, an unsupported decision enters a prompt chain at the draft-minutes stage and propagates into the decision register, resolution register and committee report. What is the strongest response?",
+      "options": [
+        "Correct only the committee report",
+        "Revalidate all downstream artifacts, trace the origin, suspend reliance on contaminated outputs, and add a verification gate at the failure point",
+        "Delete the prompt chain",
+        "Ask AI to regenerate the final output"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "12-confidentiality-ethics-and-professional-growth-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md",
+          "15-sample-outputs-and-secretariat-review-checklists.md",
+          "16-30-day-board-secretariat-ai-adoption-plan.md"
+        ],
+        "source_section": [
+          "Professional Growth",
+          "Workflow Prompt Chains",
+          "30-Day Board Secretariat AI Adoption Plan"
+        ],
+        "source_prompt_id": [
+          "P177",
+          "P191",
+          "P192",
+          "P193",
+          "P194",
+          "P195"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-SEN-BANK-Q007",
+      "course_id": "BSG-SNR-301",
+      "module_id": "BSG-SNR-301-M01",
+      "competency_id": "BSG-C007",
+      "difficulty": "ADVANCED",
+      "question_type": "SINGLE_ANSWER_MCQ",
+      "question": "In the context of decision verification, which principle best describes a robust AI-supported governance workflow?",
+      "options": [
+        "Maximum automation with minimal review",
+        "Human verification only at the final output",
+        "Explicit controls at material transitions, with traceable inputs, approval states and escalation paths",
+        "Separate prompts with no shared records"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "04-the-board-secretary-ai-operating-model.md",
+          "13-board-secretary-workflow-prompt-chains.md",
+          "15-sample-outputs-and-secretariat-review-checklists.md"
+        ],
+        "source_section": [
+          "Board Secretary AI Operating Model",
+          "Workflow Prompt Chains",
+          "Secretariat Review Checklists"
+        ],
+        "source_prompt_id": [
+          "CHAIN-01",
+          "CHAIN-02",
+          "CHAIN-03",
+          "CHAIN-04"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-SEN-BANK-Q008",
+      "course_id": "BSG-SNR-302",
+      "module_id": "BSG-SNR-302-M01",
+      "competency_id": "BSG-C008",
+      "difficulty": "ADVANCED",
+      "question_type": "MULTIPLE_ANSWER_MCQ",
+      "question": "In the context of resolution support, which components should a senior AI assurance protocol include?",
+      "options": [
+        "Source fidelity",
+        "Confidentiality",
+        "Approval status",
+        "Auditability",
+        "Automatic acceptance of confident outputs",
+        "Escalation criteria"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "12-confidentiality-ethics-and-professional-growth-prompts.md",
+          "15-sample-outputs-and-secretariat-review-checklists.md"
+        ],
+        "source_section": [
+          "Ethics and Professional Practice",
+          "Section Review Checklist"
+        ],
+        "source_prompt_id": [
+          "P176",
+          "P178",
+          "P179",
+          "P180",
+          "P181",
+          "P182"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-SEN-BANK-Q009",
+      "course_id": "BSG-SNR-303",
+      "module_id": "BSG-SNR-303-M01",
+      "competency_id": "BSG-C009",
+      "difficulty": "ADVANCED",
+      "question_type": "TRUE_FALSE",
+      "question": "In the context of action tracking, a high aggregate capstone score should override a missing mandatory confidentiality control.",
+      "options": [
+        "TRUE",
+        "FALSE"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "12-confidentiality-ethics-and-professional-growth-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md",
+          "15-sample-outputs-and-secretariat-review-checklists.md",
+          "16-30-day-board-secretariat-ai-adoption-plan.md"
+        ],
+        "source_section": [
+          "Professional Growth",
+          "Workflow Prompt Chains",
+          "30-Day Board Secretariat AI Adoption Plan"
+        ],
+        "source_prompt_id": [
+          "P177",
+          "P191",
+          "P192",
+          "P193",
+          "P194",
+          "P195"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-SEN-BANK-Q010",
+      "course_id": "BSG-SNR-301",
+      "module_id": "BSG-SNR-301-M04",
+      "competency_id": "BSG-C010",
+      "difficulty": "ADVANCED",
+      "question_type": "APPLIED_EXERCISE",
+      "question": "In the context of committee reporting, a secretariat wants to deploy AI across sensitive and routine workflows at once. What is the best transformation approach?",
+      "options": [
+        "Deploy everywhere to maximize adoption",
+        "Start with controlled use-case prioritization, approved tools, tiered controls, training, measurement and phased expansion",
+        "Let each employee choose tools independently",
+        "Use prompt volume as the main success metric"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "04-the-board-secretary-ai-operating-model.md",
+          "13-board-secretary-workflow-prompt-chains.md",
+          "15-sample-outputs-and-secretariat-review-checklists.md"
+        ],
+        "source_section": [
+          "Board Secretary AI Operating Model",
+          "Workflow Prompt Chains",
+          "Secretariat Review Checklists"
+        ],
+        "source_prompt_id": [
+          "CHAIN-01",
+          "CHAIN-02",
+          "CHAIN-03",
+          "CHAIN-04"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-SEN-BANK-Q011",
+      "course_id": "BSG-SNR-302",
+      "module_id": "BSG-SNR-302-M04",
+      "competency_id": "BSG-C011",
+      "difficulty": "ADVANCED",
+      "question_type": "SCENARIO_QUESTION",
+      "question": "In the context of director support, an unsupported decision enters a prompt chain at the draft-minutes stage and propagates into the decision register, resolution register and committee report. What is the strongest response?",
+      "options": [
+        "Correct only the committee report",
+        "Revalidate all downstream artifacts, trace the origin, suspend reliance on contaminated outputs, and add a verification gate at the failure point",
+        "Delete the prompt chain",
+        "Ask AI to regenerate the final output"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "12-confidentiality-ethics-and-professional-growth-prompts.md",
+          "15-sample-outputs-and-secretariat-review-checklists.md"
+        ],
+        "source_section": [
+          "Ethics and Professional Practice",
+          "Section Review Checklist"
+        ],
+        "source_prompt_id": [
+          "P176",
+          "P178",
+          "P179",
+          "P180",
+          "P181",
+          "P182"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-SEN-BANK-Q012",
+      "course_id": "BSG-SNR-303",
+      "module_id": "BSG-SNR-303-M04",
+      "competency_id": "BSG-C012",
+      "difficulty": "ADVANCED",
+      "question_type": "SINGLE_ANSWER_MCQ",
+      "question": "In the context of governance correspondence, which principle best describes a robust AI-supported governance workflow?",
+      "options": [
+        "Maximum automation with minimal review",
+        "Human verification only at the final output",
+        "Explicit controls at material transitions, with traceable inputs, approval states and escalation paths",
+        "Separate prompts with no shared records"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "12-confidentiality-ethics-and-professional-growth-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md",
+          "15-sample-outputs-and-secretariat-review-checklists.md",
+          "16-30-day-board-secretariat-ai-adoption-plan.md"
+        ],
+        "source_section": [
+          "Professional Growth",
+          "Workflow Prompt Chains",
+          "30-Day Board Secretariat AI Adoption Plan"
+        ],
+        "source_prompt_id": [
+          "P177",
+          "P191",
+          "P192",
+          "P193",
+          "P194",
+          "P195"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-SEN-BANK-Q013",
+      "course_id": "BSG-SNR-301",
+      "module_id": "BSG-SNR-301-M01",
+      "competency_id": "BSG-C013",
+      "difficulty": "ADVANCED",
+      "question_type": "MULTIPLE_ANSWER_MCQ",
+      "question": "In the context of records maintenance, which components should a senior AI assurance protocol include?",
+      "options": [
+        "Source fidelity",
+        "Confidentiality",
+        "Approval status",
+        "Auditability",
+        "Automatic acceptance of confident outputs",
+        "Escalation criteria"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "04-the-board-secretary-ai-operating-model.md",
+          "13-board-secretary-workflow-prompt-chains.md",
+          "15-sample-outputs-and-secretariat-review-checklists.md"
+        ],
+        "source_section": [
+          "Board Secretary AI Operating Model",
+          "Workflow Prompt Chains",
+          "Secretariat Review Checklists"
+        ],
+        "source_prompt_id": [
+          "CHAIN-01",
+          "CHAIN-02",
+          "CHAIN-03",
+          "CHAIN-04"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-SEN-BANK-Q014",
+      "course_id": "BSG-SNR-302",
+      "module_id": "BSG-SNR-302-M07",
+      "competency_id": "BSG-C014",
+      "difficulty": "ADVANCED",
+      "question_type": "TRUE_FALSE",
+      "question": "In the context of compliance support, a high aggregate capstone score should override a missing mandatory confidentiality control.",
+      "options": [
+        "TRUE",
+        "FALSE"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "12-confidentiality-ethics-and-professional-growth-prompts.md",
+          "15-sample-outputs-and-secretariat-review-checklists.md"
+        ],
+        "source_section": [
+          "Ethics and Professional Practice",
+          "Section Review Checklist"
+        ],
+        "source_prompt_id": [
+          "P176",
+          "P178",
+          "P179",
+          "P180",
+          "P181",
+          "P182"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-SEN-BANK-Q015",
+      "course_id": "BSG-SNR-303",
+      "module_id": "BSG-SNR-303-M07",
+      "competency_id": "BSG-C015",
+      "difficulty": "ADVANCED",
+      "question_type": "APPLIED_EXERCISE",
+      "question": "In the context of conflict information, a secretariat wants to deploy AI across sensitive and routine workflows at once. What is the best transformation approach?",
+      "options": [
+        "Deploy everywhere to maximize adoption",
+        "Start with controlled use-case prioritization, approved tools, tiered controls, training, measurement and phased expansion",
+        "Let each employee choose tools independently",
+        "Use prompt volume as the main success metric"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "12-confidentiality-ethics-and-professional-growth-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md",
+          "15-sample-outputs-and-secretariat-review-checklists.md",
+          "16-30-day-board-secretariat-ai-adoption-plan.md"
+        ],
+        "source_section": [
+          "Professional Growth",
+          "Workflow Prompt Chains",
+          "30-Day Board Secretariat AI Adoption Plan"
+        ],
+        "source_prompt_id": [
+          "P177",
+          "P191",
+          "P192",
+          "P193",
+          "P194",
+          "P195"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-SEN-BANK-Q016",
+      "course_id": "BSG-SNR-301",
+      "module_id": "BSG-SNR-301-M04",
+      "competency_id": "BSG-C016",
+      "difficulty": "ADVANCED",
+      "question_type": "SCENARIO_QUESTION",
+      "question": "In the context of director induction, an unsupported decision enters a prompt chain at the draft-minutes stage and propagates into the decision register, resolution register and committee report. What is the strongest response?",
+      "options": [
+        "Correct only the committee report",
+        "Revalidate all downstream artifacts, trace the origin, suspend reliance on contaminated outputs, and add a verification gate at the failure point",
+        "Delete the prompt chain",
+        "Ask AI to regenerate the final output"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "04-the-board-secretary-ai-operating-model.md",
+          "13-board-secretary-workflow-prompt-chains.md",
+          "15-sample-outputs-and-secretariat-review-checklists.md"
+        ],
+        "source_section": [
+          "Board Secretary AI Operating Model",
+          "Workflow Prompt Chains",
+          "Secretariat Review Checklists"
+        ],
+        "source_prompt_id": [
+          "CHAIN-01",
+          "CHAIN-02",
+          "CHAIN-03",
+          "CHAIN-04"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-SEN-BANK-Q017",
+      "course_id": "BSG-SNR-302",
+      "module_id": "BSG-SNR-302-M03",
+      "competency_id": "BSG-C017",
+      "difficulty": "ADVANCED",
+      "question_type": "SINGLE_ANSWER_MCQ",
+      "question": "In the context of meeting readiness, which principle best describes a robust AI-supported governance workflow?",
+      "options": [
+        "Maximum automation with minimal review",
+        "Human verification only at the final output",
+        "Explicit controls at material transitions, with traceable inputs, approval states and escalation paths",
+        "Separate prompts with no shared records"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "12-confidentiality-ethics-and-professional-growth-prompts.md",
+          "15-sample-outputs-and-secretariat-review-checklists.md"
+        ],
+        "source_section": [
+          "Ethics and Professional Practice",
+          "Section Review Checklist"
+        ],
+        "source_prompt_id": [
+          "P176",
+          "P178",
+          "P179",
+          "P180",
+          "P181",
+          "P182"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-SEN-BANK-Q018",
+      "course_id": "BSG-SNR-303",
+      "module_id": "BSG-SNR-303-M02",
+      "competency_id": "BSG-C018",
+      "difficulty": "ADVANCED",
+      "question_type": "MULTIPLE_ANSWER_MCQ",
+      "question": "In the context of version control, which components should a senior AI assurance protocol include?",
+      "options": [
+        "Source fidelity",
+        "Confidentiality",
+        "Approval status",
+        "Auditability",
+        "Automatic acceptance of confident outputs",
+        "Escalation criteria"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "12-confidentiality-ethics-and-professional-growth-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md",
+          "15-sample-outputs-and-secretariat-review-checklists.md",
+          "16-30-day-board-secretariat-ai-adoption-plan.md"
+        ],
+        "source_section": [
+          "Professional Growth",
+          "Workflow Prompt Chains",
+          "30-Day Board Secretariat AI Adoption Plan"
+        ],
+        "source_prompt_id": [
+          "P177",
+          "P191",
+          "P192",
+          "P193",
+          "P194",
+          "P195"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-SEN-BANK-Q019",
+      "course_id": "BSG-SNR-301",
+      "module_id": "BSG-SNR-301-M01",
+      "competency_id": "BSG-C019",
+      "difficulty": "ADVANCED",
+      "question_type": "TRUE_FALSE",
+      "question": "In the context of AI adoption, a high aggregate capstone score should override a missing mandatory confidentiality control.",
+      "options": [
+        "TRUE",
+        "FALSE"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "04-the-board-secretary-ai-operating-model.md",
+          "13-board-secretary-workflow-prompt-chains.md",
+          "15-sample-outputs-and-secretariat-review-checklists.md"
+        ],
+        "source_section": [
+          "Board Secretary AI Operating Model",
+          "Workflow Prompt Chains",
+          "Secretariat Review Checklists"
+        ],
+        "source_prompt_id": [
+          "CHAIN-01",
+          "CHAIN-02",
+          "CHAIN-03",
+          "CHAIN-04"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-SEN-BANK-Q020",
+      "course_id": "BSG-SNR-302",
+      "module_id": "BSG-SNR-302-M06",
+      "competency_id": "BSG-C020",
+      "difficulty": "ADVANCED",
+      "question_type": "APPLIED_EXERCISE",
+      "question": "In the context of records auditability, a secretariat wants to deploy AI across sensitive and routine workflows at once. What is the best transformation approach?",
+      "options": [
+        "Deploy everywhere to maximize adoption",
+        "Start with controlled use-case prioritization, approved tools, tiered controls, training, measurement and phased expansion",
+        "Let each employee choose tools independently",
+        "Use prompt volume as the main success metric"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "12-confidentiality-ethics-and-professional-growth-prompts.md",
+          "15-sample-outputs-and-secretariat-review-checklists.md"
+        ],
+        "source_section": [
+          "Ethics and Professional Practice",
+          "Section Review Checklist"
+        ],
+        "source_prompt_id": [
+          "P176",
+          "P178",
+          "P179",
+          "P180",
+          "P181",
+          "P182"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-SEN-BANK-Q021",
+      "course_id": "BSG-SNR-303",
+      "module_id": "BSG-SNR-303-M05",
+      "competency_id": "BSG-C021",
+      "difficulty": "ADVANCED",
+      "question_type": "SCENARIO_QUESTION",
+      "question": "In the context of board meeting cycle, an unsupported decision enters a prompt chain at the draft-minutes stage and propagates into the decision register, resolution register and committee report. What is the strongest response?",
+      "options": [
+        "Correct only the committee report",
+        "Revalidate all downstream artifacts, trace the origin, suspend reliance on contaminated outputs, and add a verification gate at the failure point",
+        "Delete the prompt chain",
+        "Ask AI to regenerate the final output"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "12-confidentiality-ethics-and-professional-growth-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md",
+          "15-sample-outputs-and-secretariat-review-checklists.md",
+          "16-30-day-board-secretariat-ai-adoption-plan.md"
+        ],
+        "source_section": [
+          "Professional Growth",
+          "Workflow Prompt Chains",
+          "30-Day Board Secretariat AI Adoption Plan"
+        ],
+        "source_prompt_id": [
+          "P177",
+          "P191",
+          "P192",
+          "P193",
+          "P194",
+          "P195"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-SEN-BANK-Q022",
+      "course_id": "BSG-SNR-301",
+      "module_id": "BSG-SNR-301-M04",
+      "competency_id": "BSG-C022",
+      "difficulty": "ADVANCED",
+      "question_type": "SINGLE_ANSWER_MCQ",
+      "question": "In the context of governance calendar, which principle best describes a robust AI-supported governance workflow?",
+      "options": [
+        "Maximum automation with minimal review",
+        "Human verification only at the final output",
+        "Explicit controls at material transitions, with traceable inputs, approval states and escalation paths",
+        "Separate prompts with no shared records"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "04-the-board-secretary-ai-operating-model.md",
+          "13-board-secretary-workflow-prompt-chains.md",
+          "15-sample-outputs-and-secretariat-review-checklists.md"
+        ],
+        "source_section": [
+          "Board Secretary AI Operating Model",
+          "Workflow Prompt Chains",
+          "Secretariat Review Checklists"
+        ],
+        "source_prompt_id": [
+          "CHAIN-01",
+          "CHAIN-02",
+          "CHAIN-03",
+          "CHAIN-04"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-SEN-BANK-Q023",
+      "course_id": "BSG-SNR-302",
+      "module_id": "BSG-SNR-302-M02",
+      "competency_id": "BSG-C023",
+      "difficulty": "ADVANCED",
+      "question_type": "MULTIPLE_ANSWER_MCQ",
+      "question": "In the context of agenda coordination, which components should a senior AI assurance protocol include?",
+      "options": [
+        "Source fidelity",
+        "Confidentiality",
+        "Approval status",
+        "Auditability",
+        "Automatic acceptance of confident outputs",
+        "Escalation criteria"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "12-confidentiality-ethics-and-professional-growth-prompts.md",
+          "15-sample-outputs-and-secretariat-review-checklists.md"
+        ],
+        "source_section": [
+          "Ethics and Professional Practice",
+          "Section Review Checklist"
+        ],
+        "source_prompt_id": [
+          "P176",
+          "P178",
+          "P179",
+          "P180",
+          "P181",
+          "P182"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-SEN-BANK-Q024",
+      "course_id": "BSG-SNR-303",
+      "module_id": "BSG-SNR-303-M08",
+      "competency_id": "BSG-C024",
+      "difficulty": "ADVANCED",
+      "question_type": "TRUE_FALSE",
+      "question": "In the context of board paper workflow, a high aggregate capstone score should override a missing mandatory confidentiality control.",
+      "options": [
+        "TRUE",
+        "FALSE"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "12-confidentiality-ethics-and-professional-growth-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md",
+          "15-sample-outputs-and-secretariat-review-checklists.md",
+          "16-30-day-board-secretariat-ai-adoption-plan.md"
+        ],
+        "source_section": [
+          "Professional Growth",
+          "Workflow Prompt Chains",
+          "30-Day Board Secretariat AI Adoption Plan"
+        ],
+        "source_prompt_id": [
+          "P177",
+          "P191",
+          "P192",
+          "P193",
+          "P194",
+          "P195"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-SEN-BANK-Q025",
+      "course_id": "BSG-SNR-301",
+      "module_id": "BSG-SNR-301-M01",
+      "competency_id": "BSG-C025",
+      "difficulty": "ADVANCED",
+      "question_type": "APPLIED_EXERCISE",
+      "question": "In the context of board pack quality review, a secretariat wants to deploy AI across sensitive and routine workflows at once. What is the best transformation approach?",
+      "options": [
+        "Deploy everywhere to maximize adoption",
+        "Start with controlled use-case prioritization, approved tools, tiered controls, training, measurement and phased expansion",
+        "Let each employee choose tools independently",
+        "Use prompt volume as the main success metric"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "04-the-board-secretary-ai-operating-model.md",
+          "13-board-secretary-workflow-prompt-chains.md",
+          "15-sample-outputs-and-secretariat-review-checklists.md"
+        ],
+        "source_section": [
+          "Board Secretary AI Operating Model",
+          "Workflow Prompt Chains",
+          "Secretariat Review Checklists"
+        ],
+        "source_prompt_id": [
+          "CHAIN-01",
+          "CHAIN-02",
+          "CHAIN-03",
+          "CHAIN-04"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-SEN-BANK-Q026",
+      "course_id": "BSG-SNR-302",
+      "module_id": "BSG-SNR-302-M05",
+      "competency_id": "BSG-C026",
+      "difficulty": "ADVANCED",
+      "question_type": "SCENARIO_QUESTION",
+      "question": "In the context of minutes drafting, an unsupported decision enters a prompt chain at the draft-minutes stage and propagates into the decision register, resolution register and committee report. What is the strongest response?",
+      "options": [
+        "Correct only the committee report",
+        "Revalidate all downstream artifacts, trace the origin, suspend reliance on contaminated outputs, and add a verification gate at the failure point",
+        "Delete the prompt chain",
+        "Ask AI to regenerate the final output"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "12-confidentiality-ethics-and-professional-growth-prompts.md",
+          "15-sample-outputs-and-secretariat-review-checklists.md"
+        ],
+        "source_section": [
+          "Ethics and Professional Practice",
+          "Section Review Checklist"
+        ],
+        "source_prompt_id": [
+          "P176",
+          "P178",
+          "P179",
+          "P180",
+          "P181",
+          "P182"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-SEN-BANK-Q027",
+      "course_id": "BSG-SNR-303",
+      "module_id": "BSG-SNR-303-M03",
+      "competency_id": "BSG-C027",
+      "difficulty": "ADVANCED",
+      "question_type": "SINGLE_ANSWER_MCQ",
+      "question": "In the context of decision verification, which principle best describes a robust AI-supported governance workflow?",
+      "options": [
+        "Maximum automation with minimal review",
+        "Human verification only at the final output",
+        "Explicit controls at material transitions, with traceable inputs, approval states and escalation paths",
+        "Separate prompts with no shared records"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "12-confidentiality-ethics-and-professional-growth-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md",
+          "15-sample-outputs-and-secretariat-review-checklists.md",
+          "16-30-day-board-secretariat-ai-adoption-plan.md"
+        ],
+        "source_section": [
+          "Professional Growth",
+          "Workflow Prompt Chains",
+          "30-Day Board Secretariat AI Adoption Plan"
+        ],
+        "source_prompt_id": [
+          "P177",
+          "P191",
+          "P192",
+          "P193",
+          "P194",
+          "P195"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-SEN-BANK-Q028",
+      "course_id": "BSG-SNR-301",
+      "module_id": "BSG-SNR-301-M04",
+      "competency_id": "BSG-C028",
+      "difficulty": "ADVANCED",
+      "question_type": "MULTIPLE_ANSWER_MCQ",
+      "question": "In the context of resolution support, which components should a senior AI assurance protocol include?",
+      "options": [
+        "Source fidelity",
+        "Confidentiality",
+        "Approval status",
+        "Auditability",
+        "Automatic acceptance of confident outputs",
+        "Escalation criteria"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "04-the-board-secretary-ai-operating-model.md",
+          "13-board-secretary-workflow-prompt-chains.md",
+          "15-sample-outputs-and-secretariat-review-checklists.md"
+        ],
+        "source_section": [
+          "Board Secretary AI Operating Model",
+          "Workflow Prompt Chains",
+          "Secretariat Review Checklists"
+        ],
+        "source_prompt_id": [
+          "CHAIN-01",
+          "CHAIN-02",
+          "CHAIN-03",
+          "CHAIN-04"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-SEN-BANK-Q029",
+      "course_id": "BSG-SNR-302",
+      "module_id": "BSG-SNR-302-M01",
+      "competency_id": "BSG-C029",
+      "difficulty": "ADVANCED",
+      "question_type": "TRUE_FALSE",
+      "question": "In the context of action tracking, a high aggregate capstone score should override a missing mandatory confidentiality control.",
+      "options": [
+        "TRUE",
+        "FALSE"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "12-confidentiality-ethics-and-professional-growth-prompts.md",
+          "15-sample-outputs-and-secretariat-review-checklists.md"
+        ],
+        "source_section": [
+          "Ethics and Professional Practice",
+          "Section Review Checklist"
+        ],
+        "source_prompt_id": [
+          "P176",
+          "P178",
+          "P179",
+          "P180",
+          "P181",
+          "P182"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-SEN-BANK-Q030",
+      "course_id": "BSG-SNR-303",
+      "module_id": "BSG-SNR-303-M06",
+      "competency_id": "BSG-C030",
+      "difficulty": "ADVANCED",
+      "question_type": "APPLIED_EXERCISE",
+      "question": "In the context of committee reporting, a secretariat wants to deploy AI across sensitive and routine workflows at once. What is the best transformation approach?",
+      "options": [
+        "Deploy everywhere to maximize adoption",
+        "Start with controlled use-case prioritization, approved tools, tiered controls, training, measurement and phased expansion",
+        "Let each employee choose tools independently",
+        "Use prompt volume as the main success metric"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "12-confidentiality-ethics-and-professional-growth-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md",
+          "15-sample-outputs-and-secretariat-review-checklists.md",
+          "16-30-day-board-secretariat-ai-adoption-plan.md"
+        ],
+        "source_section": [
+          "Professional Growth",
+          "Workflow Prompt Chains",
+          "30-Day Board Secretariat AI Adoption Plan"
+        ],
+        "source_prompt_id": [
+          "P177",
+          "P191",
+          "P192",
+          "P193",
+          "P194",
+          "P195"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-SEN-BANK-Q031",
+      "course_id": "BSG-SNR-301",
+      "module_id": "BSG-SNR-301-M01",
+      "competency_id": "BSG-C031",
+      "difficulty": "ADVANCED",
+      "question_type": "SCENARIO_QUESTION",
+      "question": "In the context of director support, an unsupported decision enters a prompt chain at the draft-minutes stage and propagates into the decision register, resolution register and committee report. What is the strongest response?",
+      "options": [
+        "Correct only the committee report",
+        "Revalidate all downstream artifacts, trace the origin, suspend reliance on contaminated outputs, and add a verification gate at the failure point",
+        "Delete the prompt chain",
+        "Ask AI to regenerate the final output"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "04-the-board-secretary-ai-operating-model.md",
+          "13-board-secretary-workflow-prompt-chains.md",
+          "15-sample-outputs-and-secretariat-review-checklists.md"
+        ],
+        "source_section": [
+          "Board Secretary AI Operating Model",
+          "Workflow Prompt Chains",
+          "Secretariat Review Checklists"
+        ],
+        "source_prompt_id": [
+          "CHAIN-01",
+          "CHAIN-02",
+          "CHAIN-03",
+          "CHAIN-04"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-SEN-BANK-Q032",
+      "course_id": "BSG-SNR-302",
+      "module_id": "BSG-SNR-302-M04",
+      "competency_id": "BSG-C032",
+      "difficulty": "ADVANCED",
+      "question_type": "SINGLE_ANSWER_MCQ",
+      "question": "In the context of governance correspondence, which principle best describes a robust AI-supported governance workflow?",
+      "options": [
+        "Maximum automation with minimal review",
+        "Human verification only at the final output",
+        "Explicit controls at material transitions, with traceable inputs, approval states and escalation paths",
+        "Separate prompts with no shared records"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "12-confidentiality-ethics-and-professional-growth-prompts.md",
+          "15-sample-outputs-and-secretariat-review-checklists.md"
+        ],
+        "source_section": [
+          "Ethics and Professional Practice",
+          "Section Review Checklist"
+        ],
+        "source_prompt_id": [
+          "P176",
+          "P178",
+          "P179",
+          "P180",
+          "P181",
+          "P182"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-SEN-BANK-Q033",
+      "course_id": "BSG-SNR-303",
+      "module_id": "BSG-SNR-303-M01",
+      "competency_id": "BSG-C033",
+      "difficulty": "ADVANCED",
+      "question_type": "MULTIPLE_ANSWER_MCQ",
+      "question": "In the context of records maintenance, which components should a senior AI assurance protocol include?",
+      "options": [
+        "Source fidelity",
+        "Confidentiality",
+        "Approval status",
+        "Auditability",
+        "Automatic acceptance of confident outputs",
+        "Escalation criteria"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "12-confidentiality-ethics-and-professional-growth-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md",
+          "15-sample-outputs-and-secretariat-review-checklists.md",
+          "16-30-day-board-secretariat-ai-adoption-plan.md"
+        ],
+        "source_section": [
+          "Professional Growth",
+          "Workflow Prompt Chains",
+          "30-Day Board Secretariat AI Adoption Plan"
+        ],
+        "source_prompt_id": [
+          "P177",
+          "P191",
+          "P192",
+          "P193",
+          "P194",
+          "P195"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-SEN-BANK-Q034",
+      "course_id": "BSG-SNR-301",
+      "module_id": "BSG-SNR-301-M04",
+      "competency_id": "BSG-C034",
+      "difficulty": "ADVANCED",
+      "question_type": "TRUE_FALSE",
+      "question": "In the context of compliance support, a high aggregate capstone score should override a missing mandatory confidentiality control.",
+      "options": [
+        "TRUE",
+        "FALSE"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "04-the-board-secretary-ai-operating-model.md",
+          "13-board-secretary-workflow-prompt-chains.md",
+          "15-sample-outputs-and-secretariat-review-checklists.md"
+        ],
+        "source_section": [
+          "Board Secretary AI Operating Model",
+          "Workflow Prompt Chains",
+          "Secretariat Review Checklists"
+        ],
+        "source_prompt_id": [
+          "CHAIN-01",
+          "CHAIN-02",
+          "CHAIN-03",
+          "CHAIN-04"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-SEN-BANK-Q035",
+      "course_id": "BSG-SNR-302",
+      "module_id": "BSG-SNR-302-M07",
+      "competency_id": "BSG-C035",
+      "difficulty": "ADVANCED",
+      "question_type": "APPLIED_EXERCISE",
+      "question": "In the context of conflict information, a secretariat wants to deploy AI across sensitive and routine workflows at once. What is the best transformation approach?",
+      "options": [
+        "Deploy everywhere to maximize adoption",
+        "Start with controlled use-case prioritization, approved tools, tiered controls, training, measurement and phased expansion",
+        "Let each employee choose tools independently",
+        "Use prompt volume as the main success metric"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "12-confidentiality-ethics-and-professional-growth-prompts.md",
+          "15-sample-outputs-and-secretariat-review-checklists.md"
+        ],
+        "source_section": [
+          "Ethics and Professional Practice",
+          "Section Review Checklist"
+        ],
+        "source_prompt_id": [
+          "P176",
+          "P178",
+          "P179",
+          "P180",
+          "P181",
+          "P182"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-SEN-BANK-Q036",
+      "course_id": "BSG-SNR-303",
+      "module_id": "BSG-SNR-303-M04",
+      "competency_id": "BSG-C001",
+      "difficulty": "ADVANCED",
+      "question_type": "SCENARIO_QUESTION",
+      "question": "In the context of director induction, an unsupported decision enters a prompt chain at the draft-minutes stage and propagates into the decision register, resolution register and committee report. What is the strongest response?",
+      "options": [
+        "Correct only the committee report",
+        "Revalidate all downstream artifacts, trace the origin, suspend reliance on contaminated outputs, and add a verification gate at the failure point",
+        "Delete the prompt chain",
+        "Ask AI to regenerate the final output"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "12-confidentiality-ethics-and-professional-growth-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md",
+          "15-sample-outputs-and-secretariat-review-checklists.md",
+          "16-30-day-board-secretariat-ai-adoption-plan.md"
+        ],
+        "source_section": [
+          "Professional Growth",
+          "Workflow Prompt Chains",
+          "30-Day Board Secretariat AI Adoption Plan"
+        ],
+        "source_prompt_id": [
+          "P177",
+          "P191",
+          "P192",
+          "P193",
+          "P194",
+          "P195"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-SEN-BANK-Q037",
+      "course_id": "BSG-SNR-301",
+      "module_id": "BSG-SNR-301-M01",
+      "competency_id": "BSG-C002",
+      "difficulty": "ADVANCED",
+      "question_type": "SINGLE_ANSWER_MCQ",
+      "question": "In the context of meeting readiness, which principle best describes a robust AI-supported governance workflow?",
+      "options": [
+        "Maximum automation with minimal review",
+        "Human verification only at the final output",
+        "Explicit controls at material transitions, with traceable inputs, approval states and escalation paths",
+        "Separate prompts with no shared records"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "04-the-board-secretary-ai-operating-model.md",
+          "13-board-secretary-workflow-prompt-chains.md",
+          "15-sample-outputs-and-secretariat-review-checklists.md"
+        ],
+        "source_section": [
+          "Board Secretary AI Operating Model",
+          "Workflow Prompt Chains",
+          "Secretariat Review Checklists"
+        ],
+        "source_prompt_id": [
+          "CHAIN-01",
+          "CHAIN-02",
+          "CHAIN-03",
+          "CHAIN-04"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-SEN-BANK-Q038",
+      "course_id": "BSG-SNR-302",
+      "module_id": "BSG-SNR-302-M03",
+      "competency_id": "BSG-C003",
+      "difficulty": "ADVANCED",
+      "question_type": "MULTIPLE_ANSWER_MCQ",
+      "question": "In the context of version control, which components should a senior AI assurance protocol include?",
+      "options": [
+        "Source fidelity",
+        "Confidentiality",
+        "Approval status",
+        "Auditability",
+        "Automatic acceptance of confident outputs",
+        "Escalation criteria"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "12-confidentiality-ethics-and-professional-growth-prompts.md",
+          "15-sample-outputs-and-secretariat-review-checklists.md"
+        ],
+        "source_section": [
+          "Ethics and Professional Practice",
+          "Section Review Checklist"
+        ],
+        "source_prompt_id": [
+          "P176",
+          "P178",
+          "P179",
+          "P180",
+          "P181",
+          "P182"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-SEN-BANK-Q039",
+      "course_id": "BSG-SNR-303",
+      "module_id": "BSG-SNR-303-M07",
+      "competency_id": "BSG-C004",
+      "difficulty": "ADVANCED",
+      "question_type": "TRUE_FALSE",
+      "question": "In the context of AI adoption, a high aggregate capstone score should override a missing mandatory confidentiality control.",
+      "options": [
+        "TRUE",
+        "FALSE"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "12-confidentiality-ethics-and-professional-growth-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md",
+          "15-sample-outputs-and-secretariat-review-checklists.md",
+          "16-30-day-board-secretariat-ai-adoption-plan.md"
+        ],
+        "source_section": [
+          "Professional Growth",
+          "Workflow Prompt Chains",
+          "30-Day Board Secretariat AI Adoption Plan"
+        ],
+        "source_prompt_id": [
+          "P177",
+          "P191",
+          "P192",
+          "P193",
+          "P194",
+          "P195"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-SEN-BANK-Q040",
+      "course_id": "BSG-SNR-301",
+      "module_id": "BSG-SNR-301-M04",
+      "competency_id": "BSG-C005",
+      "difficulty": "ADVANCED",
+      "question_type": "APPLIED_EXERCISE",
+      "question": "In the context of records auditability, a secretariat wants to deploy AI across sensitive and routine workflows at once. What is the best transformation approach?",
+      "options": [
+        "Deploy everywhere to maximize adoption",
+        "Start with controlled use-case prioritization, approved tools, tiered controls, training, measurement and phased expansion",
+        "Let each employee choose tools independently",
+        "Use prompt volume as the main success metric"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "04-the-board-secretary-ai-operating-model.md",
+          "13-board-secretary-workflow-prompt-chains.md",
+          "15-sample-outputs-and-secretariat-review-checklists.md"
+        ],
+        "source_section": [
+          "Board Secretary AI Operating Model",
+          "Workflow Prompt Chains",
+          "Secretariat Review Checklists"
+        ],
+        "source_prompt_id": [
+          "CHAIN-01",
+          "CHAIN-02",
+          "CHAIN-03",
+          "CHAIN-04"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-SEN-BANK-Q041",
+      "course_id": "BSG-SNR-302",
+      "module_id": "BSG-SNR-302-M06",
+      "competency_id": "BSG-C006",
+      "difficulty": "ADVANCED",
+      "question_type": "SCENARIO_QUESTION",
+      "question": "In the context of board meeting cycle, an unsupported decision enters a prompt chain at the draft-minutes stage and propagates into the decision register, resolution register and committee report. What is the strongest response?",
+      "options": [
+        "Correct only the committee report",
+        "Revalidate all downstream artifacts, trace the origin, suspend reliance on contaminated outputs, and add a verification gate at the failure point",
+        "Delete the prompt chain",
+        "Ask AI to regenerate the final output"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "12-confidentiality-ethics-and-professional-growth-prompts.md",
+          "15-sample-outputs-and-secretariat-review-checklists.md"
+        ],
+        "source_section": [
+          "Ethics and Professional Practice",
+          "Section Review Checklist"
+        ],
+        "source_prompt_id": [
+          "P176",
+          "P178",
+          "P179",
+          "P180",
+          "P181",
+          "P182"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-SEN-BANK-Q042",
+      "course_id": "BSG-SNR-303",
+      "module_id": "BSG-SNR-303-M02",
+      "competency_id": "BSG-C007",
+      "difficulty": "ADVANCED",
+      "question_type": "SINGLE_ANSWER_MCQ",
+      "question": "In the context of governance calendar, which principle best describes a robust AI-supported governance workflow?",
+      "options": [
+        "Maximum automation with minimal review",
+        "Human verification only at the final output",
+        "Explicit controls at material transitions, with traceable inputs, approval states and escalation paths",
+        "Separate prompts with no shared records"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "12-confidentiality-ethics-and-professional-growth-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md",
+          "15-sample-outputs-and-secretariat-review-checklists.md",
+          "16-30-day-board-secretariat-ai-adoption-plan.md"
+        ],
+        "source_section": [
+          "Professional Growth",
+          "Workflow Prompt Chains",
+          "30-Day Board Secretariat AI Adoption Plan"
+        ],
+        "source_prompt_id": [
+          "P177",
+          "P191",
+          "P192",
+          "P193",
+          "P194",
+          "P195"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-SEN-BANK-Q043",
+      "course_id": "BSG-SNR-301",
+      "module_id": "BSG-SNR-301-M01",
+      "competency_id": "BSG-C008",
+      "difficulty": "ADVANCED",
+      "question_type": "MULTIPLE_ANSWER_MCQ",
+      "question": "In the context of agenda coordination, which components should a senior AI assurance protocol include?",
+      "options": [
+        "Source fidelity",
+        "Confidentiality",
+        "Approval status",
+        "Auditability",
+        "Automatic acceptance of confident outputs",
+        "Escalation criteria"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "04-the-board-secretary-ai-operating-model.md",
+          "13-board-secretary-workflow-prompt-chains.md",
+          "15-sample-outputs-and-secretariat-review-checklists.md"
+        ],
+        "source_section": [
+          "Board Secretary AI Operating Model",
+          "Workflow Prompt Chains",
+          "Secretariat Review Checklists"
+        ],
+        "source_prompt_id": [
+          "CHAIN-01",
+          "CHAIN-02",
+          "CHAIN-03",
+          "CHAIN-04"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-SEN-BANK-Q044",
+      "course_id": "BSG-SNR-302",
+      "module_id": "BSG-SNR-302-M02",
+      "competency_id": "BSG-C009",
+      "difficulty": "ADVANCED",
+      "question_type": "TRUE_FALSE",
+      "question": "In the context of board paper workflow, a high aggregate capstone score should override a missing mandatory confidentiality control.",
+      "options": [
+        "TRUE",
+        "FALSE"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "12-confidentiality-ethics-and-professional-growth-prompts.md",
+          "15-sample-outputs-and-secretariat-review-checklists.md"
+        ],
+        "source_section": [
+          "Ethics and Professional Practice",
+          "Section Review Checklist"
+        ],
+        "source_prompt_id": [
+          "P176",
+          "P178",
+          "P179",
+          "P180",
+          "P181",
+          "P182"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-SEN-BANK-Q045",
+      "course_id": "BSG-SNR-303",
+      "module_id": "BSG-SNR-303-M05",
+      "competency_id": "BSG-C010",
+      "difficulty": "ADVANCED",
+      "question_type": "APPLIED_EXERCISE",
+      "question": "In the context of board pack quality review, a secretariat wants to deploy AI across sensitive and routine workflows at once. What is the best transformation approach?",
+      "options": [
+        "Deploy everywhere to maximize adoption",
+        "Start with controlled use-case prioritization, approved tools, tiered controls, training, measurement and phased expansion",
+        "Let each employee choose tools independently",
+        "Use prompt volume as the main success metric"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "12-confidentiality-ethics-and-professional-growth-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md",
+          "15-sample-outputs-and-secretariat-review-checklists.md",
+          "16-30-day-board-secretariat-ai-adoption-plan.md"
+        ],
+        "source_section": [
+          "Professional Growth",
+          "Workflow Prompt Chains",
+          "30-Day Board Secretariat AI Adoption Plan"
+        ],
+        "source_prompt_id": [
+          "P177",
+          "P191",
+          "P192",
+          "P193",
+          "P194",
+          "P195"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-SEN-BANK-Q046",
+      "course_id": "BSG-SNR-301",
+      "module_id": "BSG-SNR-301-M04",
+      "competency_id": "BSG-C011",
+      "difficulty": "ADVANCED",
+      "question_type": "SCENARIO_QUESTION",
+      "question": "In the context of minutes drafting, an unsupported decision enters a prompt chain at the draft-minutes stage and propagates into the decision register, resolution register and committee report. What is the strongest response?",
+      "options": [
+        "Correct only the committee report",
+        "Revalidate all downstream artifacts, trace the origin, suspend reliance on contaminated outputs, and add a verification gate at the failure point",
+        "Delete the prompt chain",
+        "Ask AI to regenerate the final output"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "04-the-board-secretary-ai-operating-model.md",
+          "13-board-secretary-workflow-prompt-chains.md",
+          "15-sample-outputs-and-secretariat-review-checklists.md"
+        ],
+        "source_section": [
+          "Board Secretary AI Operating Model",
+          "Workflow Prompt Chains",
+          "Secretariat Review Checklists"
+        ],
+        "source_prompt_id": [
+          "CHAIN-01",
+          "CHAIN-02",
+          "CHAIN-03",
+          "CHAIN-04"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-SEN-BANK-Q047",
+      "course_id": "BSG-SNR-302",
+      "module_id": "BSG-SNR-302-M05",
+      "competency_id": "BSG-C012",
+      "difficulty": "ADVANCED",
+      "question_type": "SINGLE_ANSWER_MCQ",
+      "question": "In the context of decision verification, which principle best describes a robust AI-supported governance workflow?",
+      "options": [
+        "Maximum automation with minimal review",
+        "Human verification only at the final output",
+        "Explicit controls at material transitions, with traceable inputs, approval states and escalation paths",
+        "Separate prompts with no shared records"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "12-confidentiality-ethics-and-professional-growth-prompts.md",
+          "15-sample-outputs-and-secretariat-review-checklists.md"
+        ],
+        "source_section": [
+          "Ethics and Professional Practice",
+          "Section Review Checklist"
+        ],
+        "source_prompt_id": [
+          "P176",
+          "P178",
+          "P179",
+          "P180",
+          "P181",
+          "P182"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-SEN-BANK-Q048",
+      "course_id": "BSG-SNR-303",
+      "module_id": "BSG-SNR-303-M08",
+      "competency_id": "BSG-C013",
+      "difficulty": "ADVANCED",
+      "question_type": "MULTIPLE_ANSWER_MCQ",
+      "question": "In the context of resolution support, which components should a senior AI assurance protocol include?",
+      "options": [
+        "Source fidelity",
+        "Confidentiality",
+        "Approval status",
+        "Auditability",
+        "Automatic acceptance of confident outputs",
+        "Escalation criteria"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "12-confidentiality-ethics-and-professional-growth-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md",
+          "15-sample-outputs-and-secretariat-review-checklists.md",
+          "16-30-day-board-secretariat-ai-adoption-plan.md"
+        ],
+        "source_section": [
+          "Professional Growth",
+          "Workflow Prompt Chains",
+          "30-Day Board Secretariat AI Adoption Plan"
+        ],
+        "source_prompt_id": [
+          "P177",
+          "P191",
+          "P192",
+          "P193",
+          "P194",
+          "P195"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-SEN-BANK-Q049",
+      "course_id": "BSG-SNR-301",
+      "module_id": "BSG-SNR-301-M01",
+      "competency_id": "BSG-C014",
+      "difficulty": "ADVANCED",
+      "question_type": "TRUE_FALSE",
+      "question": "In the context of action tracking, a high aggregate capstone score should override a missing mandatory confidentiality control.",
+      "options": [
+        "TRUE",
+        "FALSE"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "04-the-board-secretary-ai-operating-model.md",
+          "13-board-secretary-workflow-prompt-chains.md",
+          "15-sample-outputs-and-secretariat-review-checklists.md"
+        ],
+        "source_section": [
+          "Board Secretary AI Operating Model",
+          "Workflow Prompt Chains",
+          "Secretariat Review Checklists"
+        ],
+        "source_prompt_id": [
+          "CHAIN-01",
+          "CHAIN-02",
+          "CHAIN-03",
+          "CHAIN-04"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-SEN-BANK-Q050",
+      "course_id": "BSG-SNR-302",
+      "module_id": "BSG-SNR-302-M01",
+      "competency_id": "BSG-C015",
+      "difficulty": "ADVANCED",
+      "question_type": "APPLIED_EXERCISE",
+      "question": "In the context of committee reporting, a secretariat wants to deploy AI across sensitive and routine workflows at once. What is the best transformation approach?",
+      "options": [
+        "Deploy everywhere to maximize adoption",
+        "Start with controlled use-case prioritization, approved tools, tiered controls, training, measurement and phased expansion",
+        "Let each employee choose tools independently",
+        "Use prompt volume as the main success metric"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "12-confidentiality-ethics-and-professional-growth-prompts.md",
+          "15-sample-outputs-and-secretariat-review-checklists.md"
+        ],
+        "source_section": [
+          "Ethics and Professional Practice",
+          "Section Review Checklist"
+        ],
+        "source_prompt_id": [
+          "P176",
+          "P178",
+          "P179",
+          "P180",
+          "P181",
+          "P182"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-SEN-BANK-Q051",
+      "course_id": "BSG-SNR-303",
+      "module_id": "BSG-SNR-303-M03",
+      "competency_id": "BSG-C016",
+      "difficulty": "ADVANCED",
+      "question_type": "SCENARIO_QUESTION",
+      "question": "In the context of director support, an unsupported decision enters a prompt chain at the draft-minutes stage and propagates into the decision register, resolution register and committee report. What is the strongest response?",
+      "options": [
+        "Correct only the committee report",
+        "Revalidate all downstream artifacts, trace the origin, suspend reliance on contaminated outputs, and add a verification gate at the failure point",
+        "Delete the prompt chain",
+        "Ask AI to regenerate the final output"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "12-confidentiality-ethics-and-professional-growth-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md",
+          "15-sample-outputs-and-secretariat-review-checklists.md",
+          "16-30-day-board-secretariat-ai-adoption-plan.md"
+        ],
+        "source_section": [
+          "Professional Growth",
+          "Workflow Prompt Chains",
+          "30-Day Board Secretariat AI Adoption Plan"
+        ],
+        "source_prompt_id": [
+          "P177",
+          "P191",
+          "P192",
+          "P193",
+          "P194",
+          "P195"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-SEN-BANK-Q052",
+      "course_id": "BSG-SNR-301",
+      "module_id": "BSG-SNR-301-M04",
+      "competency_id": "BSG-C017",
+      "difficulty": "ADVANCED",
+      "question_type": "SINGLE_ANSWER_MCQ",
+      "question": "In the context of governance correspondence, which principle best describes a robust AI-supported governance workflow?",
+      "options": [
+        "Maximum automation with minimal review",
+        "Human verification only at the final output",
+        "Explicit controls at material transitions, with traceable inputs, approval states and escalation paths",
+        "Separate prompts with no shared records"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "04-the-board-secretary-ai-operating-model.md",
+          "13-board-secretary-workflow-prompt-chains.md",
+          "15-sample-outputs-and-secretariat-review-checklists.md"
+        ],
+        "source_section": [
+          "Board Secretary AI Operating Model",
+          "Workflow Prompt Chains",
+          "Secretariat Review Checklists"
+        ],
+        "source_prompt_id": [
+          "CHAIN-01",
+          "CHAIN-02",
+          "CHAIN-03",
+          "CHAIN-04"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-SEN-BANK-Q053",
+      "course_id": "BSG-SNR-302",
+      "module_id": "BSG-SNR-302-M04",
+      "competency_id": "BSG-C018",
+      "difficulty": "ADVANCED",
+      "question_type": "MULTIPLE_ANSWER_MCQ",
+      "question": "In the context of records maintenance, which components should a senior AI assurance protocol include?",
+      "options": [
+        "Source fidelity",
+        "Confidentiality",
+        "Approval status",
+        "Auditability",
+        "Automatic acceptance of confident outputs",
+        "Escalation criteria"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "12-confidentiality-ethics-and-professional-growth-prompts.md",
+          "15-sample-outputs-and-secretariat-review-checklists.md"
+        ],
+        "source_section": [
+          "Ethics and Professional Practice",
+          "Section Review Checklist"
+        ],
+        "source_prompt_id": [
+          "P176",
+          "P178",
+          "P179",
+          "P180",
+          "P181",
+          "P182"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-SEN-BANK-Q054",
+      "course_id": "BSG-SNR-303",
+      "module_id": "BSG-SNR-303-M06",
+      "competency_id": "BSG-C019",
+      "difficulty": "ADVANCED",
+      "question_type": "TRUE_FALSE",
+      "question": "In the context of compliance support, a high aggregate capstone score should override a missing mandatory confidentiality control.",
+      "options": [
+        "TRUE",
+        "FALSE"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "12-confidentiality-ethics-and-professional-growth-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md",
+          "15-sample-outputs-and-secretariat-review-checklists.md",
+          "16-30-day-board-secretariat-ai-adoption-plan.md"
+        ],
+        "source_section": [
+          "Professional Growth",
+          "Workflow Prompt Chains",
+          "30-Day Board Secretariat AI Adoption Plan"
+        ],
+        "source_prompt_id": [
+          "P177",
+          "P191",
+          "P192",
+          "P193",
+          "P194",
+          "P195"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-SEN-BANK-Q055",
+      "course_id": "BSG-SNR-301",
+      "module_id": "BSG-SNR-301-M01",
+      "competency_id": "BSG-C020",
+      "difficulty": "ADVANCED",
+      "question_type": "APPLIED_EXERCISE",
+      "question": "In the context of conflict information, a secretariat wants to deploy AI across sensitive and routine workflows at once. What is the best transformation approach?",
+      "options": [
+        "Deploy everywhere to maximize adoption",
+        "Start with controlled use-case prioritization, approved tools, tiered controls, training, measurement and phased expansion",
+        "Let each employee choose tools independently",
+        "Use prompt volume as the main success metric"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "04-the-board-secretary-ai-operating-model.md",
+          "13-board-secretary-workflow-prompt-chains.md",
+          "15-sample-outputs-and-secretariat-review-checklists.md"
+        ],
+        "source_section": [
+          "Board Secretary AI Operating Model",
+          "Workflow Prompt Chains",
+          "Secretariat Review Checklists"
+        ],
+        "source_prompt_id": [
+          "CHAIN-01",
+          "CHAIN-02",
+          "CHAIN-03",
+          "CHAIN-04"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-SEN-BANK-Q056",
+      "course_id": "BSG-SNR-302",
+      "module_id": "BSG-SNR-302-M07",
+      "competency_id": "BSG-C021",
+      "difficulty": "ADVANCED",
+      "question_type": "SCENARIO_QUESTION",
+      "question": "In the context of director induction, an unsupported decision enters a prompt chain at the draft-minutes stage and propagates into the decision register, resolution register and committee report. What is the strongest response?",
+      "options": [
+        "Correct only the committee report",
+        "Revalidate all downstream artifacts, trace the origin, suspend reliance on contaminated outputs, and add a verification gate at the failure point",
+        "Delete the prompt chain",
+        "Ask AI to regenerate the final output"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "12-confidentiality-ethics-and-professional-growth-prompts.md",
+          "15-sample-outputs-and-secretariat-review-checklists.md"
+        ],
+        "source_section": [
+          "Ethics and Professional Practice",
+          "Section Review Checklist"
+        ],
+        "source_prompt_id": [
+          "P176",
+          "P178",
+          "P179",
+          "P180",
+          "P181",
+          "P182"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-SEN-BANK-Q057",
+      "course_id": "BSG-SNR-303",
+      "module_id": "BSG-SNR-303-M01",
+      "competency_id": "BSG-C022",
+      "difficulty": "ADVANCED",
+      "question_type": "SINGLE_ANSWER_MCQ",
+      "question": "In the context of meeting readiness, which principle best describes a robust AI-supported governance workflow?",
+      "options": [
+        "Maximum automation with minimal review",
+        "Human verification only at the final output",
+        "Explicit controls at material transitions, with traceable inputs, approval states and escalation paths",
+        "Separate prompts with no shared records"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "12-confidentiality-ethics-and-professional-growth-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md",
+          "15-sample-outputs-and-secretariat-review-checklists.md",
+          "16-30-day-board-secretariat-ai-adoption-plan.md"
+        ],
+        "source_section": [
+          "Professional Growth",
+          "Workflow Prompt Chains",
+          "30-Day Board Secretariat AI Adoption Plan"
+        ],
+        "source_prompt_id": [
+          "P177",
+          "P191",
+          "P192",
+          "P193",
+          "P194",
+          "P195"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-SEN-BANK-Q058",
+      "course_id": "BSG-SNR-301",
+      "module_id": "BSG-SNR-301-M04",
+      "competency_id": "BSG-C023",
+      "difficulty": "ADVANCED",
+      "question_type": "MULTIPLE_ANSWER_MCQ",
+      "question": "In the context of version control, which components should a senior AI assurance protocol include?",
+      "options": [
+        "Source fidelity",
+        "Confidentiality",
+        "Approval status",
+        "Auditability",
+        "Automatic acceptance of confident outputs",
+        "Escalation criteria"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "04-the-board-secretary-ai-operating-model.md",
+          "13-board-secretary-workflow-prompt-chains.md",
+          "15-sample-outputs-and-secretariat-review-checklists.md"
+        ],
+        "source_section": [
+          "Board Secretary AI Operating Model",
+          "Workflow Prompt Chains",
+          "Secretariat Review Checklists"
+        ],
+        "source_prompt_id": [
+          "CHAIN-01",
+          "CHAIN-02",
+          "CHAIN-03",
+          "CHAIN-04"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-SEN-BANK-Q059",
+      "course_id": "BSG-SNR-302",
+      "module_id": "BSG-SNR-302-M03",
+      "competency_id": "BSG-C024",
+      "difficulty": "ADVANCED",
+      "question_type": "TRUE_FALSE",
+      "question": "In the context of AI adoption, a high aggregate capstone score should override a missing mandatory confidentiality control.",
+      "options": [
+        "TRUE",
+        "FALSE"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "12-confidentiality-ethics-and-professional-growth-prompts.md",
+          "15-sample-outputs-and-secretariat-review-checklists.md"
+        ],
+        "source_section": [
+          "Ethics and Professional Practice",
+          "Section Review Checklist"
+        ],
+        "source_prompt_id": [
+          "P176",
+          "P178",
+          "P179",
+          "P180",
+          "P181",
+          "P182"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-SEN-BANK-Q060",
+      "course_id": "BSG-SNR-303",
+      "module_id": "BSG-SNR-303-M04",
+      "competency_id": "BSG-C025",
+      "difficulty": "ADVANCED",
+      "question_type": "APPLIED_EXERCISE",
+      "question": "In the context of records auditability, a secretariat wants to deploy AI across sensitive and routine workflows at once. What is the best transformation approach?",
+      "options": [
+        "Deploy everywhere to maximize adoption",
+        "Start with controlled use-case prioritization, approved tools, tiered controls, training, measurement and phased expansion",
+        "Let each employee choose tools independently",
+        "Use prompt volume as the main success metric"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "12-confidentiality-ethics-and-professional-growth-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md",
+          "15-sample-outputs-and-secretariat-review-checklists.md",
+          "16-30-day-board-secretariat-ai-adoption-plan.md"
+        ],
+        "source_section": [
+          "Professional Growth",
+          "Workflow Prompt Chains",
+          "30-Day Board Secretariat AI Adoption Plan"
+        ],
+        "source_prompt_id": [
+          "P177",
+          "P191",
+          "P192",
+          "P193",
+          "P194",
+          "P195"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "assessment_id": "QB-CX-FND-M09-KC",
+  "questions": [
+    {
+      "question_id": "M09-Q1",
+      "type": "single_answer",
+      "question": "Which practice best supports responsible AI-assisted CX work?",
+      "options": [
+        "Use verified evidence and human review",
+        "Accept every AI output automatically",
+        "Upload confidential customer records",
+        "Ignore organizational context"
+      ]
+    },
+    {
+      "question_id": "M09-Q2",
+      "type": "true_false",
+      "question": "AI output should be reviewed before use in a customer-experience decision.",
+      "options": [
+        "True",
+        "False"
+      ]
+    }
+  ]
+}

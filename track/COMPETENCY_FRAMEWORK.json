@@ -1,0 +1,61 @@
+{
+  "track_id": "QB-CX",
+  "competencies": [
+    {
+      "competency_id": "CX-C01",
+      "competency_name": "AI-Assisted CX Practice"
+    },
+    {
+      "competency_id": "CX-C02",
+      "competency_name": "Voice of Customer"
+    },
+    {
+      "competency_id": "CX-C03",
+      "competency_name": "Complaint Management"
+    },
+    {
+      "competency_id": "CX-C04",
+      "competency_name": "Service Recovery"
+    },
+    {
+      "competency_id": "CX-C05",
+      "competency_name": "Journey Mapping"
+    },
+    {
+      "competency_id": "CX-C06",
+      "competency_name": "Service Design"
+    },
+    {
+      "competency_id": "CX-C07",
+      "competency_name": "CX Analytics"
+    },
+    {
+      "competency_id": "CX-C08",
+      "competency_name": "Frontline Quality"
+    },
+    {
+      "competency_id": "CX-C09",
+      "competency_name": "Retention & Loyalty"
+    },
+    {
+      "competency_id": "CX-C10",
+      "competency_name": "Root Cause & Improvement"
+    },
+    {
+      "competency_id": "CX-C11",
+      "competency_name": "CX Strategy"
+    },
+    {
+      "competency_id": "CX-C12",
+      "competency_name": "CX Governance"
+    },
+    {
+      "competency_id": "CX-C13",
+      "competency_name": "360 Experience Management"
+    },
+    {
+      "competency_id": "CX-C14",
+      "competency_name": "CX Transformation"
+    }
+  ]
+}

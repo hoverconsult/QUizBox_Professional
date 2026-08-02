@@ -1,0 +1,749 @@
+{
+  "assessment_id": "BSG-INT-205-FINAL",
+  "course_id": "BSG-INT-205",
+  "visibility": "PUBLIC",
+  "pass_mark": 70,
+  "question_count": 20,
+  "questions": [
+    {
+      "question_id": "BSG-INT-BANK-Q005",
+      "course_id": "BSG-INT-205",
+      "module_id": "BSG-INT-205-M05",
+      "competency_id": "BSG-C005",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "APPLIED_EXERCISE",
+      "question": "A compliance calendar contains an AI-suggested deadline absent from the verified obligation list. Which response is most appropriate?",
+      "options": [
+        "Publish the deadline immediately",
+        "Treat it as a verified requirement because AI found it",
+        "Flag it as unverified and check an authoritative source or qualified adviser before adding it as an obligation",
+        "Remove all compliance deadlines"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "10-statutory-records-compliance-and-governance-reporting-prompts.md",
+          "12-confidentiality-ethics-and-professional-growth-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Statutory Records",
+          "Compliance",
+          "Governance Reporting",
+          "Ethics and Professional Practice"
+        ],
+        "source_prompt_id": [
+          "P006",
+          "P009",
+          "P017",
+          "P019",
+          "P126",
+          "P127"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q010",
+      "course_id": "BSG-INT-205",
+      "module_id": "BSG-INT-205-M02",
+      "competency_id": "BSG-C010",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "APPLIED_EXERCISE",
+      "question": "In the context of committee reporting, a compliance calendar contains an AI-suggested deadline absent from the verified obligation list. Which response is most appropriate?",
+      "options": [
+        "Publish the deadline immediately",
+        "Treat it as a verified requirement because AI found it",
+        "Flag it as unverified and check an authoritative source or qualified adviser before adding it as an obligation",
+        "Remove all compliance deadlines"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "10-statutory-records-compliance-and-governance-reporting-prompts.md",
+          "12-confidentiality-ethics-and-professional-growth-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Statutory Records",
+          "Compliance",
+          "Governance Reporting",
+          "Ethics and Professional Practice"
+        ],
+        "source_prompt_id": [
+          "P006",
+          "P009",
+          "P017",
+          "P019",
+          "P126",
+          "P127"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q015",
+      "course_id": "BSG-INT-205",
+      "module_id": "BSG-INT-205-M07",
+      "competency_id": "BSG-C015",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "APPLIED_EXERCISE",
+      "question": "In the context of conflict information, a compliance calendar contains an AI-suggested deadline absent from the verified obligation list. Which response is most appropriate?",
+      "options": [
+        "Publish the deadline immediately",
+        "Treat it as a verified requirement because AI found it",
+        "Flag it as unverified and check an authoritative source or qualified adviser before adding it as an obligation",
+        "Remove all compliance deadlines"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "10-statutory-records-compliance-and-governance-reporting-prompts.md",
+          "12-confidentiality-ethics-and-professional-growth-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Statutory Records",
+          "Compliance",
+          "Governance Reporting",
+          "Ethics and Professional Practice"
+        ],
+        "source_prompt_id": [
+          "P006",
+          "P009",
+          "P017",
+          "P019",
+          "P126",
+          "P127"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q020",
+      "course_id": "BSG-INT-205",
+      "module_id": "BSG-INT-205-M04",
+      "competency_id": "BSG-C020",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "APPLIED_EXERCISE",
+      "question": "In the context of records auditability, a compliance calendar contains an AI-suggested deadline absent from the verified obligation list. Which response is most appropriate?",
+      "options": [
+        "Publish the deadline immediately",
+        "Treat it as a verified requirement because AI found it",
+        "Flag it as unverified and check an authoritative source or qualified adviser before adding it as an obligation",
+        "Remove all compliance deadlines"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "10-statutory-records-compliance-and-governance-reporting-prompts.md",
+          "12-confidentiality-ethics-and-professional-growth-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Statutory Records",
+          "Compliance",
+          "Governance Reporting",
+          "Ethics and Professional Practice"
+        ],
+        "source_prompt_id": [
+          "P006",
+          "P009",
+          "P017",
+          "P019",
+          "P126",
+          "P127"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q025",
+      "course_id": "BSG-INT-205",
+      "module_id": "BSG-INT-205-M01",
+      "competency_id": "BSG-C025",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "APPLIED_EXERCISE",
+      "question": "In the context of board pack quality review, a compliance calendar contains an AI-suggested deadline absent from the verified obligation list. Which response is most appropriate?",
+      "options": [
+        "Publish the deadline immediately",
+        "Treat it as a verified requirement because AI found it",
+        "Flag it as unverified and check an authoritative source or qualified adviser before adding it as an obligation",
+        "Remove all compliance deadlines"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "10-statutory-records-compliance-and-governance-reporting-prompts.md",
+          "12-confidentiality-ethics-and-professional-growth-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Statutory Records",
+          "Compliance",
+          "Governance Reporting",
+          "Ethics and Professional Practice"
+        ],
+        "source_prompt_id": [
+          "P006",
+          "P009",
+          "P017",
+          "P019",
+          "P126",
+          "P127"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q030",
+      "course_id": "BSG-INT-205",
+      "module_id": "BSG-INT-205-M06",
+      "competency_id": "BSG-C030",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "APPLIED_EXERCISE",
+      "question": "In the context of committee reporting, a compliance calendar contains an AI-suggested deadline absent from the verified obligation list. Which response is most appropriate?",
+      "options": [
+        "Publish the deadline immediately",
+        "Treat it as a verified requirement because AI found it",
+        "Flag it as unverified and check an authoritative source or qualified adviser before adding it as an obligation",
+        "Remove all compliance deadlines"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "10-statutory-records-compliance-and-governance-reporting-prompts.md",
+          "12-confidentiality-ethics-and-professional-growth-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Statutory Records",
+          "Compliance",
+          "Governance Reporting",
+          "Ethics and Professional Practice"
+        ],
+        "source_prompt_id": [
+          "P006",
+          "P009",
+          "P017",
+          "P019",
+          "P126",
+          "P127"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q035",
+      "course_id": "BSG-INT-205",
+      "module_id": "BSG-INT-205-M03",
+      "competency_id": "BSG-C035",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "APPLIED_EXERCISE",
+      "question": "In the context of conflict information, a compliance calendar contains an AI-suggested deadline absent from the verified obligation list. Which response is most appropriate?",
+      "options": [
+        "Publish the deadline immediately",
+        "Treat it as a verified requirement because AI found it",
+        "Flag it as unverified and check an authoritative source or qualified adviser before adding it as an obligation",
+        "Remove all compliance deadlines"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "10-statutory-records-compliance-and-governance-reporting-prompts.md",
+          "12-confidentiality-ethics-and-professional-growth-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Statutory Records",
+          "Compliance",
+          "Governance Reporting",
+          "Ethics and Professional Practice"
+        ],
+        "source_prompt_id": [
+          "P006",
+          "P009",
+          "P017",
+          "P019",
+          "P126",
+          "P127"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q040",
+      "course_id": "BSG-INT-205",
+      "module_id": "BSG-INT-205-M08",
+      "competency_id": "BSG-C005",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "APPLIED_EXERCISE",
+      "question": "In the context of records auditability, a compliance calendar contains an AI-suggested deadline absent from the verified obligation list. Which response is most appropriate?",
+      "options": [
+        "Publish the deadline immediately",
+        "Treat it as a verified requirement because AI found it",
+        "Flag it as unverified and check an authoritative source or qualified adviser before adding it as an obligation",
+        "Remove all compliance deadlines"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "10-statutory-records-compliance-and-governance-reporting-prompts.md",
+          "12-confidentiality-ethics-and-professional-growth-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Statutory Records",
+          "Compliance",
+          "Governance Reporting",
+          "Ethics and Professional Practice"
+        ],
+        "source_prompt_id": [
+          "P006",
+          "P009",
+          "P017",
+          "P019",
+          "P126",
+          "P127"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q045",
+      "course_id": "BSG-INT-205",
+      "module_id": "BSG-INT-205-M05",
+      "competency_id": "BSG-C010",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "APPLIED_EXERCISE",
+      "question": "In the context of board pack quality review, a compliance calendar contains an AI-suggested deadline absent from the verified obligation list. Which response is most appropriate?",
+      "options": [
+        "Publish the deadline immediately",
+        "Treat it as a verified requirement because AI found it",
+        "Flag it as unverified and check an authoritative source or qualified adviser before adding it as an obligation",
+        "Remove all compliance deadlines"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "10-statutory-records-compliance-and-governance-reporting-prompts.md",
+          "12-confidentiality-ethics-and-professional-growth-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Statutory Records",
+          "Compliance",
+          "Governance Reporting",
+          "Ethics and Professional Practice"
+        ],
+        "source_prompt_id": [
+          "P006",
+          "P009",
+          "P017",
+          "P019",
+          "P126",
+          "P127"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q050",
+      "course_id": "BSG-INT-205",
+      "module_id": "BSG-INT-205-M02",
+      "competency_id": "BSG-C015",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "APPLIED_EXERCISE",
+      "question": "In the context of committee reporting, a compliance calendar contains an AI-suggested deadline absent from the verified obligation list. Which response is most appropriate?",
+      "options": [
+        "Publish the deadline immediately",
+        "Treat it as a verified requirement because AI found it",
+        "Flag it as unverified and check an authoritative source or qualified adviser before adding it as an obligation",
+        "Remove all compliance deadlines"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "10-statutory-records-compliance-and-governance-reporting-prompts.md",
+          "12-confidentiality-ethics-and-professional-growth-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Statutory Records",
+          "Compliance",
+          "Governance Reporting",
+          "Ethics and Professional Practice"
+        ],
+        "source_prompt_id": [
+          "P006",
+          "P009",
+          "P017",
+          "P019",
+          "P126",
+          "P127"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q055",
+      "course_id": "BSG-INT-205",
+      "module_id": "BSG-INT-205-M07",
+      "competency_id": "BSG-C020",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "APPLIED_EXERCISE",
+      "question": "In the context of conflict information, a compliance calendar contains an AI-suggested deadline absent from the verified obligation list. Which response is most appropriate?",
+      "options": [
+        "Publish the deadline immediately",
+        "Treat it as a verified requirement because AI found it",
+        "Flag it as unverified and check an authoritative source or qualified adviser before adding it as an obligation",
+        "Remove all compliance deadlines"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "10-statutory-records-compliance-and-governance-reporting-prompts.md",
+          "12-confidentiality-ethics-and-professional-growth-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Statutory Records",
+          "Compliance",
+          "Governance Reporting",
+          "Ethics and Professional Practice"
+        ],
+        "source_prompt_id": [
+          "P006",
+          "P009",
+          "P017",
+          "P019",
+          "P126",
+          "P127"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q060",
+      "course_id": "BSG-INT-205",
+      "module_id": "BSG-INT-205-M04",
+      "competency_id": "BSG-C025",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "APPLIED_EXERCISE",
+      "question": "In the context of records auditability, a compliance calendar contains an AI-suggested deadline absent from the verified obligation list. Which response is most appropriate?",
+      "options": [
+        "Publish the deadline immediately",
+        "Treat it as a verified requirement because AI found it",
+        "Flag it as unverified and check an authoritative source or qualified adviser before adding it as an obligation",
+        "Remove all compliance deadlines"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "10-statutory-records-compliance-and-governance-reporting-prompts.md",
+          "12-confidentiality-ethics-and-professional-growth-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Statutory Records",
+          "Compliance",
+          "Governance Reporting",
+          "Ethics and Professional Practice"
+        ],
+        "source_prompt_id": [
+          "P006",
+          "P009",
+          "P017",
+          "P019",
+          "P126",
+          "P127"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q065",
+      "course_id": "BSG-INT-205",
+      "module_id": "BSG-INT-205-M01",
+      "competency_id": "BSG-C030",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "APPLIED_EXERCISE",
+      "question": "In the context of board pack quality review, a compliance calendar contains an AI-suggested deadline absent from the verified obligation list. Which response is most appropriate?",
+      "options": [
+        "Publish the deadline immediately",
+        "Treat it as a verified requirement because AI found it",
+        "Flag it as unverified and check an authoritative source or qualified adviser before adding it as an obligation",
+        "Remove all compliance deadlines"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "10-statutory-records-compliance-and-governance-reporting-prompts.md",
+          "12-confidentiality-ethics-and-professional-growth-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Statutory Records",
+          "Compliance",
+          "Governance Reporting",
+          "Ethics and Professional Practice"
+        ],
+        "source_prompt_id": [
+          "P006",
+          "P009",
+          "P017",
+          "P019",
+          "P126",
+          "P127"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q070",
+      "course_id": "BSG-INT-205",
+      "module_id": "BSG-INT-205-M06",
+      "competency_id": "BSG-C035",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "APPLIED_EXERCISE",
+      "question": "In the context of committee reporting, a compliance calendar contains an AI-suggested deadline absent from the verified obligation list. Which response is most appropriate?",
+      "options": [
+        "Publish the deadline immediately",
+        "Treat it as a verified requirement because AI found it",
+        "Flag it as unverified and check an authoritative source or qualified adviser before adding it as an obligation",
+        "Remove all compliance deadlines"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "10-statutory-records-compliance-and-governance-reporting-prompts.md",
+          "12-confidentiality-ethics-and-professional-growth-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Statutory Records",
+          "Compliance",
+          "Governance Reporting",
+          "Ethics and Professional Practice"
+        ],
+        "source_prompt_id": [
+          "P006",
+          "P009",
+          "P017",
+          "P019",
+          "P126",
+          "P127"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q075",
+      "course_id": "BSG-INT-205",
+      "module_id": "BSG-INT-205-M03",
+      "competency_id": "BSG-C005",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "APPLIED_EXERCISE",
+      "question": "In the context of conflict information, a compliance calendar contains an AI-suggested deadline absent from the verified obligation list. Which response is most appropriate?",
+      "options": [
+        "Publish the deadline immediately",
+        "Treat it as a verified requirement because AI found it",
+        "Flag it as unverified and check an authoritative source or qualified adviser before adding it as an obligation",
+        "Remove all compliance deadlines"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "10-statutory-records-compliance-and-governance-reporting-prompts.md",
+          "12-confidentiality-ethics-and-professional-growth-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Statutory Records",
+          "Compliance",
+          "Governance Reporting",
+          "Ethics and Professional Practice"
+        ],
+        "source_prompt_id": [
+          "P006",
+          "P009",
+          "P017",
+          "P019",
+          "P126",
+          "P127"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q080",
+      "course_id": "BSG-INT-205",
+      "module_id": "BSG-INT-205-M08",
+      "competency_id": "BSG-C010",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "APPLIED_EXERCISE",
+      "question": "In the context of records auditability, a compliance calendar contains an AI-suggested deadline absent from the verified obligation list. Which response is most appropriate?",
+      "options": [
+        "Publish the deadline immediately",
+        "Treat it as a verified requirement because AI found it",
+        "Flag it as unverified and check an authoritative source or qualified adviser before adding it as an obligation",
+        "Remove all compliance deadlines"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "10-statutory-records-compliance-and-governance-reporting-prompts.md",
+          "12-confidentiality-ethics-and-professional-growth-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Statutory Records",
+          "Compliance",
+          "Governance Reporting",
+          "Ethics and Professional Practice"
+        ],
+        "source_prompt_id": [
+          "P006",
+          "P009",
+          "P017",
+          "P019",
+          "P126",
+          "P127"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q085",
+      "course_id": "BSG-INT-205",
+      "module_id": "BSG-INT-205-M05",
+      "competency_id": "BSG-C015",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "APPLIED_EXERCISE",
+      "question": "In the context of board pack quality review, a compliance calendar contains an AI-suggested deadline absent from the verified obligation list. Which response is most appropriate?",
+      "options": [
+        "Publish the deadline immediately",
+        "Treat it as a verified requirement because AI found it",
+        "Flag it as unverified and check an authoritative source or qualified adviser before adding it as an obligation",
+        "Remove all compliance deadlines"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "10-statutory-records-compliance-and-governance-reporting-prompts.md",
+          "12-confidentiality-ethics-and-professional-growth-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Statutory Records",
+          "Compliance",
+          "Governance Reporting",
+          "Ethics and Professional Practice"
+        ],
+        "source_prompt_id": [
+          "P006",
+          "P009",
+          "P017",
+          "P019",
+          "P126",
+          "P127"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q090",
+      "course_id": "BSG-INT-205",
+      "module_id": "BSG-INT-205-M02",
+      "competency_id": "BSG-C020",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "APPLIED_EXERCISE",
+      "question": "In the context of committee reporting, a compliance calendar contains an AI-suggested deadline absent from the verified obligation list. Which response is most appropriate?",
+      "options": [
+        "Publish the deadline immediately",
+        "Treat it as a verified requirement because AI found it",
+        "Flag it as unverified and check an authoritative source or qualified adviser before adding it as an obligation",
+        "Remove all compliance deadlines"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "10-statutory-records-compliance-and-governance-reporting-prompts.md",
+          "12-confidentiality-ethics-and-professional-growth-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Statutory Records",
+          "Compliance",
+          "Governance Reporting",
+          "Ethics and Professional Practice"
+        ],
+        "source_prompt_id": [
+          "P006",
+          "P009",
+          "P017",
+          "P019",
+          "P126",
+          "P127"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q095",
+      "course_id": "BSG-INT-205",
+      "module_id": "BSG-INT-205-M07",
+      "competency_id": "BSG-C025",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "APPLIED_EXERCISE",
+      "question": "In the context of conflict information, a compliance calendar contains an AI-suggested deadline absent from the verified obligation list. Which response is most appropriate?",
+      "options": [
+        "Publish the deadline immediately",
+        "Treat it as a verified requirement because AI found it",
+        "Flag it as unverified and check an authoritative source or qualified adviser before adding it as an obligation",
+        "Remove all compliance deadlines"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "10-statutory-records-compliance-and-governance-reporting-prompts.md",
+          "12-confidentiality-ethics-and-professional-growth-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Statutory Records",
+          "Compliance",
+          "Governance Reporting",
+          "Ethics and Professional Practice"
+        ],
+        "source_prompt_id": [
+          "P006",
+          "P009",
+          "P017",
+          "P019",
+          "P126",
+          "P127"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q100",
+      "course_id": "BSG-INT-205",
+      "module_id": "BSG-INT-205-M04",
+      "competency_id": "BSG-C030",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "APPLIED_EXERCISE",
+      "question": "In the context of records auditability, a compliance calendar contains an AI-suggested deadline absent from the verified obligation list. Which response is most appropriate?",
+      "options": [
+        "Publish the deadline immediately",
+        "Treat it as a verified requirement because AI found it",
+        "Flag it as unverified and check an authoritative source or qualified adviser before adding it as an obligation",
+        "Remove all compliance deadlines"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "10-statutory-records-compliance-and-governance-reporting-prompts.md",
+          "12-confidentiality-ethics-and-professional-growth-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Statutory Records",
+          "Compliance",
+          "Governance Reporting",
+          "Ethics and Professional Practice"
+        ],
+        "source_prompt_id": [
+          "P006",
+          "P009",
+          "P017",
+          "P019",
+          "P126",
+          "P127"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,451 @@
+{
+  "course_id": "BSG-FND-102",
+  "modules": [
+    {
+      "module_id": "BSG-FND-102-M01",
+      "module_title": "Daily Secretariat Productivity",
+      "module_description": "Develops capability in Daily Secretariat Productivity.",
+      "learning_objectives": [
+        "Apply Daily Secretariat Productivity safely and professionally",
+        "Evaluate AI-supported outputs",
+        "Identify verification and escalation requirements"
+      ],
+      "competencies": [],
+      "source_references": {
+        "course_id": "BSG-FND-102",
+        "source_chapter": [
+          "05-daily-board-secretariat-productivity-prompts.md",
+          "06-governance-calendar-and-meeting-planning-prompts.md",
+          "07-agenda-board-pack-and-paper-coordination-prompts.md",
+          "08-minutes-resolutions-and-action-tracking-prompts.md",
+          "11-board-correspondence-evaluation-and-induction-prompts.md"
+        ],
+        "source_section": [
+          "Secretariat Operations",
+          "Planning",
+          "Agenda and Board Pack Coordination",
+          "Minutes and Actions",
+          "Board Correspondence"
+        ],
+        "source_prompt_id": [
+          "P001",
+          "P002",
+          "P003",
+          "P006",
+          "P007",
+          "P008",
+          "P009",
+          "P013",
+          "P014",
+          "P016",
+          "P019",
+          "P020",
+          "P026",
+          "P027",
+          "P028",
+          "P032",
+          "P033",
+          "P034",
+          "P036",
+          "P040",
+          "P051",
+          "P052",
+          "P053",
+          "P058",
+          "P076",
+          "P151"
+        ]
+      },
+      "lessons": [
+        {
+          "lesson_id": "BSG-FND-102-M01-L01",
+          "lesson_title": "Turning Workload into Governance Priorities",
+          "file": "modules/module-01/lesson-01.md"
+        },
+        {
+          "lesson_id": "BSG-FND-102-M01-L02",
+          "lesson_title": "Monitoring Exceptions",
+          "file": "modules/module-01/lesson-02.md"
+        }
+      ],
+      "prompt_lab": "modules/module-01/prompt-lab.json",
+      "assessment": "modules/module-01/assessment_public.json"
+    },
+    {
+      "module_id": "BSG-FND-102-M02",
+      "module_title": "Governance Calendars and Meeting Readiness",
+      "module_description": "Develops capability in Governance Calendars and Meeting Readiness.",
+      "learning_objectives": [
+        "Apply Governance Calendars and Meeting Readiness safely and professionally",
+        "Evaluate AI-supported outputs",
+        "Identify verification and escalation requirements"
+      ],
+      "competencies": [],
+      "source_references": {
+        "course_id": "BSG-FND-102",
+        "source_chapter": [
+          "05-daily-board-secretariat-productivity-prompts.md",
+          "06-governance-calendar-and-meeting-planning-prompts.md",
+          "07-agenda-board-pack-and-paper-coordination-prompts.md",
+          "08-minutes-resolutions-and-action-tracking-prompts.md",
+          "11-board-correspondence-evaluation-and-induction-prompts.md"
+        ],
+        "source_section": [
+          "Secretariat Operations",
+          "Planning",
+          "Agenda and Board Pack Coordination",
+          "Minutes and Actions",
+          "Board Correspondence"
+        ],
+        "source_prompt_id": [
+          "P001",
+          "P002",
+          "P003",
+          "P006",
+          "P007",
+          "P008",
+          "P009",
+          "P013",
+          "P014",
+          "P016",
+          "P019",
+          "P020",
+          "P026",
+          "P027",
+          "P028",
+          "P032",
+          "P033",
+          "P034",
+          "P036",
+          "P040",
+          "P051",
+          "P052",
+          "P053",
+          "P058",
+          "P076",
+          "P151"
+        ]
+      },
+      "lessons": [
+        {
+          "lesson_id": "BSG-FND-102-M02-L01",
+          "lesson_title": "Building the Governance Calendar",
+          "file": "modules/module-02/lesson-01.md"
+        },
+        {
+          "lesson_id": "BSG-FND-102-M02-L02",
+          "lesson_title": "Meeting Readiness",
+          "file": "modules/module-02/lesson-02.md"
+        },
+        {
+          "lesson_id": "BSG-FND-102-M02-L03",
+          "lesson_title": "Notice, Attendance and Quorum",
+          "file": "modules/module-02/lesson-03.md"
+        }
+      ],
+      "prompt_lab": "modules/module-02/prompt-lab.json",
+      "assessment": "modules/module-02/assessment_public.json"
+    },
+    {
+      "module_id": "BSG-FND-102-M03",
+      "module_title": "Agenda and Board Paper Fundamentals",
+      "module_description": "Develops capability in Agenda and Board Paper Fundamentals.",
+      "learning_objectives": [
+        "Apply Agenda and Board Paper Fundamentals safely and professionally",
+        "Evaluate AI-supported outputs",
+        "Identify verification and escalation requirements"
+      ],
+      "competencies": [],
+      "source_references": {
+        "course_id": "BSG-FND-102",
+        "source_chapter": [
+          "05-daily-board-secretariat-productivity-prompts.md",
+          "06-governance-calendar-and-meeting-planning-prompts.md",
+          "07-agenda-board-pack-and-paper-coordination-prompts.md",
+          "08-minutes-resolutions-and-action-tracking-prompts.md",
+          "11-board-correspondence-evaluation-and-induction-prompts.md"
+        ],
+        "source_section": [
+          "Secretariat Operations",
+          "Planning",
+          "Agenda and Board Pack Coordination",
+          "Minutes and Actions",
+          "Board Correspondence"
+        ],
+        "source_prompt_id": [
+          "P001",
+          "P002",
+          "P003",
+          "P006",
+          "P007",
+          "P008",
+          "P009",
+          "P013",
+          "P014",
+          "P016",
+          "P019",
+          "P020",
+          "P026",
+          "P027",
+          "P028",
+          "P032",
+          "P033",
+          "P034",
+          "P036",
+          "P040",
+          "P051",
+          "P052",
+          "P053",
+          "P058",
+          "P076",
+          "P151"
+        ]
+      },
+      "lessons": [
+        {
+          "lesson_id": "BSG-FND-102-M03-L01",
+          "lesson_title": "Structuring the Agenda",
+          "file": "modules/module-03/lesson-01.md"
+        },
+        {
+          "lesson_id": "BSG-FND-102-M03-L02",
+          "lesson_title": "Decision Versus Noting",
+          "file": "modules/module-03/lesson-02.md"
+        },
+        {
+          "lesson_id": "BSG-FND-102-M03-L03",
+          "lesson_title": "Board Paper Coordination",
+          "file": "modules/module-03/lesson-03.md"
+        }
+      ],
+      "prompt_lab": "modules/module-03/prompt-lab.json",
+      "assessment": "modules/module-03/assessment_public.json"
+    },
+    {
+      "module_id": "BSG-FND-102-M04",
+      "module_title": "Minutes and Action Fundamentals",
+      "module_description": "Develops capability in Minutes and Action Fundamentals.",
+      "learning_objectives": [
+        "Apply Minutes and Action Fundamentals safely and professionally",
+        "Evaluate AI-supported outputs",
+        "Identify verification and escalation requirements"
+      ],
+      "competencies": [],
+      "source_references": {
+        "course_id": "BSG-FND-102",
+        "source_chapter": [
+          "05-daily-board-secretariat-productivity-prompts.md",
+          "06-governance-calendar-and-meeting-planning-prompts.md",
+          "07-agenda-board-pack-and-paper-coordination-prompts.md",
+          "08-minutes-resolutions-and-action-tracking-prompts.md",
+          "11-board-correspondence-evaluation-and-induction-prompts.md"
+        ],
+        "source_section": [
+          "Secretariat Operations",
+          "Planning",
+          "Agenda and Board Pack Coordination",
+          "Minutes and Actions",
+          "Board Correspondence"
+        ],
+        "source_prompt_id": [
+          "P001",
+          "P002",
+          "P003",
+          "P006",
+          "P007",
+          "P008",
+          "P009",
+          "P013",
+          "P014",
+          "P016",
+          "P019",
+          "P020",
+          "P026",
+          "P027",
+          "P028",
+          "P032",
+          "P033",
+          "P034",
+          "P036",
+          "P040",
+          "P051",
+          "P052",
+          "P053",
+          "P058",
+          "P076",
+          "P151"
+        ]
+      },
+      "lessons": [
+        {
+          "lesson_id": "BSG-FND-102-M04-L01",
+          "lesson_title": "What Minutes Are—and What AI Must Not Do",
+          "file": "modules/module-04/lesson-01.md"
+        },
+        {
+          "lesson_id": "BSG-FND-102-M04-L02",
+          "lesson_title": "Neutral Drafting",
+          "file": "modules/module-04/lesson-02.md"
+        },
+        {
+          "lesson_id": "BSG-FND-102-M04-L03",
+          "lesson_title": "Action Accountability",
+          "file": "modules/module-04/lesson-03.md"
+        }
+      ],
+      "prompt_lab": "modules/module-04/prompt-lab.json",
+      "assessment": "modules/module-04/assessment_public.json"
+    },
+    {
+      "module_id": "BSG-FND-102-M05",
+      "module_title": "Records and Correspondence Fundamentals",
+      "module_description": "Develops capability in Records and Correspondence Fundamentals.",
+      "learning_objectives": [
+        "Apply Records and Correspondence Fundamentals safely and professionally",
+        "Evaluate AI-supported outputs",
+        "Identify verification and escalation requirements"
+      ],
+      "competencies": [],
+      "source_references": {
+        "course_id": "BSG-FND-102",
+        "source_chapter": [
+          "05-daily-board-secretariat-productivity-prompts.md",
+          "06-governance-calendar-and-meeting-planning-prompts.md",
+          "07-agenda-board-pack-and-paper-coordination-prompts.md",
+          "08-minutes-resolutions-and-action-tracking-prompts.md",
+          "11-board-correspondence-evaluation-and-induction-prompts.md"
+        ],
+        "source_section": [
+          "Secretariat Operations",
+          "Planning",
+          "Agenda and Board Pack Coordination",
+          "Minutes and Actions",
+          "Board Correspondence"
+        ],
+        "source_prompt_id": [
+          "P001",
+          "P002",
+          "P003",
+          "P006",
+          "P007",
+          "P008",
+          "P009",
+          "P013",
+          "P014",
+          "P016",
+          "P019",
+          "P020",
+          "P026",
+          "P027",
+          "P028",
+          "P032",
+          "P033",
+          "P034",
+          "P036",
+          "P040",
+          "P051",
+          "P052",
+          "P053",
+          "P058",
+          "P076",
+          "P151"
+        ]
+      },
+      "lessons": [
+        {
+          "lesson_id": "BSG-FND-102-M05-L01",
+          "lesson_title": "Governance Records Discipline",
+          "file": "modules/module-05/lesson-01.md"
+        },
+        {
+          "lesson_id": "BSG-FND-102-M05-L02",
+          "lesson_title": "Formal Board Correspondence",
+          "file": "modules/module-05/lesson-02.md"
+        },
+        {
+          "lesson_id": "BSG-FND-102-M05-L03",
+          "lesson_title": "Records Handover and Document Control",
+          "file": "modules/module-05/lesson-03.md"
+        }
+      ],
+      "prompt_lab": "modules/module-05/prompt-lab.json",
+      "assessment": "modules/module-05/assessment_public.json"
+    },
+    {
+      "module_id": "BSG-FND-102-M06",
+      "module_title": "Foundation Workflow Simulation",
+      "module_description": "Develops capability in Foundation Workflow Simulation.",
+      "learning_objectives": [
+        "Apply Foundation Workflow Simulation safely and professionally",
+        "Evaluate AI-supported outputs",
+        "Identify verification and escalation requirements"
+      ],
+      "competencies": [],
+      "source_references": {
+        "course_id": "BSG-FND-102",
+        "source_chapter": [
+          "05-daily-board-secretariat-productivity-prompts.md",
+          "06-governance-calendar-and-meeting-planning-prompts.md",
+          "07-agenda-board-pack-and-paper-coordination-prompts.md",
+          "08-minutes-resolutions-and-action-tracking-prompts.md",
+          "11-board-correspondence-evaluation-and-induction-prompts.md"
+        ],
+        "source_section": [
+          "Secretariat Operations",
+          "Planning",
+          "Agenda and Board Pack Coordination",
+          "Minutes and Actions",
+          "Board Correspondence"
+        ],
+        "source_prompt_id": [
+          "P001",
+          "P002",
+          "P003",
+          "P006",
+          "P007",
+          "P008",
+          "P009",
+          "P013",
+          "P014",
+          "P016",
+          "P019",
+          "P020",
+          "P026",
+          "P027",
+          "P028",
+          "P032",
+          "P033",
+          "P034",
+          "P036",
+          "P040",
+          "P051",
+          "P052",
+          "P053",
+          "P058",
+          "P076",
+          "P151"
+        ]
+      },
+      "lessons": [
+        {
+          "lesson_id": "BSG-FND-102-M06-L01",
+          "lesson_title": "Meridian Quarterly Board Meeting Simulation",
+          "file": "modules/module-06/lesson-01.md"
+        },
+        {
+          "lesson_id": "BSG-FND-102-M06-L02",
+          "lesson_title": "Foundation Integrated Workflow Pack",
+          "file": "modules/module-06/lesson-02.md"
+        },
+        {
+          "lesson_id": "BSG-FND-102-M06-L03",
+          "lesson_title": "Foundation Quality Review",
+          "file": "modules/module-06/lesson-03.md"
+        }
+      ],
+      "prompt_lab": "modules/module-06/prompt-lab.json",
+      "assessment": "modules/module-06/assessment_public.json"
+    }
+  ],
+  "status": "PRODUCTION_CONTENT_EMITTED"
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "quizbox.drive-registry.v1",
+  "registry_id": "QB-DRIVE-CONTENT",
+  "registry_version": 1,
+  "status": "UNBOUND",
+  "root_resolution": {
+    "property_name": "QB_CONTENT_ROOT_IDS",
+    "value_type": "JSON_OBJECT_BY_ENVIRONMENT",
+    "allowed_environments": ["development", "staging", "production"],
+    "canonical_track_path": "tracks/{track_id}",
+    "arbitrary_client_drive_ids_allowed": false
+  },
+  "tracks": [
+    {
+      "track_id": "QB-CX",
+      "source_path": ".",
+      "canonical_drive_path": "tracks/QB-CX",
+      "drive_folder_id": null,
+      "publication_status": "NOT_PUBLISHED",
+      "manifest_path": "track/TRACK_IDENTITY.json",
+      "private_resource_patterns": [
+        "foundation/cx-ai-foundations/answer_keys/*.json"
+      ]
+    },
+    {
+      "track_id": "QB-BSGAI-001",
+      "source_path": "QB-BSGAI-001-production",
+      "canonical_drive_path": "tracks/QB-BSGAI-001",
+      "drive_folder_id": null,
+      "publication_status": "NOT_PUBLISHED",
+      "manifest_path": "QB-BSGAI-001-production/TRACK_DISCOVERY_MANIFEST.json",
+      "private_resource_patterns": [
+        "QB-BSGAI-001-production/**/answer_keys/*.json",
+        "QB-BSGAI-001-production/libraries/answer_keys/*.json"
+      ]
+    }
+  ],
+  "resource_record_contract": {
+    "required_fields": [
+      "resource_id",
+      "track_id",
+      "course_id",
+      "content_version",
+      "resource_kind",
+      "visibility",
+      "drive_file_id",
+      "relative_path",
+      "mime_type",
+      "sha256",
+      "byte_length",
+      "published_at"
+    ],
+    "immutable_when_published": true,
+    "server_only_visibility_never_returned_to_client": true
+  }
+}

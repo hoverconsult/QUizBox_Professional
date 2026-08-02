@@ -1,0 +1,157 @@
+{
+  "track_id": "QB-BSGAI-001",
+  "bundles": [
+    {
+      "bundle_id": "BSG-BND-001",
+      "bundle_name": "Board Secretary Professional Bundle",
+      "target_role": "Board Secretary",
+      "description": "Full professional pathway.",
+      "included_course_ids": [
+        "BSG-FND-101",
+        "BSG-FND-102",
+        "BSG-INT-201",
+        "BSG-INT-202",
+        "BSG-INT-203",
+        "BSG-INT-204",
+        "BSG-INT-205",
+        "BSG-SNR-301",
+        "BSG-SNR-302",
+        "BSG-SNR-303"
+      ],
+      "recommended_sequence": [
+        "BSG-FND-101",
+        "BSG-FND-102",
+        "BSG-INT-201",
+        "BSG-INT-202",
+        "BSG-INT-203",
+        "BSG-INT-204",
+        "BSG-INT-205",
+        "BSG-SNR-301",
+        "BSG-SNR-302",
+        "BSG-SNR-303"
+      ]
+    },
+    {
+      "bundle_id": "BSG-BND-002",
+      "bundle_name": "Company Secretary Governance Bundle",
+      "target_role": "Company Secretary",
+      "description": "Governance, records, committee and transformation pathway.",
+      "included_course_ids": [
+        "BSG-FND-101",
+        "BSG-FND-102",
+        "BSG-INT-201",
+        "BSG-INT-203",
+        "BSG-INT-204",
+        "BSG-INT-205",
+        "BSG-SNR-301",
+        "BSG-SNR-302",
+        "BSG-SNR-303"
+      ],
+      "recommended_sequence": [
+        "BSG-FND-101",
+        "BSG-FND-102",
+        "BSG-INT-201",
+        "BSG-INT-203",
+        "BSG-INT-204",
+        "BSG-INT-205",
+        "BSG-SNR-301",
+        "BSG-SNR-302",
+        "BSG-SNR-303"
+      ]
+    },
+    {
+      "bundle_id": "BSG-BND-003",
+      "bundle_name": "Committee Secretary Bundle",
+      "target_role": "Committee Secretary",
+      "description": "Meeting, records and committee coordination pathway.",
+      "included_course_ids": [
+        "BSG-FND-101",
+        "BSG-FND-102",
+        "BSG-INT-201",
+        "BSG-INT-203",
+        "BSG-INT-204"
+      ],
+      "recommended_sequence": [
+        "BSG-FND-101",
+        "BSG-FND-102",
+        "BSG-INT-201",
+        "BSG-INT-203",
+        "BSG-INT-204"
+      ]
+    },
+    {
+      "bundle_id": "BSG-BND-004",
+      "bundle_name": "Governance Officer Bundle",
+      "target_role": "Governance Officer",
+      "description": "Applied governance assurance pathway.",
+      "included_course_ids": [
+        "BSG-FND-101",
+        "BSG-FND-102",
+        "BSG-INT-201",
+        "BSG-INT-202",
+        "BSG-INT-204",
+        "BSG-INT-205",
+        "BSG-SNR-302"
+      ],
+      "recommended_sequence": [
+        "BSG-FND-101",
+        "BSG-FND-102",
+        "BSG-INT-201",
+        "BSG-INT-202",
+        "BSG-INT-204",
+        "BSG-INT-205",
+        "BSG-SNR-302"
+      ]
+    },
+    {
+      "bundle_id": "BSG-BND-005",
+      "bundle_name": "Board Administrator Applied AI Bundle",
+      "target_role": "Board Administrator",
+      "description": "Core applied board administration pathway.",
+      "included_course_ids": [
+        "BSG-FND-101",
+        "BSG-FND-102",
+        "BSG-INT-201",
+        "BSG-INT-202",
+        "BSG-INT-203"
+      ],
+      "recommended_sequence": [
+        "BSG-FND-101",
+        "BSG-FND-102",
+        "BSG-INT-201",
+        "BSG-INT-202",
+        "BSG-INT-203"
+      ]
+    },
+    {
+      "bundle_id": "BSG-BND-006",
+      "bundle_name": "Head of Governance & Secretariat Transformation Bundle",
+      "target_role": "Head of Governance",
+      "description": "Full systems and transformation pathway.",
+      "included_course_ids": [
+        "BSG-FND-101",
+        "BSG-FND-102",
+        "BSG-INT-201",
+        "BSG-INT-202",
+        "BSG-INT-203",
+        "BSG-INT-204",
+        "BSG-INT-205",
+        "BSG-SNR-301",
+        "BSG-SNR-302",
+        "BSG-SNR-303"
+      ],
+      "recommended_sequence": [
+        "BSG-FND-101",
+        "BSG-FND-102",
+        "BSG-INT-201",
+        "BSG-INT-202",
+        "BSG-INT-203",
+        "BSG-INT-204",
+        "BSG-INT-205",
+        "BSG-SNR-301",
+        "BSG-SNR-302",
+        "BSG-SNR-303"
+      ]
+    }
+  ]
+}

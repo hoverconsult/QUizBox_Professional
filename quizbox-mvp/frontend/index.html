@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="theme-color" content="#132f2b">
+    <meta name="description" content="Discover professional capability tracks on QuizBox Solutions.">
+    <link rel="manifest" href="./manifest.webmanifest">
+    <link rel="stylesheet" href="./assets/css/styles.css">
+    <title>QuizBox Solutions</title>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <a class="brand" href="./" aria-label="QuizBox Solutions home">
+        <span class="brand-mark" aria-hidden="true">Q</span>
+        <span>QuizBox <strong>Solutions</strong></span>
+      </a>
+      <nav class="header-actions" aria-label="Account">
+        <span id="connectionBadge" class="status-badge" data-state="checking">Connecting…</span>
+        <button id="accountButton" class="text-button" type="button">Sign in</button>
+      </nav>
+    </header>
+
+    <main id="main" tabindex="-1">
+      <div id="app" aria-live="polite">
+        <section class="catalogue loading-view" aria-busy="true">
+          <article class="track-card skeleton" aria-hidden="true"></article>
+        </section>
+      </div>
+    </main>
+
+    <footer>
+      <p>QuizBox Solutions · Multi-track professional learning</p>
+      <p class="boundary-note">QuizBox learning does not influence Ghana CX measurement, scoring, or rankings.</p>
+    </footer>
+
+    <script src="./assets/js/runtime-config.js"></script>
+    <script type="module" src="./assets/js/app.js"></script>
+  </body>
+</html>

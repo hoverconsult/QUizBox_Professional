@@ -1,0 +1,240 @@
+{
+  "course_id": "BSG-INT-202",
+  "modules": [
+    {
+      "module_id": "BSG-INT-202-M01",
+      "module_title": "Board Paper Solicitation",
+      "module_description": "Develops capability in Board Paper Solicitation.",
+      "learning_objectives": [
+        "Apply Board Paper Solicitation safely and professionally",
+        "Evaluate AI-supported outputs",
+        "Identify verification and escalation requirements"
+      ],
+      "competencies": [],
+      "source_references": {
+        "course_id": "BSG-INT-202",
+        "source_chapter": [
+          "07-agenda-board-pack-and-paper-coordination-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Board Pack Coordination",
+          "Chain 2: Board Pack Coordination Chain"
+        ],
+        "source_prompt_id": [
+          "P053",
+          "P058",
+          "P207",
+          "P208",
+          "P209",
+          "CHAIN-02"
+        ]
+      },
+      "lessons": [
+        {
+          "lesson_id": "BSG-INT-202-M01-L01",
+          "lesson_title": "Designing Controlled Paper Requests",
+          "file": "modules/module-01/lesson-01.md"
+        }
+      ],
+      "prompt_lab": "modules/module-01/prompt-lab.json",
+      "assessment": "modules/module-01/assessment_public.json"
+    },
+    {
+      "module_id": "BSG-INT-202-M02",
+      "module_title": "Submission Tracking",
+      "module_description": "Develops capability in Submission Tracking.",
+      "learning_objectives": [
+        "Apply Submission Tracking safely and professionally",
+        "Evaluate AI-supported outputs",
+        "Identify verification and escalation requirements"
+      ],
+      "competencies": [],
+      "source_references": {
+        "course_id": "BSG-INT-202",
+        "source_chapter": [
+          "07-agenda-board-pack-and-paper-coordination-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Board Pack Coordination",
+          "Chain 2: Board Pack Coordination Chain"
+        ],
+        "source_prompt_id": [
+          "P053",
+          "P058",
+          "P207",
+          "P208",
+          "P209",
+          "CHAIN-02"
+        ]
+      },
+      "lessons": [
+        {
+          "lesson_id": "BSG-INT-202-M02-L01",
+          "lesson_title": "Board Paper Status and Ownership Control",
+          "file": "modules/module-02/lesson-01.md"
+        }
+      ],
+      "prompt_lab": "modules/module-02/prompt-lab.json",
+      "assessment": "modules/module-02/assessment_public.json"
+    },
+    {
+      "module_id": "BSG-INT-202-M03",
+      "module_title": "Late Paper and Exception Escalation",
+      "module_description": "Develops capability in Late Paper and Exception Escalation.",
+      "learning_objectives": [
+        "Apply Late Paper and Exception Escalation safely and professionally",
+        "Evaluate AI-supported outputs",
+        "Identify verification and escalation requirements"
+      ],
+      "competencies": [],
+      "source_references": {
+        "course_id": "BSG-INT-202",
+        "source_chapter": [
+          "07-agenda-board-pack-and-paper-coordination-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Board Pack Coordination",
+          "Chain 2: Board Pack Coordination Chain"
+        ],
+        "source_prompt_id": [
+          "P053",
+          "P058",
+          "P207",
+          "P208",
+          "P209",
+          "CHAIN-02"
+        ]
+      },
+      "lessons": [
+        {
+          "lesson_id": "BSG-INT-202-M03-L01",
+          "lesson_title": "Fact-Based Exception Reporting",
+          "file": "modules/module-03/lesson-01.md"
+        }
+      ],
+      "prompt_lab": "modules/module-03/prompt-lab.json",
+      "assessment": "modules/module-03/assessment_public.json"
+    },
+    {
+      "module_id": "BSG-INT-202-M04",
+      "module_title": "Board Pack Quality Review",
+      "module_description": "Develops capability in Board Pack Quality Review.",
+      "learning_objectives": [
+        "Apply Board Pack Quality Review safely and professionally",
+        "Evaluate AI-supported outputs",
+        "Identify verification and escalation requirements"
+      ],
+      "competencies": [],
+      "source_references": {
+        "course_id": "BSG-INT-202",
+        "source_chapter": [
+          "07-agenda-board-pack-and-paper-coordination-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Board Pack Coordination",
+          "Chain 2: Board Pack Coordination Chain"
+        ],
+        "source_prompt_id": [
+          "P053",
+          "P058",
+          "P207",
+          "P208",
+          "P209",
+          "CHAIN-02"
+        ]
+      },
+      "lessons": [
+        {
+          "lesson_id": "BSG-INT-202-M04-L01",
+          "lesson_title": "Completeness and Distribution Readiness",
+          "file": "modules/module-04/lesson-01.md"
+        }
+      ],
+      "prompt_lab": "modules/module-04/prompt-lab.json",
+      "assessment": "modules/module-04/assessment_public.json"
+    },
+    {
+      "module_id": "BSG-INT-202-M05",
+      "module_title": "Version and Distribution Control",
+      "module_description": "Develops capability in Version and Distribution Control.",
+      "learning_objectives": [
+        "Apply Version and Distribution Control safely and professionally",
+        "Evaluate AI-supported outputs",
+        "Identify verification and escalation requirements"
+      ],
+      "competencies": [],
+      "source_references": {
+        "course_id": "BSG-INT-202",
+        "source_chapter": [
+          "07-agenda-board-pack-and-paper-coordination-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Board Pack Coordination",
+          "Chain 2: Board Pack Coordination Chain"
+        ],
+        "source_prompt_id": [
+          "P053",
+          "P058",
+          "P207",
+          "P208",
+          "P209",
+          "CHAIN-02"
+        ]
+      },
+      "lessons": [
+        {
+          "lesson_id": "BSG-INT-202-M05-L01",
+          "lesson_title": "Reconciling Revised and Superseded Papers",
+          "file": "modules/module-05/lesson-01.md"
+        }
+      ],
+      "prompt_lab": "modules/module-05/prompt-lab.json",
+      "assessment": "modules/module-05/assessment_public.json"
+    },
+    {
+      "module_id": "BSG-INT-202-M06",
+      "module_title": "Board Pack Coordination Prompt Chain",
+      "module_description": "Develops capability in Board Pack Coordination Prompt Chain.",
+      "learning_objectives": [
+        "Apply Board Pack Coordination Prompt Chain safely and professionally",
+        "Evaluate AI-supported outputs",
+        "Identify verification and escalation requirements"
+      ],
+      "competencies": [],
+      "source_references": {
+        "course_id": "BSG-INT-202",
+        "source_chapter": [
+          "07-agenda-board-pack-and-paper-coordination-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Board Pack Coordination",
+          "Chain 2: Board Pack Coordination Chain"
+        ],
+        "source_prompt_id": [
+          "P053",
+          "P058",
+          "P207",
+          "P208",
+          "P209",
+          "CHAIN-02"
+        ]
+      },
+      "lessons": [
+        {
+          "lesson_id": "BSG-INT-202-M06-L01",
+          "lesson_title": "End-to-End Pack Coordination Assignment",
+          "file": "modules/module-06/lesson-01.md"
+        }
+      ],
+      "prompt_lab": "modules/module-06/prompt-lab.json",
+      "assessment": "modules/module-06/assessment_public.json"
+    }
+  ],
+  "status": "PRODUCTION_CONTENT_EMITTED"
+}

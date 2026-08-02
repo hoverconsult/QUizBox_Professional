@@ -1,0 +1,70 @@
+{
+  "prompt_id": "BSG-INT-203-M05-PL01",
+  "prompt_name": "Action and Matters-Arising Tracking Applied Prompt Lab",
+  "source_reference": {
+    "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+    "source_chapter": [
+      "08-minutes-resolutions-and-action-tracking-prompts.md",
+      "13-board-secretary-workflow-prompt-chains.md"
+    ],
+    "source_section": [
+      "Minutes, Resolutions, and Action Tracking",
+      "Chain 3: Minutes and Action Chain",
+      "Chain 4: Resolution Support Chain"
+    ],
+    "source_prompt_id": [
+      "P007",
+      "P015",
+      "P016",
+      "P076",
+      "P084",
+      "P220",
+      "CHAIN-03",
+      "CHAIN-04"
+    ]
+  },
+  "competency": [],
+  "course_id": "BSG-INT-203",
+  "module_id": "BSG-INT-203-M05",
+  "difficulty": "INTERMEDIATE",
+  "when_to_use": "When performing or designing work related to Action and Matters-Arising Tracking.",
+  "required_inputs": [
+    "Verified or clearly qualified source information",
+    "Task objective",
+    "Required output",
+    "Known owner/deadline where applicable"
+  ],
+  "safe_use_requirements": [
+    "Use approved AI tools",
+    "Minimize or sanitize sensitive inputs",
+    "Do not invent governance facts",
+    "Keep verification gaps visible"
+  ],
+  "confidentiality_warning": "Do not submit real confidential board, privileged, market-sensitive, investigation, whistleblowing or personal data unless organizational policy and the approved system expressly permit it.",
+  "prompt_text": "Support the board secretariat task relating to Action and Matters-Arising Tracking. Use only supplied information. Separate verified facts, assumptions, and verification gaps. Do not invent decisions, approvals, quorum, conflicts, dates, statutory requirements or legal conclusions. Produce a structured draft and end with a Verification Required section.",
+  "learner_task": "Apply the prompt to a fictional action and matters-arising tracking scenario, review the output, correct unsupported statements, and produce a controlled professional artifact.",
+  "expected_output_characteristics": [
+    "Accurate",
+    "Structured",
+    "Neutral",
+    "Traceable",
+    "Draft status clear",
+    "Verification gaps visible"
+  ],
+  "quality_review_checklist": [
+    "Source fidelity",
+    "Completeness",
+    "Neutrality",
+    "Confidentiality",
+    "Approval status",
+    "Records readiness"
+  ],
+  "common_failure_modes": [
+    "Unsupported inference",
+    "Semantic drift",
+    "Hidden verification gaps",
+    "Approval-state confusion",
+    "Over-disclosure of sensitive information"
+  ],
+  "professional_judgment_required": "Determine whether the output is fit to proceed, requires revision, requires escalation, or requires qualified professional review."
+}

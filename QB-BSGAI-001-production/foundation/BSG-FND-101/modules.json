@@ -1,0 +1,311 @@
+{
+  "course_id": "BSG-FND-101",
+  "modules": [
+    {
+      "module_id": "BSG-FND-101-M01",
+      "module_title": "AI in the Board Secretariat",
+      "module_description": "Develops capability in AI in the Board Secretariat.",
+      "learning_objectives": [
+        "Apply AI in the Board Secretariat safely and professionally",
+        "Evaluate AI-supported outputs",
+        "Identify verification and escalation requirements"
+      ],
+      "competencies": [],
+      "source_references": {
+        "course_id": "BSG-FND-101",
+        "source_chapter": [
+          "01-front-matter.md",
+          "02-how-to-use-this-book.md",
+          "03-why-quality-prompting-matters.md",
+          "04-the-board-secretary-ai-operating-model.md",
+          "12-confidentiality-ethics-and-professional-growth-prompts.md"
+        ],
+        "source_section": [
+          "Professional Boundary",
+          "Confidentiality Notice",
+          "AI Ethics and Responsible Use",
+          "Prompt-Card Usage Guide"
+        ],
+        "source_prompt_id": [
+          "P009",
+          "P020",
+          "P176",
+          "P178",
+          "P179",
+          "P180",
+          "P181",
+          "P182",
+          "P183",
+          "P184",
+          "P185",
+          "P187",
+          "P188",
+          "P189",
+          "P190",
+          "P199"
+        ]
+      },
+      "lessons": [
+        {
+          "lesson_id": "BSG-FND-101-M01-L01",
+          "lesson_title": "The Professional Role of AI",
+          "file": "modules/module-01/lesson-01.md"
+        },
+        {
+          "lesson_id": "BSG-FND-101-M01-L02",
+          "lesson_title": "The Board Secretary AI Operating Model",
+          "file": "modules/module-01/lesson-02.md"
+        }
+      ],
+      "prompt_lab": "modules/module-01/prompt-lab.json",
+      "assessment": "modules/module-01/assessment_public.json"
+    },
+    {
+      "module_id": "BSG-FND-101-M02",
+      "module_title": "Confidentiality and Safe Inputs",
+      "module_description": "Develops capability in Confidentiality and Safe Inputs.",
+      "learning_objectives": [
+        "Apply Confidentiality and Safe Inputs safely and professionally",
+        "Evaluate AI-supported outputs",
+        "Identify verification and escalation requirements"
+      ],
+      "competencies": [],
+      "source_references": {
+        "course_id": "BSG-FND-101",
+        "source_chapter": [
+          "01-front-matter.md",
+          "02-how-to-use-this-book.md",
+          "03-why-quality-prompting-matters.md",
+          "04-the-board-secretary-ai-operating-model.md",
+          "12-confidentiality-ethics-and-professional-growth-prompts.md"
+        ],
+        "source_section": [
+          "Professional Boundary",
+          "Confidentiality Notice",
+          "AI Ethics and Responsible Use",
+          "Prompt-Card Usage Guide"
+        ],
+        "source_prompt_id": [
+          "P009",
+          "P020",
+          "P176",
+          "P178",
+          "P179",
+          "P180",
+          "P181",
+          "P182",
+          "P183",
+          "P184",
+          "P185",
+          "P187",
+          "P188",
+          "P189",
+          "P190",
+          "P199"
+        ]
+      },
+      "lessons": [
+        {
+          "lesson_id": "BSG-FND-101-M02-L01",
+          "lesson_title": "Information You Should Not Automatically Give to AI",
+          "file": "modules/module-02/lesson-01.md"
+        },
+        {
+          "lesson_id": "BSG-FND-101-M02-L02",
+          "lesson_title": "Sanitization and Minimum Necessary Context",
+          "file": "modules/module-02/lesson-02.md"
+        }
+      ],
+      "prompt_lab": "modules/module-02/prompt-lab.json",
+      "assessment": "modules/module-02/assessment_public.json"
+    },
+    {
+      "module_id": "BSG-FND-101-M03",
+      "module_title": "Building Governance-Ready Prompts",
+      "module_description": "Develops capability in Building Governance-Ready Prompts.",
+      "learning_objectives": [
+        "Apply Building Governance-Ready Prompts safely and professionally",
+        "Evaluate AI-supported outputs",
+        "Identify verification and escalation requirements"
+      ],
+      "competencies": [],
+      "source_references": {
+        "course_id": "BSG-FND-101",
+        "source_chapter": [
+          "01-front-matter.md",
+          "02-how-to-use-this-book.md",
+          "03-why-quality-prompting-matters.md",
+          "04-the-board-secretary-ai-operating-model.md",
+          "12-confidentiality-ethics-and-professional-growth-prompts.md"
+        ],
+        "source_section": [
+          "Professional Boundary",
+          "Confidentiality Notice",
+          "AI Ethics and Responsible Use",
+          "Prompt-Card Usage Guide"
+        ],
+        "source_prompt_id": [
+          "P009",
+          "P020",
+          "P176",
+          "P178",
+          "P179",
+          "P180",
+          "P181",
+          "P182",
+          "P183",
+          "P184",
+          "P185",
+          "P187",
+          "P188",
+          "P189",
+          "P190",
+          "P199"
+        ]
+      },
+      "lessons": [
+        {
+          "lesson_id": "BSG-FND-101-M03-L01",
+          "lesson_title": "From Vague Instructions to Controlled Prompts",
+          "file": "modules/module-03/lesson-01.md"
+        },
+        {
+          "lesson_id": "BSG-FND-101-M03-L02",
+          "lesson_title": "The Governance Prompt Anatomy",
+          "file": "modules/module-03/lesson-02.md"
+        },
+        {
+          "lesson_id": "BSG-FND-101-M03-L03",
+          "lesson_title": "Asking AI to Expose Uncertainty",
+          "file": "modules/module-03/lesson-03.md"
+        }
+      ],
+      "prompt_lab": "modules/module-03/prompt-lab.json",
+      "assessment": "modules/module-03/assessment_public.json"
+    },
+    {
+      "module_id": "BSG-FND-101-M04",
+      "module_title": "Reviewing AI Outputs",
+      "module_description": "Develops capability in Reviewing AI Outputs.",
+      "learning_objectives": [
+        "Apply Reviewing AI Outputs safely and professionally",
+        "Evaluate AI-supported outputs",
+        "Identify verification and escalation requirements"
+      ],
+      "competencies": [],
+      "source_references": {
+        "course_id": "BSG-FND-101",
+        "source_chapter": [
+          "01-front-matter.md",
+          "02-how-to-use-this-book.md",
+          "03-why-quality-prompting-matters.md",
+          "04-the-board-secretary-ai-operating-model.md",
+          "12-confidentiality-ethics-and-professional-growth-prompts.md"
+        ],
+        "source_section": [
+          "Professional Boundary",
+          "Confidentiality Notice",
+          "AI Ethics and Responsible Use",
+          "Prompt-Card Usage Guide"
+        ],
+        "source_prompt_id": [
+          "P009",
+          "P020",
+          "P176",
+          "P178",
+          "P179",
+          "P180",
+          "P181",
+          "P182",
+          "P183",
+          "P184",
+          "P185",
+          "P187",
+          "P188",
+          "P189",
+          "P190",
+          "P199"
+        ]
+      },
+      "lessons": [
+        {
+          "lesson_id": "BSG-FND-101-M04-L01",
+          "lesson_title": "The Secretariat Quality Review",
+          "file": "modules/module-04/lesson-01.md"
+        },
+        {
+          "lesson_id": "BSG-FND-101-M04-L02",
+          "lesson_title": "Hallucinations in Governance Work",
+          "file": "modules/module-04/lesson-02.md"
+        },
+        {
+          "lesson_id": "BSG-FND-101-M04-L03",
+          "lesson_title": "Draft Status and Records Integrity",
+          "file": "modules/module-04/lesson-03.md"
+        }
+      ],
+      "prompt_lab": "modules/module-04/prompt-lab.json",
+      "assessment": "modules/module-04/assessment_public.json"
+    },
+    {
+      "module_id": "BSG-FND-101-M05",
+      "module_title": "Professional Judgment and Governance Risk",
+      "module_description": "Develops capability in Professional Judgment and Governance Risk.",
+      "learning_objectives": [
+        "Apply Professional Judgment and Governance Risk safely and professionally",
+        "Evaluate AI-supported outputs",
+        "Identify verification and escalation requirements"
+      ],
+      "competencies": [],
+      "source_references": {
+        "course_id": "BSG-FND-101",
+        "source_chapter": [
+          "01-front-matter.md",
+          "02-how-to-use-this-book.md",
+          "03-why-quality-prompting-matters.md",
+          "04-the-board-secretary-ai-operating-model.md",
+          "12-confidentiality-ethics-and-professional-growth-prompts.md"
+        ],
+        "source_section": [
+          "Professional Boundary",
+          "Confidentiality Notice",
+          "AI Ethics and Responsible Use",
+          "Prompt-Card Usage Guide"
+        ],
+        "source_prompt_id": [
+          "P009",
+          "P020",
+          "P176",
+          "P178",
+          "P179",
+          "P180",
+          "P181",
+          "P182",
+          "P183",
+          "P184",
+          "P185",
+          "P187",
+          "P188",
+          "P189",
+          "P190",
+          "P199"
+        ]
+      },
+      "lessons": [
+        {
+          "lesson_id": "BSG-FND-101-M05-L01",
+          "lesson_title": "When the Professional Must Take Over",
+          "file": "modules/module-05/lesson-01.md"
+        },
+        {
+          "lesson_id": "BSG-FND-101-M05-L02",
+          "lesson_title": "Conflict Awareness and Neutrality",
+          "file": "modules/module-05/lesson-02.md"
+        }
+      ],
+      "prompt_lab": "modules/module-05/prompt-lab.json",
+      "assessment": "modules/module-05/assessment_public.json"
+    }
+  ],
+  "status": "PRODUCTION_CONTENT_EMITTED"
+}

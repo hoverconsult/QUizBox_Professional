@@ -1,0 +1,26 @@
+{
+  "track_id": "QB-CX",
+  "canonical_source": "source/*.md",
+  "source_files": [
+    "01-front-matter.md",
+    "02-how-to-use-this-book.md",
+    "03-why-quality-prompting-matters.md",
+    "04-the-cx-manager-ai-operating-model.md",
+    "05-daily-cx-productivity-prompts.md",
+    "06-customer-feedback-and-voice-of-customer-prompts.md",
+    "07-complaint-handling-and-service-recovery-prompts.md",
+    "08-customer-journey-and-service-design-prompts.md",
+    "09-cx-analytics-reporting-and-insight-prompts.md",
+    "10-frontline-coaching-scripts-and-quality-prompts.md",
+    "11-retention-loyalty-and-customer-education-prompts.md",
+    "12-cx-strategy-and-management-prompts.md",
+    "13-cx-workflow-prompt-chains.md",
+    "14-token-saving-cx-prompt-templates.md",
+    "15-sample-outputs-and-cx-review-checklists.md",
+    "16-30-day-cx-ai-adoption-plan.md",
+    "17-appendices.md",
+    "README.md"
+  ],
+  "package_version": "0.1.0",
+  "generated_at": "2026-07-23T10:57:52.253437+00:00"
+}

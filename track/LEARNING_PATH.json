@@ -1,0 +1,21 @@
+{
+  "foundation": [
+    "QB-CX-FND-001"
+  ],
+  "intermediate": [
+    "QB-CX-INT-001",
+    "QB-CX-INT-002",
+    "QB-CX-INT-003",
+    "QB-CX-INT-004",
+    "QB-CX-INT-005",
+    "QB-CX-INT-006",
+    "QB-CX-INT-007"
+  ],
+  "senior": [
+    "QB-CX-SNR-001",
+    "QB-CX-SNR-002",
+    "QB-CX-SNR-003",
+    "QB-CX-SNR-004",
+    "QB-CX-SNR-005"
+  ]
+}

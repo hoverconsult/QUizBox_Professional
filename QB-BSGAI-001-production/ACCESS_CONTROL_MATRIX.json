@@ -1,0 +1,95 @@
+{
+  "track_id": "QB-BSGAI-001",
+  "courses": [
+    {
+      "course_id": "BSG-FND-101",
+      "level": "FOUNDATION",
+      "access_type": "FREE",
+      "product_id": null,
+      "learner_manifest": "VISIBLE",
+      "content_access": "OPEN",
+      "private_answer_key": "SERVER_ONLY"
+    },
+    {
+      "course_id": "BSG-FND-102",
+      "level": "FOUNDATION",
+      "access_type": "FREE",
+      "product_id": null,
+      "learner_manifest": "VISIBLE",
+      "content_access": "OPEN",
+      "private_answer_key": "SERVER_ONLY"
+    },
+    {
+      "course_id": "BSG-INT-201",
+      "level": "INTERMEDIATE",
+      "access_type": "PREMIUM",
+      "product_id": "QB-BSGAI-201",
+      "learner_manifest": "VISIBLE",
+      "content_access": "ENTITLEMENT_REQUIRED",
+      "private_answer_key": "SERVER_ONLY"
+    },
+    {
+      "course_id": "BSG-INT-202",
+      "level": "INTERMEDIATE",
+      "access_type": "PREMIUM",
+      "product_id": "QB-BSGAI-202",
+      "learner_manifest": "VISIBLE",
+      "content_access": "ENTITLEMENT_REQUIRED",
+      "private_answer_key": "SERVER_ONLY"
+    },
+    {
+      "course_id": "BSG-INT-203",
+      "level": "INTERMEDIATE",
+      "access_type": "PREMIUM",
+      "product_id": "QB-BSGAI-203",
+      "learner_manifest": "VISIBLE",
+      "content_access": "ENTITLEMENT_REQUIRED",
+      "private_answer_key": "SERVER_ONLY"
+    },
+    {
+      "course_id": "BSG-INT-204",
+      "level": "INTERMEDIATE",
+      "access_type": "PREMIUM",
+      "product_id": "QB-BSGAI-204",
+      "learner_manifest": "VISIBLE",
+      "content_access": "ENTITLEMENT_REQUIRED",
+      "private_answer_key": "SERVER_ONLY"
+    },
+    {
+      "course_id": "BSG-INT-205",
+      "level": "INTERMEDIATE",
+      "access_type": "PREMIUM",
+      "product_id": "QB-BSGAI-205",
+      "learner_manifest": "VISIBLE",
+      "content_access": "ENTITLEMENT_REQUIRED",
+      "private_answer_key": "SERVER_ONLY"
+    },
+    {
+      "course_id": "BSG-SNR-301",
+      "level": "SENIOR",
+      "access_type": "PREMIUM",
+      "product_id": "QB-BSGAI-301",
+      "learner_manifest": "VISIBLE",
+      "content_access": "ENTITLEMENT_REQUIRED",
+      "private_answer_key": "SERVER_ONLY"
+    },
+    {
+      "course_id": "BSG-SNR-302",
+      "level": "SENIOR",
+      "access_type": "PREMIUM",
+      "product_id": "QB-BSGAI-302",
+      "learner_manifest": "VISIBLE",
+      "content_access": "ENTITLEMENT_REQUIRED",
+      "private_answer_key": "SERVER_ONLY"
+    },
+    {
+      "course_id": "BSG-SNR-303",
+      "level": "SENIOR",
+      "access_type": "PREMIUM",
+      "product_id": "QB-BSGAI-303",
+      "learner_manifest": "VISIBLE",
+      "content_access": "ENTITLEMENT_REQUIRED",
+      "private_answer_key": "SERVER_ONLY"
+    }
+  ]
+}

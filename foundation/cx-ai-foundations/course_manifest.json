@@ -1,0 +1,56 @@
+{
+  "course_id": "QB-CX-FND-001",
+  "track_id": "QB-CX",
+  "title": "CX & AI Foundations Practitioner",
+  "level": "foundation",
+  "access_type": "FREE",
+  "version": "0.1.0",
+  "status": "draft",
+  "estimated_duration_hours": 12,
+  "completion_requirements": {
+    "lesson_completion_percent": 100,
+    "final_assessment_pass_percent": 80
+  },
+  "modules": [
+    {
+      "module_id": "M01",
+      "title": "Understanding Customer Experience"
+    },
+    {
+      "module_id": "M02",
+      "title": "Responsible AI for CX Work"
+    },
+    {
+      "module_id": "M03",
+      "title": "Listening to the Customer"
+    },
+    {
+      "module_id": "M04",
+      "title": "Complaints and Service Recovery"
+    },
+    {
+      "module_id": "M05",
+      "title": "Customer Journeys and Service Design"
+    },
+    {
+      "module_id": "M06",
+      "title": "CX Analytics and Insight"
+    },
+    {
+      "module_id": "M07",
+      "title": "Frontline Quality and Coaching"
+    },
+    {
+      "module_id": "M08",
+      "title": "Retention, Root Cause and Improvement"
+    },
+    {
+      "module_id": "M09",
+      "title": "CX Strategy, Leadership and Governance"
+    },
+    {
+      "module_id": "M10",
+      "title": "360\u00b0 Experience Management"
+    }
+  ]
+}

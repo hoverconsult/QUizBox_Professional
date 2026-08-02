@@ -1,0 +1,85 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://quizbox.solutions/schemas/global-content-registry.v1.json",
+  "title": "QuizBox Global Content Registry",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "registry_id",
+    "registry_version",
+    "status",
+    "generated_at",
+    "academies",
+    "tracks",
+    "invariants"
+  ],
+  "properties": {
+    "schema_version": {"const": "quizbox.content-registry.v1"},
+    "registry_id": {"type": "string", "minLength": 3},
+    "registry_version": {"type": "integer", "minimum": 1},
+    "status": {"enum": ["DRAFT", "PROPOSED_STABLE", "ACTIVE", "RETIRED"]},
+    "generated_at": {"type": "string", "format": "date-time"},
+    "academies": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["academy_id", "slug", "name", "status", "track_ids"],
+        "properties": {
+          "academy_id": {"type": "string"},
+          "slug": {"type": "string"},
+          "name": {"type": "string"},
+          "status": {"type": "string"},
+          "track_ids": {"type": "array", "items": {"type": "string"}, "uniqueItems": true}
+        },
+        "additionalProperties": false
+      }
+    },
+    "tracks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "track_id", "academy_id", "slug", "name", "description",
+          "lifecycle_status", "source_package_path", "track_manifest_source",
+          "catalogue_source", "course_count", "available_levels",
+          "normalization_profile", "validation_status"
+        ],
+        "properties": {
+          "track_id": {"type": "string"},
+          "academy_id": {"type": "string"},
+          "slug": {"type": "string"},
+          "name": {"type": "string"},
+          "description": {"type": "string"},
+          "lifecycle_status": {"type": "string"},
+          "source_package_path": {"type": "string"},
+          "track_manifest_source": {"type": "string"},
+          "catalogue_source": {"type": "string"},
+          "course_count": {"type": "integer", "minimum": 0},
+          "available_levels": {"type": "array", "items": {"type": "string"}, "uniqueItems": true},
+          "normalization_profile": {"type": "string"},
+          "validation_status": {"enum": ["PASS", "MIGRATION_REQUIRED", "FAIL"]}
+        },
+        "additionalProperties": false
+      }
+    },
+    "invariants": {
+      "type": "object",
+      "required": [
+        "default_track_id", "track_selection_required",
+        "payment_registry_scope", "entitlement_registry_scope",
+        "assessment_service_scope", "ghana_cx_measurement_in_scope"
+      ],
+      "properties": {
+        "default_track_id": {"type": "null"},
+        "track_selection_required": {"const": true},
+        "payment_registry_scope": {"const": "PLATFORM"},
+        "entitlement_registry_scope": {"const": "PLATFORM"},
+        "assessment_service_scope": {"const": "PLATFORM"},
+        "ghana_cx_measurement_in_scope": {"const": false}
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false
+}
+

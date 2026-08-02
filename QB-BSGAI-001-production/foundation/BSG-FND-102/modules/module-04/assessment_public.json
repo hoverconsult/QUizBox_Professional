@@ -1,0 +1,28 @@
+{
+  "assessment_id": "BSG-FND-102-M04-A01",
+  "course_id": "BSG-FND-102",
+  "module_id": "BSG-FND-102-M04",
+  "visibility": "PUBLIC",
+  "questions": [
+    {
+      "question_id": "BSG-FND-102-M04-Q01",
+      "question_type": "SINGLE_ANSWER_MCQ",
+      "question": "Which principle best governs AI-supported board secretariat work?",
+      "options": [
+        "AI output becomes official when well written",
+        "AI may fill missing facts if likely",
+        "AI supports work under accountable human verification and approval",
+        "Confidential information may always be used if anonymized"
+      ]
+    },
+    {
+      "question_id": "BSG-FND-102-M04-Q02",
+      "question_type": "TRUE_FALSE",
+      "question": "An unsupported governance fact should be recorded as a verification gap rather than silently completed by AI.",
+      "options": [
+        "TRUE",
+        "FALSE"
+      ]
+    }
+  ]
+}

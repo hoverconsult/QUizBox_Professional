@@ -1,0 +1,318 @@
+{
+  "track_id": "QB-BSGAI-001",
+  "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+  "source_prompt_inventory": {
+    "count": 230,
+    "range": "P001-P230",
+    "unique_prompt_ids": 230
+  },
+  "traceability_status": "FINAL_COURSE_LEVEL_NORMALIZED",
+  "note": "Course-level mappings are normalized to exact source prompt IDs where confirmed by the audited prompt catalogue. Lesson-, assessment-, and Prompt-Lab-level production objects must inherit only applicable IDs from these mappings when fully emitted.",
+  "course_mappings": [
+    {
+      "course_id": "BSG-FND-101",
+      "source_chapter": [
+        "01-front-matter.md",
+        "02-how-to-use-this-book.md",
+        "03-why-quality-prompting-matters.md",
+        "04-the-board-secretary-ai-operating-model.md",
+        "12-confidentiality-ethics-and-professional-growth-prompts.md"
+      ],
+      "source_section": [
+        "Professional Boundary",
+        "Confidentiality Notice",
+        "AI Ethics and Responsible Use",
+        "Prompt-Card Usage Guide"
+      ],
+      "source_prompt_id": [
+        "P009",
+        "P020",
+        "P176",
+        "P178",
+        "P179",
+        "P180",
+        "P181",
+        "P182",
+        "P183",
+        "P184",
+        "P185",
+        "P187",
+        "P188",
+        "P189",
+        "P190",
+        "P199"
+      ]
+    },
+    {
+      "course_id": "BSG-FND-102",
+      "source_chapter": [
+        "05-daily-board-secretariat-productivity-prompts.md",
+        "06-governance-calendar-and-meeting-planning-prompts.md",
+        "07-agenda-board-pack-and-paper-coordination-prompts.md",
+        "08-minutes-resolutions-and-action-tracking-prompts.md",
+        "11-board-correspondence-evaluation-and-induction-prompts.md"
+      ],
+      "source_section": [
+        "Secretariat Operations",
+        "Planning",
+        "Agenda and Board Pack Coordination",
+        "Minutes and Actions",
+        "Board Correspondence"
+      ],
+      "source_prompt_id": [
+        "P001",
+        "P002",
+        "P003",
+        "P006",
+        "P007",
+        "P008",
+        "P009",
+        "P013",
+        "P014",
+        "P016",
+        "P019",
+        "P020",
+        "P026",
+        "P027",
+        "P028",
+        "P032",
+        "P033",
+        "P034",
+        "P036",
+        "P040",
+        "P051",
+        "P052",
+        "P053",
+        "P058",
+        "P076",
+        "P151"
+      ]
+    },
+    {
+      "course_id": "BSG-INT-201",
+      "source_chapter": [
+        "06-governance-calendar-and-meeting-planning-prompts.md",
+        "07-agenda-board-pack-and-paper-coordination-prompts.md",
+        "13-board-secretary-workflow-prompt-chains.md"
+      ],
+      "source_section": [
+        "Governance Calendar and Meeting Planning",
+        "Agenda Coordination",
+        "Chain 1: Board Meeting Cycle Chain"
+      ],
+      "source_prompt_id": [
+        "P026",
+        "P027",
+        "P028",
+        "P029",
+        "P032",
+        "P033",
+        "P034",
+        "P036",
+        "P037",
+        "P039",
+        "P040",
+        "P051",
+        "P052",
+        "CHAIN-01"
+      ]
+    },
+    {
+      "course_id": "BSG-INT-202",
+      "source_chapter": [
+        "07-agenda-board-pack-and-paper-coordination-prompts.md",
+        "13-board-secretary-workflow-prompt-chains.md"
+      ],
+      "source_section": [
+        "Board Pack Coordination",
+        "Chain 2: Board Pack Coordination Chain"
+      ],
+      "source_prompt_id": [
+        "P053",
+        "P058",
+        "P207",
+        "P208",
+        "P209",
+        "CHAIN-02"
+      ]
+    },
+    {
+      "course_id": "BSG-INT-203",
+      "source_chapter": [
+        "08-minutes-resolutions-and-action-tracking-prompts.md",
+        "13-board-secretary-workflow-prompt-chains.md"
+      ],
+      "source_section": [
+        "Minutes, Resolutions, and Action Tracking",
+        "Chain 3: Minutes and Action Chain",
+        "Chain 4: Resolution Support Chain"
+      ],
+      "source_prompt_id": [
+        "P007",
+        "P015",
+        "P016",
+        "P076",
+        "P084",
+        "P220",
+        "CHAIN-03",
+        "CHAIN-04"
+      ]
+    },
+    {
+      "course_id": "BSG-INT-204",
+      "source_chapter": [
+        "09-committee-coordination-and-director-support-prompts.md",
+        "11-board-correspondence-evaluation-and-induction-prompts.md",
+        "13-board-secretary-workflow-prompt-chains.md"
+      ],
+      "source_section": [
+        "Committee Coordination",
+        "Director Support",
+        "Board Correspondence",
+        "Evaluation",
+        "Induction"
+      ],
+      "source_prompt_id": [
+        "P004",
+        "P010",
+        "P018",
+        "P022",
+        "P110",
+        "P116",
+        "P117",
+        "P119",
+        "P121",
+        "P123",
+        "P124",
+        "P151",
+        "P152",
+        "P155",
+        "P157",
+        "P159",
+        "P161",
+        "P162",
+        "P223",
+        "P224",
+        "P225",
+        "P226"
+      ]
+    },
+    {
+      "course_id": "BSG-INT-205",
+      "source_chapter": [
+        "10-statutory-records-compliance-and-governance-reporting-prompts.md",
+        "12-confidentiality-ethics-and-professional-growth-prompts.md",
+        "13-board-secretary-workflow-prompt-chains.md"
+      ],
+      "source_section": [
+        "Statutory Records",
+        "Compliance",
+        "Governance Reporting",
+        "Ethics and Professional Practice"
+      ],
+      "source_prompt_id": [
+        "P006",
+        "P009",
+        "P017",
+        "P019",
+        "P126",
+        "P127",
+        "P128",
+        "P129",
+        "P133",
+        "P139",
+        "P140",
+        "P141",
+        "P144",
+        "P146",
+        "P147",
+        "P149",
+        "P150",
+        "P181",
+        "P183",
+        "P184",
+        "P227",
+        "P228",
+        "P229"
+      ]
+    },
+    {
+      "course_id": "BSG-SNR-301",
+      "source_chapter": [
+        "04-the-board-secretary-ai-operating-model.md",
+        "13-board-secretary-workflow-prompt-chains.md",
+        "15-sample-outputs-and-secretariat-review-checklists.md"
+      ],
+      "source_section": [
+        "Board Secretary AI Operating Model",
+        "Workflow Prompt Chains",
+        "Secretariat Review Checklists"
+      ],
+      "source_prompt_id": [
+        "CHAIN-01",
+        "CHAIN-02",
+        "CHAIN-03",
+        "CHAIN-04"
+      ]
+    },
+    {
+      "course_id": "BSG-SNR-302",
+      "source_chapter": [
+        "12-confidentiality-ethics-and-professional-growth-prompts.md",
+        "15-sample-outputs-and-secretariat-review-checklists.md"
+      ],
+      "source_section": [
+        "Ethics and Professional Practice",
+        "Section Review Checklist"
+      ],
+      "source_prompt_id": [
+        "P176",
+        "P178",
+        "P179",
+        "P180",
+        "P181",
+        "P182",
+        "P183",
+        "P184",
+        "P185",
+        "P186",
+        "P187",
+        "P188",
+        "P189",
+        "P190",
+        "P198",
+        "P199",
+        "P200"
+      ]
+    },
+    {
+      "course_id": "BSG-SNR-303",
+      "source_chapter": [
+        "12-confidentiality-ethics-and-professional-growth-prompts.md",
+        "13-board-secretary-workflow-prompt-chains.md",
+        "15-sample-outputs-and-secretariat-review-checklists.md",
+        "16-30-day-board-secretariat-ai-adoption-plan.md"
+      ],
+      "source_section": [
+        "Professional Growth",
+        "Workflow Prompt Chains",
+        "30-Day Board Secretariat AI Adoption Plan"
+      ],
+      "source_prompt_id": [
+        "P177",
+        "P191",
+        "P192",
+        "P193",
+        "P194",
+        "P195",
+        "P196",
+        "P197",
+        "P200",
+        "CHAIN-01",
+        "CHAIN-02",
+        "CHAIN-03",
+        "CHAIN-04"
+      ]
+    }
+  ]
+}

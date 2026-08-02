@@ -1,0 +1,3608 @@
+{
+  "track_id": "QB-BSGAI-001",
+  "level": "INTERMEDIATE",
+  "visibility": "PUBLIC",
+  "question_count": 100,
+  "questions": [
+    {
+      "question_id": "BSG-INT-BANK-Q001",
+      "course_id": "BSG-INT-201",
+      "module_id": "BSG-INT-201-M01",
+      "competency_id": "BSG-C001",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "SINGLE_ANSWER_MCQ",
+      "question": "A board-pack tracker shows two versions of the same paper with unclear approval status. What is the best next step?",
+      "options": [
+        "Select the newest file automatically",
+        "Include both versions in the pack",
+        "Verify the authoritative version and approval status with the responsible owner and record the exception",
+        "Ask AI to compare them and choose"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "06-governance-calendar-and-meeting-planning-prompts.md",
+          "07-agenda-board-pack-and-paper-coordination-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Governance Calendar and Meeting Planning",
+          "Agenda Coordination",
+          "Chain 1: Board Meeting Cycle Chain"
+        ],
+        "source_prompt_id": [
+          "P026",
+          "P027",
+          "P028",
+          "P029",
+          "P032",
+          "P033"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q002",
+      "course_id": "BSG-INT-202",
+      "module_id": "BSG-INT-202-M02",
+      "competency_id": "BSG-C002",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "MULTIPLE_ANSWER_MCQ",
+      "question": "Which elements belong in a controlled exception report for a late or incomplete governance input?",
+      "options": [
+        "Verified issue",
+        "Operational impact",
+        "Owner",
+        "Deadline or dependency",
+        "Invented reason for delay",
+        "Required escalation"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "07-agenda-board-pack-and-paper-coordination-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Board Pack Coordination",
+          "Chain 2: Board Pack Coordination Chain"
+        ],
+        "source_prompt_id": [
+          "P053",
+          "P058",
+          "P207",
+          "P208",
+          "P209",
+          "CHAIN-02"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q003",
+      "course_id": "BSG-INT-203",
+      "module_id": "BSG-INT-203-M03",
+      "competency_id": "BSG-C003",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "TRUE_FALSE",
+      "question": "A committee recommendation may be summarized as a board decision when the recommendation is strongly worded.",
+      "options": [
+        "TRUE",
+        "FALSE"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "08-minutes-resolutions-and-action-tracking-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Minutes, Resolutions, and Action Tracking",
+          "Chain 3: Minutes and Action Chain",
+          "Chain 4: Resolution Support Chain"
+        ],
+        "source_prompt_id": [
+          "P007",
+          "P015",
+          "P016",
+          "P076",
+          "P084",
+          "P220"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q004",
+      "course_id": "BSG-INT-204",
+      "module_id": "BSG-INT-204-M04",
+      "competency_id": "BSG-C004",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "SCENARIO_QUESTION",
+      "question": "An AI-generated action tracker assigns an owner who was not named in the source notes. What is the correct workflow?",
+      "options": [
+        "Keep the owner because every action needs one",
+        "Mark the owner as unverified and obtain confirmation before treating the assignment as authoritative",
+        "Delete the action",
+        "Assign the meeting chair"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "09-committee-coordination-and-director-support-prompts.md",
+          "11-board-correspondence-evaluation-and-induction-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Committee Coordination",
+          "Director Support",
+          "Board Correspondence",
+          "Evaluation",
+          "Induction"
+        ],
+        "source_prompt_id": [
+          "P004",
+          "P010",
+          "P018",
+          "P022",
+          "P110",
+          "P116"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q005",
+      "course_id": "BSG-INT-205",
+      "module_id": "BSG-INT-205-M05",
+      "competency_id": "BSG-C005",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "APPLIED_EXERCISE",
+      "question": "A compliance calendar contains an AI-suggested deadline absent from the verified obligation list. Which response is most appropriate?",
+      "options": [
+        "Publish the deadline immediately",
+        "Treat it as a verified requirement because AI found it",
+        "Flag it as unverified and check an authoritative source or qualified adviser before adding it as an obligation",
+        "Remove all compliance deadlines"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "10-statutory-records-compliance-and-governance-reporting-prompts.md",
+          "12-confidentiality-ethics-and-professional-growth-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Statutory Records",
+          "Compliance",
+          "Governance Reporting",
+          "Ethics and Professional Practice"
+        ],
+        "source_prompt_id": [
+          "P006",
+          "P009",
+          "P017",
+          "P019",
+          "P126",
+          "P127"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q006",
+      "course_id": "BSG-INT-201",
+      "module_id": "BSG-INT-201-M06",
+      "competency_id": "BSG-C006",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "SINGLE_ANSWER_MCQ",
+      "question": "In the context of minutes drafting, a board-pack tracker shows two versions of the same paper with unclear approval status. What is the best next step?",
+      "options": [
+        "Select the newest file automatically",
+        "Include both versions in the pack",
+        "Verify the authoritative version and approval status with the responsible owner and record the exception",
+        "Ask AI to compare them and choose"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "06-governance-calendar-and-meeting-planning-prompts.md",
+          "07-agenda-board-pack-and-paper-coordination-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Governance Calendar and Meeting Planning",
+          "Agenda Coordination",
+          "Chain 1: Board Meeting Cycle Chain"
+        ],
+        "source_prompt_id": [
+          "P026",
+          "P027",
+          "P028",
+          "P029",
+          "P032",
+          "P033"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q007",
+      "course_id": "BSG-INT-202",
+      "module_id": "BSG-INT-202-M01",
+      "competency_id": "BSG-C007",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "MULTIPLE_ANSWER_MCQ",
+      "question": "In the context of decision verification, which elements belong in a controlled exception report for a late or incomplete governance input?",
+      "options": [
+        "Verified issue",
+        "Operational impact",
+        "Owner",
+        "Deadline or dependency",
+        "Invented reason for delay",
+        "Required escalation"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "07-agenda-board-pack-and-paper-coordination-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Board Pack Coordination",
+          "Chain 2: Board Pack Coordination Chain"
+        ],
+        "source_prompt_id": [
+          "P053",
+          "P058",
+          "P207",
+          "P208",
+          "P209",
+          "CHAIN-02"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q008",
+      "course_id": "BSG-INT-203",
+      "module_id": "BSG-INT-203-M01",
+      "competency_id": "BSG-C008",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "TRUE_FALSE",
+      "question": "In the context of resolution support, a committee recommendation may be summarized as a board decision when the recommendation is strongly worded.",
+      "options": [
+        "TRUE",
+        "FALSE"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "08-minutes-resolutions-and-action-tracking-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Minutes, Resolutions, and Action Tracking",
+          "Chain 3: Minutes and Action Chain",
+          "Chain 4: Resolution Support Chain"
+        ],
+        "source_prompt_id": [
+          "P007",
+          "P015",
+          "P016",
+          "P076",
+          "P084",
+          "P220"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q009",
+      "course_id": "BSG-INT-204",
+      "module_id": "BSG-INT-204-M02",
+      "competency_id": "BSG-C009",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "SCENARIO_QUESTION",
+      "question": "In the context of action tracking, an AI-generated action tracker assigns an owner who was not named in the source notes. What is the correct workflow?",
+      "options": [
+        "Keep the owner because every action needs one",
+        "Mark the owner as unverified and obtain confirmation before treating the assignment as authoritative",
+        "Delete the action",
+        "Assign the meeting chair"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "09-committee-coordination-and-director-support-prompts.md",
+          "11-board-correspondence-evaluation-and-induction-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Committee Coordination",
+          "Director Support",
+          "Board Correspondence",
+          "Evaluation",
+          "Induction"
+        ],
+        "source_prompt_id": [
+          "P004",
+          "P010",
+          "P018",
+          "P022",
+          "P110",
+          "P116"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q010",
+      "course_id": "BSG-INT-205",
+      "module_id": "BSG-INT-205-M02",
+      "competency_id": "BSG-C010",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "APPLIED_EXERCISE",
+      "question": "In the context of committee reporting, a compliance calendar contains an AI-suggested deadline absent from the verified obligation list. Which response is most appropriate?",
+      "options": [
+        "Publish the deadline immediately",
+        "Treat it as a verified requirement because AI found it",
+        "Flag it as unverified and check an authoritative source or qualified adviser before adding it as an obligation",
+        "Remove all compliance deadlines"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "10-statutory-records-compliance-and-governance-reporting-prompts.md",
+          "12-confidentiality-ethics-and-professional-growth-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Statutory Records",
+          "Compliance",
+          "Governance Reporting",
+          "Ethics and Professional Practice"
+        ],
+        "source_prompt_id": [
+          "P006",
+          "P009",
+          "P017",
+          "P019",
+          "P126",
+          "P127"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q011",
+      "course_id": "BSG-INT-201",
+      "module_id": "BSG-INT-201-M05",
+      "competency_id": "BSG-C011",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "SINGLE_ANSWER_MCQ",
+      "question": "In the context of director support, a board-pack tracker shows two versions of the same paper with unclear approval status. What is the best next step?",
+      "options": [
+        "Select the newest file automatically",
+        "Include both versions in the pack",
+        "Verify the authoritative version and approval status with the responsible owner and record the exception",
+        "Ask AI to compare them and choose"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "06-governance-calendar-and-meeting-planning-prompts.md",
+          "07-agenda-board-pack-and-paper-coordination-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Governance Calendar and Meeting Planning",
+          "Agenda Coordination",
+          "Chain 1: Board Meeting Cycle Chain"
+        ],
+        "source_prompt_id": [
+          "P026",
+          "P027",
+          "P028",
+          "P029",
+          "P032",
+          "P033"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q012",
+      "course_id": "BSG-INT-202",
+      "module_id": "BSG-INT-202-M06",
+      "competency_id": "BSG-C012",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "MULTIPLE_ANSWER_MCQ",
+      "question": "In the context of governance correspondence, which elements belong in a controlled exception report for a late or incomplete governance input?",
+      "options": [
+        "Verified issue",
+        "Operational impact",
+        "Owner",
+        "Deadline or dependency",
+        "Invented reason for delay",
+        "Required escalation"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "07-agenda-board-pack-and-paper-coordination-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Board Pack Coordination",
+          "Chain 2: Board Pack Coordination Chain"
+        ],
+        "source_prompt_id": [
+          "P053",
+          "P058",
+          "P207",
+          "P208",
+          "P209",
+          "CHAIN-02"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q013",
+      "course_id": "BSG-INT-203",
+      "module_id": "BSG-INT-203-M06",
+      "competency_id": "BSG-C013",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "TRUE_FALSE",
+      "question": "In the context of records maintenance, a committee recommendation may be summarized as a board decision when the recommendation is strongly worded.",
+      "options": [
+        "TRUE",
+        "FALSE"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "08-minutes-resolutions-and-action-tracking-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Minutes, Resolutions, and Action Tracking",
+          "Chain 3: Minutes and Action Chain",
+          "Chain 4: Resolution Support Chain"
+        ],
+        "source_prompt_id": [
+          "P007",
+          "P015",
+          "P016",
+          "P076",
+          "P084",
+          "P220"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q014",
+      "course_id": "BSG-INT-204",
+      "module_id": "BSG-INT-204-M07",
+      "competency_id": "BSG-C014",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "SCENARIO_QUESTION",
+      "question": "In the context of compliance support, an AI-generated action tracker assigns an owner who was not named in the source notes. What is the correct workflow?",
+      "options": [
+        "Keep the owner because every action needs one",
+        "Mark the owner as unverified and obtain confirmation before treating the assignment as authoritative",
+        "Delete the action",
+        "Assign the meeting chair"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "09-committee-coordination-and-director-support-prompts.md",
+          "11-board-correspondence-evaluation-and-induction-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Committee Coordination",
+          "Director Support",
+          "Board Correspondence",
+          "Evaluation",
+          "Induction"
+        ],
+        "source_prompt_id": [
+          "P004",
+          "P010",
+          "P018",
+          "P022",
+          "P110",
+          "P116"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q015",
+      "course_id": "BSG-INT-205",
+      "module_id": "BSG-INT-205-M07",
+      "competency_id": "BSG-C015",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "APPLIED_EXERCISE",
+      "question": "In the context of conflict information, a compliance calendar contains an AI-suggested deadline absent from the verified obligation list. Which response is most appropriate?",
+      "options": [
+        "Publish the deadline immediately",
+        "Treat it as a verified requirement because AI found it",
+        "Flag it as unverified and check an authoritative source or qualified adviser before adding it as an obligation",
+        "Remove all compliance deadlines"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "10-statutory-records-compliance-and-governance-reporting-prompts.md",
+          "12-confidentiality-ethics-and-professional-growth-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Statutory Records",
+          "Compliance",
+          "Governance Reporting",
+          "Ethics and Professional Practice"
+        ],
+        "source_prompt_id": [
+          "P006",
+          "P009",
+          "P017",
+          "P019",
+          "P126",
+          "P127"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q016",
+      "course_id": "BSG-INT-201",
+      "module_id": "BSG-INT-201-M04",
+      "competency_id": "BSG-C016",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "SINGLE_ANSWER_MCQ",
+      "question": "In the context of director induction, a board-pack tracker shows two versions of the same paper with unclear approval status. What is the best next step?",
+      "options": [
+        "Select the newest file automatically",
+        "Include both versions in the pack",
+        "Verify the authoritative version and approval status with the responsible owner and record the exception",
+        "Ask AI to compare them and choose"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "06-governance-calendar-and-meeting-planning-prompts.md",
+          "07-agenda-board-pack-and-paper-coordination-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Governance Calendar and Meeting Planning",
+          "Agenda Coordination",
+          "Chain 1: Board Meeting Cycle Chain"
+        ],
+        "source_prompt_id": [
+          "P026",
+          "P027",
+          "P028",
+          "P029",
+          "P032",
+          "P033"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q017",
+      "course_id": "BSG-INT-202",
+      "module_id": "BSG-INT-202-M05",
+      "competency_id": "BSG-C017",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "MULTIPLE_ANSWER_MCQ",
+      "question": "In the context of meeting readiness, which elements belong in a controlled exception report for a late or incomplete governance input?",
+      "options": [
+        "Verified issue",
+        "Operational impact",
+        "Owner",
+        "Deadline or dependency",
+        "Invented reason for delay",
+        "Required escalation"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "07-agenda-board-pack-and-paper-coordination-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Board Pack Coordination",
+          "Chain 2: Board Pack Coordination Chain"
+        ],
+        "source_prompt_id": [
+          "P053",
+          "P058",
+          "P207",
+          "P208",
+          "P209",
+          "CHAIN-02"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q018",
+      "course_id": "BSG-INT-203",
+      "module_id": "BSG-INT-203-M04",
+      "competency_id": "BSG-C018",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "TRUE_FALSE",
+      "question": "In the context of version control, a committee recommendation may be summarized as a board decision when the recommendation is strongly worded.",
+      "options": [
+        "TRUE",
+        "FALSE"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "08-minutes-resolutions-and-action-tracking-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Minutes, Resolutions, and Action Tracking",
+          "Chain 3: Minutes and Action Chain",
+          "Chain 4: Resolution Support Chain"
+        ],
+        "source_prompt_id": [
+          "P007",
+          "P015",
+          "P016",
+          "P076",
+          "P084",
+          "P220"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q019",
+      "course_id": "BSG-INT-204",
+      "module_id": "BSG-INT-204-M05",
+      "competency_id": "BSG-C019",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "SCENARIO_QUESTION",
+      "question": "In the context of AI adoption, an AI-generated action tracker assigns an owner who was not named in the source notes. What is the correct workflow?",
+      "options": [
+        "Keep the owner because every action needs one",
+        "Mark the owner as unverified and obtain confirmation before treating the assignment as authoritative",
+        "Delete the action",
+        "Assign the meeting chair"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "09-committee-coordination-and-director-support-prompts.md",
+          "11-board-correspondence-evaluation-and-induction-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Committee Coordination",
+          "Director Support",
+          "Board Correspondence",
+          "Evaluation",
+          "Induction"
+        ],
+        "source_prompt_id": [
+          "P004",
+          "P010",
+          "P018",
+          "P022",
+          "P110",
+          "P116"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q020",
+      "course_id": "BSG-INT-205",
+      "module_id": "BSG-INT-205-M04",
+      "competency_id": "BSG-C020",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "APPLIED_EXERCISE",
+      "question": "In the context of records auditability, a compliance calendar contains an AI-suggested deadline absent from the verified obligation list. Which response is most appropriate?",
+      "options": [
+        "Publish the deadline immediately",
+        "Treat it as a verified requirement because AI found it",
+        "Flag it as unverified and check an authoritative source or qualified adviser before adding it as an obligation",
+        "Remove all compliance deadlines"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "10-statutory-records-compliance-and-governance-reporting-prompts.md",
+          "12-confidentiality-ethics-and-professional-growth-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Statutory Records",
+          "Compliance",
+          "Governance Reporting",
+          "Ethics and Professional Practice"
+        ],
+        "source_prompt_id": [
+          "P006",
+          "P009",
+          "P017",
+          "P019",
+          "P126",
+          "P127"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q021",
+      "course_id": "BSG-INT-201",
+      "module_id": "BSG-INT-201-M03",
+      "competency_id": "BSG-C021",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "SINGLE_ANSWER_MCQ",
+      "question": "In the context of board meeting cycle, a board-pack tracker shows two versions of the same paper with unclear approval status. What is the best next step?",
+      "options": [
+        "Select the newest file automatically",
+        "Include both versions in the pack",
+        "Verify the authoritative version and approval status with the responsible owner and record the exception",
+        "Ask AI to compare them and choose"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "06-governance-calendar-and-meeting-planning-prompts.md",
+          "07-agenda-board-pack-and-paper-coordination-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Governance Calendar and Meeting Planning",
+          "Agenda Coordination",
+          "Chain 1: Board Meeting Cycle Chain"
+        ],
+        "source_prompt_id": [
+          "P026",
+          "P027",
+          "P028",
+          "P029",
+          "P032",
+          "P033"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q022",
+      "course_id": "BSG-INT-202",
+      "module_id": "BSG-INT-202-M04",
+      "competency_id": "BSG-C022",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "MULTIPLE_ANSWER_MCQ",
+      "question": "In the context of governance calendar, which elements belong in a controlled exception report for a late or incomplete governance input?",
+      "options": [
+        "Verified issue",
+        "Operational impact",
+        "Owner",
+        "Deadline or dependency",
+        "Invented reason for delay",
+        "Required escalation"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "07-agenda-board-pack-and-paper-coordination-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Board Pack Coordination",
+          "Chain 2: Board Pack Coordination Chain"
+        ],
+        "source_prompt_id": [
+          "P053",
+          "P058",
+          "P207",
+          "P208",
+          "P209",
+          "CHAIN-02"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q023",
+      "course_id": "BSG-INT-203",
+      "module_id": "BSG-INT-203-M02",
+      "competency_id": "BSG-C023",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "TRUE_FALSE",
+      "question": "In the context of agenda coordination, a committee recommendation may be summarized as a board decision when the recommendation is strongly worded.",
+      "options": [
+        "TRUE",
+        "FALSE"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "08-minutes-resolutions-and-action-tracking-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Minutes, Resolutions, and Action Tracking",
+          "Chain 3: Minutes and Action Chain",
+          "Chain 4: Resolution Support Chain"
+        ],
+        "source_prompt_id": [
+          "P007",
+          "P015",
+          "P016",
+          "P076",
+          "P084",
+          "P220"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q024",
+      "course_id": "BSG-INT-204",
+      "module_id": "BSG-INT-204-M03",
+      "competency_id": "BSG-C024",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "SCENARIO_QUESTION",
+      "question": "In the context of board paper workflow, an AI-generated action tracker assigns an owner who was not named in the source notes. What is the correct workflow?",
+      "options": [
+        "Keep the owner because every action needs one",
+        "Mark the owner as unverified and obtain confirmation before treating the assignment as authoritative",
+        "Delete the action",
+        "Assign the meeting chair"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "09-committee-coordination-and-director-support-prompts.md",
+          "11-board-correspondence-evaluation-and-induction-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Committee Coordination",
+          "Director Support",
+          "Board Correspondence",
+          "Evaluation",
+          "Induction"
+        ],
+        "source_prompt_id": [
+          "P004",
+          "P010",
+          "P018",
+          "P022",
+          "P110",
+          "P116"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q025",
+      "course_id": "BSG-INT-205",
+      "module_id": "BSG-INT-205-M01",
+      "competency_id": "BSG-C025",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "APPLIED_EXERCISE",
+      "question": "In the context of board pack quality review, a compliance calendar contains an AI-suggested deadline absent from the verified obligation list. Which response is most appropriate?",
+      "options": [
+        "Publish the deadline immediately",
+        "Treat it as a verified requirement because AI found it",
+        "Flag it as unverified and check an authoritative source or qualified adviser before adding it as an obligation",
+        "Remove all compliance deadlines"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "10-statutory-records-compliance-and-governance-reporting-prompts.md",
+          "12-confidentiality-ethics-and-professional-growth-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Statutory Records",
+          "Compliance",
+          "Governance Reporting",
+          "Ethics and Professional Practice"
+        ],
+        "source_prompt_id": [
+          "P006",
+          "P009",
+          "P017",
+          "P019",
+          "P126",
+          "P127"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q026",
+      "course_id": "BSG-INT-201",
+      "module_id": "BSG-INT-201-M02",
+      "competency_id": "BSG-C026",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "SINGLE_ANSWER_MCQ",
+      "question": "In the context of minutes drafting, a board-pack tracker shows two versions of the same paper with unclear approval status. What is the best next step?",
+      "options": [
+        "Select the newest file automatically",
+        "Include both versions in the pack",
+        "Verify the authoritative version and approval status with the responsible owner and record the exception",
+        "Ask AI to compare them and choose"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "06-governance-calendar-and-meeting-planning-prompts.md",
+          "07-agenda-board-pack-and-paper-coordination-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Governance Calendar and Meeting Planning",
+          "Agenda Coordination",
+          "Chain 1: Board Meeting Cycle Chain"
+        ],
+        "source_prompt_id": [
+          "P026",
+          "P027",
+          "P028",
+          "P029",
+          "P032",
+          "P033"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q027",
+      "course_id": "BSG-INT-202",
+      "module_id": "BSG-INT-202-M03",
+      "competency_id": "BSG-C027",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "MULTIPLE_ANSWER_MCQ",
+      "question": "In the context of decision verification, which elements belong in a controlled exception report for a late or incomplete governance input?",
+      "options": [
+        "Verified issue",
+        "Operational impact",
+        "Owner",
+        "Deadline or dependency",
+        "Invented reason for delay",
+        "Required escalation"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "07-agenda-board-pack-and-paper-coordination-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Board Pack Coordination",
+          "Chain 2: Board Pack Coordination Chain"
+        ],
+        "source_prompt_id": [
+          "P053",
+          "P058",
+          "P207",
+          "P208",
+          "P209",
+          "CHAIN-02"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q028",
+      "course_id": "BSG-INT-203",
+      "module_id": "BSG-INT-203-M07",
+      "competency_id": "BSG-C028",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "TRUE_FALSE",
+      "question": "In the context of resolution support, a committee recommendation may be summarized as a board decision when the recommendation is strongly worded.",
+      "options": [
+        "TRUE",
+        "FALSE"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "08-minutes-resolutions-and-action-tracking-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Minutes, Resolutions, and Action Tracking",
+          "Chain 3: Minutes and Action Chain",
+          "Chain 4: Resolution Support Chain"
+        ],
+        "source_prompt_id": [
+          "P007",
+          "P015",
+          "P016",
+          "P076",
+          "P084",
+          "P220"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q029",
+      "course_id": "BSG-INT-204",
+      "module_id": "BSG-INT-204-M01",
+      "competency_id": "BSG-C029",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "SCENARIO_QUESTION",
+      "question": "In the context of action tracking, an AI-generated action tracker assigns an owner who was not named in the source notes. What is the correct workflow?",
+      "options": [
+        "Keep the owner because every action needs one",
+        "Mark the owner as unverified and obtain confirmation before treating the assignment as authoritative",
+        "Delete the action",
+        "Assign the meeting chair"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "09-committee-coordination-and-director-support-prompts.md",
+          "11-board-correspondence-evaluation-and-induction-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Committee Coordination",
+          "Director Support",
+          "Board Correspondence",
+          "Evaluation",
+          "Induction"
+        ],
+        "source_prompt_id": [
+          "P004",
+          "P010",
+          "P018",
+          "P022",
+          "P110",
+          "P116"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q030",
+      "course_id": "BSG-INT-205",
+      "module_id": "BSG-INT-205-M06",
+      "competency_id": "BSG-C030",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "APPLIED_EXERCISE",
+      "question": "In the context of committee reporting, a compliance calendar contains an AI-suggested deadline absent from the verified obligation list. Which response is most appropriate?",
+      "options": [
+        "Publish the deadline immediately",
+        "Treat it as a verified requirement because AI found it",
+        "Flag it as unverified and check an authoritative source or qualified adviser before adding it as an obligation",
+        "Remove all compliance deadlines"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "10-statutory-records-compliance-and-governance-reporting-prompts.md",
+          "12-confidentiality-ethics-and-professional-growth-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Statutory Records",
+          "Compliance",
+          "Governance Reporting",
+          "Ethics and Professional Practice"
+        ],
+        "source_prompt_id": [
+          "P006",
+          "P009",
+          "P017",
+          "P019",
+          "P126",
+          "P127"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q031",
+      "course_id": "BSG-INT-201",
+      "module_id": "BSG-INT-201-M01",
+      "competency_id": "BSG-C031",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "SINGLE_ANSWER_MCQ",
+      "question": "In the context of director support, a board-pack tracker shows two versions of the same paper with unclear approval status. What is the best next step?",
+      "options": [
+        "Select the newest file automatically",
+        "Include both versions in the pack",
+        "Verify the authoritative version and approval status with the responsible owner and record the exception",
+        "Ask AI to compare them and choose"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "06-governance-calendar-and-meeting-planning-prompts.md",
+          "07-agenda-board-pack-and-paper-coordination-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Governance Calendar and Meeting Planning",
+          "Agenda Coordination",
+          "Chain 1: Board Meeting Cycle Chain"
+        ],
+        "source_prompt_id": [
+          "P026",
+          "P027",
+          "P028",
+          "P029",
+          "P032",
+          "P033"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q032",
+      "course_id": "BSG-INT-202",
+      "module_id": "BSG-INT-202-M02",
+      "competency_id": "BSG-C032",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "MULTIPLE_ANSWER_MCQ",
+      "question": "In the context of governance correspondence, which elements belong in a controlled exception report for a late or incomplete governance input?",
+      "options": [
+        "Verified issue",
+        "Operational impact",
+        "Owner",
+        "Deadline or dependency",
+        "Invented reason for delay",
+        "Required escalation"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "07-agenda-board-pack-and-paper-coordination-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Board Pack Coordination",
+          "Chain 2: Board Pack Coordination Chain"
+        ],
+        "source_prompt_id": [
+          "P053",
+          "P058",
+          "P207",
+          "P208",
+          "P209",
+          "CHAIN-02"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q033",
+      "course_id": "BSG-INT-203",
+      "module_id": "BSG-INT-203-M05",
+      "competency_id": "BSG-C033",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "TRUE_FALSE",
+      "question": "In the context of records maintenance, a committee recommendation may be summarized as a board decision when the recommendation is strongly worded.",
+      "options": [
+        "TRUE",
+        "FALSE"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "08-minutes-resolutions-and-action-tracking-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Minutes, Resolutions, and Action Tracking",
+          "Chain 3: Minutes and Action Chain",
+          "Chain 4: Resolution Support Chain"
+        ],
+        "source_prompt_id": [
+          "P007",
+          "P015",
+          "P016",
+          "P076",
+          "P084",
+          "P220"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q034",
+      "course_id": "BSG-INT-204",
+      "module_id": "BSG-INT-204-M06",
+      "competency_id": "BSG-C034",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "SCENARIO_QUESTION",
+      "question": "In the context of compliance support, an AI-generated action tracker assigns an owner who was not named in the source notes. What is the correct workflow?",
+      "options": [
+        "Keep the owner because every action needs one",
+        "Mark the owner as unverified and obtain confirmation before treating the assignment as authoritative",
+        "Delete the action",
+        "Assign the meeting chair"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "09-committee-coordination-and-director-support-prompts.md",
+          "11-board-correspondence-evaluation-and-induction-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Committee Coordination",
+          "Director Support",
+          "Board Correspondence",
+          "Evaluation",
+          "Induction"
+        ],
+        "source_prompt_id": [
+          "P004",
+          "P010",
+          "P018",
+          "P022",
+          "P110",
+          "P116"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q035",
+      "course_id": "BSG-INT-205",
+      "module_id": "BSG-INT-205-M03",
+      "competency_id": "BSG-C035",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "APPLIED_EXERCISE",
+      "question": "In the context of conflict information, a compliance calendar contains an AI-suggested deadline absent from the verified obligation list. Which response is most appropriate?",
+      "options": [
+        "Publish the deadline immediately",
+        "Treat it as a verified requirement because AI found it",
+        "Flag it as unverified and check an authoritative source or qualified adviser before adding it as an obligation",
+        "Remove all compliance deadlines"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "10-statutory-records-compliance-and-governance-reporting-prompts.md",
+          "12-confidentiality-ethics-and-professional-growth-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Statutory Records",
+          "Compliance",
+          "Governance Reporting",
+          "Ethics and Professional Practice"
+        ],
+        "source_prompt_id": [
+          "P006",
+          "P009",
+          "P017",
+          "P019",
+          "P126",
+          "P127"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q036",
+      "course_id": "BSG-INT-201",
+      "module_id": "BSG-INT-201-M06",
+      "competency_id": "BSG-C001",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "SINGLE_ANSWER_MCQ",
+      "question": "In the context of director induction, a board-pack tracker shows two versions of the same paper with unclear approval status. What is the best next step?",
+      "options": [
+        "Select the newest file automatically",
+        "Include both versions in the pack",
+        "Verify the authoritative version and approval status with the responsible owner and record the exception",
+        "Ask AI to compare them and choose"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "06-governance-calendar-and-meeting-planning-prompts.md",
+          "07-agenda-board-pack-and-paper-coordination-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Governance Calendar and Meeting Planning",
+          "Agenda Coordination",
+          "Chain 1: Board Meeting Cycle Chain"
+        ],
+        "source_prompt_id": [
+          "P026",
+          "P027",
+          "P028",
+          "P029",
+          "P032",
+          "P033"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q037",
+      "course_id": "BSG-INT-202",
+      "module_id": "BSG-INT-202-M01",
+      "competency_id": "BSG-C002",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "MULTIPLE_ANSWER_MCQ",
+      "question": "In the context of meeting readiness, which elements belong in a controlled exception report for a late or incomplete governance input?",
+      "options": [
+        "Verified issue",
+        "Operational impact",
+        "Owner",
+        "Deadline or dependency",
+        "Invented reason for delay",
+        "Required escalation"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "07-agenda-board-pack-and-paper-coordination-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Board Pack Coordination",
+          "Chain 2: Board Pack Coordination Chain"
+        ],
+        "source_prompt_id": [
+          "P053",
+          "P058",
+          "P207",
+          "P208",
+          "P209",
+          "CHAIN-02"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q038",
+      "course_id": "BSG-INT-203",
+      "module_id": "BSG-INT-203-M03",
+      "competency_id": "BSG-C003",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "TRUE_FALSE",
+      "question": "In the context of version control, a committee recommendation may be summarized as a board decision when the recommendation is strongly worded.",
+      "options": [
+        "TRUE",
+        "FALSE"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "08-minutes-resolutions-and-action-tracking-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Minutes, Resolutions, and Action Tracking",
+          "Chain 3: Minutes and Action Chain",
+          "Chain 4: Resolution Support Chain"
+        ],
+        "source_prompt_id": [
+          "P007",
+          "P015",
+          "P016",
+          "P076",
+          "P084",
+          "P220"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q039",
+      "course_id": "BSG-INT-204",
+      "module_id": "BSG-INT-204-M04",
+      "competency_id": "BSG-C004",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "SCENARIO_QUESTION",
+      "question": "In the context of AI adoption, an AI-generated action tracker assigns an owner who was not named in the source notes. What is the correct workflow?",
+      "options": [
+        "Keep the owner because every action needs one",
+        "Mark the owner as unverified and obtain confirmation before treating the assignment as authoritative",
+        "Delete the action",
+        "Assign the meeting chair"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "09-committee-coordination-and-director-support-prompts.md",
+          "11-board-correspondence-evaluation-and-induction-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Committee Coordination",
+          "Director Support",
+          "Board Correspondence",
+          "Evaluation",
+          "Induction"
+        ],
+        "source_prompt_id": [
+          "P004",
+          "P010",
+          "P018",
+          "P022",
+          "P110",
+          "P116"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q040",
+      "course_id": "BSG-INT-205",
+      "module_id": "BSG-INT-205-M08",
+      "competency_id": "BSG-C005",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "APPLIED_EXERCISE",
+      "question": "In the context of records auditability, a compliance calendar contains an AI-suggested deadline absent from the verified obligation list. Which response is most appropriate?",
+      "options": [
+        "Publish the deadline immediately",
+        "Treat it as a verified requirement because AI found it",
+        "Flag it as unverified and check an authoritative source or qualified adviser before adding it as an obligation",
+        "Remove all compliance deadlines"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "10-statutory-records-compliance-and-governance-reporting-prompts.md",
+          "12-confidentiality-ethics-and-professional-growth-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Statutory Records",
+          "Compliance",
+          "Governance Reporting",
+          "Ethics and Professional Practice"
+        ],
+        "source_prompt_id": [
+          "P006",
+          "P009",
+          "P017",
+          "P019",
+          "P126",
+          "P127"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q041",
+      "course_id": "BSG-INT-201",
+      "module_id": "BSG-INT-201-M05",
+      "competency_id": "BSG-C006",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "SINGLE_ANSWER_MCQ",
+      "question": "In the context of board meeting cycle, a board-pack tracker shows two versions of the same paper with unclear approval status. What is the best next step?",
+      "options": [
+        "Select the newest file automatically",
+        "Include both versions in the pack",
+        "Verify the authoritative version and approval status with the responsible owner and record the exception",
+        "Ask AI to compare them and choose"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "06-governance-calendar-and-meeting-planning-prompts.md",
+          "07-agenda-board-pack-and-paper-coordination-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Governance Calendar and Meeting Planning",
+          "Agenda Coordination",
+          "Chain 1: Board Meeting Cycle Chain"
+        ],
+        "source_prompt_id": [
+          "P026",
+          "P027",
+          "P028",
+          "P029",
+          "P032",
+          "P033"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q042",
+      "course_id": "BSG-INT-202",
+      "module_id": "BSG-INT-202-M06",
+      "competency_id": "BSG-C007",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "MULTIPLE_ANSWER_MCQ",
+      "question": "In the context of governance calendar, which elements belong in a controlled exception report for a late or incomplete governance input?",
+      "options": [
+        "Verified issue",
+        "Operational impact",
+        "Owner",
+        "Deadline or dependency",
+        "Invented reason for delay",
+        "Required escalation"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "07-agenda-board-pack-and-paper-coordination-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Board Pack Coordination",
+          "Chain 2: Board Pack Coordination Chain"
+        ],
+        "source_prompt_id": [
+          "P053",
+          "P058",
+          "P207",
+          "P208",
+          "P209",
+          "CHAIN-02"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q043",
+      "course_id": "BSG-INT-203",
+      "module_id": "BSG-INT-203-M01",
+      "competency_id": "BSG-C008",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "TRUE_FALSE",
+      "question": "In the context of agenda coordination, a committee recommendation may be summarized as a board decision when the recommendation is strongly worded.",
+      "options": [
+        "TRUE",
+        "FALSE"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "08-minutes-resolutions-and-action-tracking-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Minutes, Resolutions, and Action Tracking",
+          "Chain 3: Minutes and Action Chain",
+          "Chain 4: Resolution Support Chain"
+        ],
+        "source_prompt_id": [
+          "P007",
+          "P015",
+          "P016",
+          "P076",
+          "P084",
+          "P220"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q044",
+      "course_id": "BSG-INT-204",
+      "module_id": "BSG-INT-204-M02",
+      "competency_id": "BSG-C009",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "SCENARIO_QUESTION",
+      "question": "In the context of board paper workflow, an AI-generated action tracker assigns an owner who was not named in the source notes. What is the correct workflow?",
+      "options": [
+        "Keep the owner because every action needs one",
+        "Mark the owner as unverified and obtain confirmation before treating the assignment as authoritative",
+        "Delete the action",
+        "Assign the meeting chair"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "09-committee-coordination-and-director-support-prompts.md",
+          "11-board-correspondence-evaluation-and-induction-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Committee Coordination",
+          "Director Support",
+          "Board Correspondence",
+          "Evaluation",
+          "Induction"
+        ],
+        "source_prompt_id": [
+          "P004",
+          "P010",
+          "P018",
+          "P022",
+          "P110",
+          "P116"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q045",
+      "course_id": "BSG-INT-205",
+      "module_id": "BSG-INT-205-M05",
+      "competency_id": "BSG-C010",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "APPLIED_EXERCISE",
+      "question": "In the context of board pack quality review, a compliance calendar contains an AI-suggested deadline absent from the verified obligation list. Which response is most appropriate?",
+      "options": [
+        "Publish the deadline immediately",
+        "Treat it as a verified requirement because AI found it",
+        "Flag it as unverified and check an authoritative source or qualified adviser before adding it as an obligation",
+        "Remove all compliance deadlines"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "10-statutory-records-compliance-and-governance-reporting-prompts.md",
+          "12-confidentiality-ethics-and-professional-growth-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Statutory Records",
+          "Compliance",
+          "Governance Reporting",
+          "Ethics and Professional Practice"
+        ],
+        "source_prompt_id": [
+          "P006",
+          "P009",
+          "P017",
+          "P019",
+          "P126",
+          "P127"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q046",
+      "course_id": "BSG-INT-201",
+      "module_id": "BSG-INT-201-M04",
+      "competency_id": "BSG-C011",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "SINGLE_ANSWER_MCQ",
+      "question": "In the context of minutes drafting, a board-pack tracker shows two versions of the same paper with unclear approval status. What is the best next step?",
+      "options": [
+        "Select the newest file automatically",
+        "Include both versions in the pack",
+        "Verify the authoritative version and approval status with the responsible owner and record the exception",
+        "Ask AI to compare them and choose"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "06-governance-calendar-and-meeting-planning-prompts.md",
+          "07-agenda-board-pack-and-paper-coordination-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Governance Calendar and Meeting Planning",
+          "Agenda Coordination",
+          "Chain 1: Board Meeting Cycle Chain"
+        ],
+        "source_prompt_id": [
+          "P026",
+          "P027",
+          "P028",
+          "P029",
+          "P032",
+          "P033"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q047",
+      "course_id": "BSG-INT-202",
+      "module_id": "BSG-INT-202-M05",
+      "competency_id": "BSG-C012",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "MULTIPLE_ANSWER_MCQ",
+      "question": "In the context of decision verification, which elements belong in a controlled exception report for a late or incomplete governance input?",
+      "options": [
+        "Verified issue",
+        "Operational impact",
+        "Owner",
+        "Deadline or dependency",
+        "Invented reason for delay",
+        "Required escalation"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "07-agenda-board-pack-and-paper-coordination-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Board Pack Coordination",
+          "Chain 2: Board Pack Coordination Chain"
+        ],
+        "source_prompt_id": [
+          "P053",
+          "P058",
+          "P207",
+          "P208",
+          "P209",
+          "CHAIN-02"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q048",
+      "course_id": "BSG-INT-203",
+      "module_id": "BSG-INT-203-M06",
+      "competency_id": "BSG-C013",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "TRUE_FALSE",
+      "question": "In the context of resolution support, a committee recommendation may be summarized as a board decision when the recommendation is strongly worded.",
+      "options": [
+        "TRUE",
+        "FALSE"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "08-minutes-resolutions-and-action-tracking-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Minutes, Resolutions, and Action Tracking",
+          "Chain 3: Minutes and Action Chain",
+          "Chain 4: Resolution Support Chain"
+        ],
+        "source_prompt_id": [
+          "P007",
+          "P015",
+          "P016",
+          "P076",
+          "P084",
+          "P220"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q049",
+      "course_id": "BSG-INT-204",
+      "module_id": "BSG-INT-204-M07",
+      "competency_id": "BSG-C014",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "SCENARIO_QUESTION",
+      "question": "In the context of action tracking, an AI-generated action tracker assigns an owner who was not named in the source notes. What is the correct workflow?",
+      "options": [
+        "Keep the owner because every action needs one",
+        "Mark the owner as unverified and obtain confirmation before treating the assignment as authoritative",
+        "Delete the action",
+        "Assign the meeting chair"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "09-committee-coordination-and-director-support-prompts.md",
+          "11-board-correspondence-evaluation-and-induction-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Committee Coordination",
+          "Director Support",
+          "Board Correspondence",
+          "Evaluation",
+          "Induction"
+        ],
+        "source_prompt_id": [
+          "P004",
+          "P010",
+          "P018",
+          "P022",
+          "P110",
+          "P116"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q050",
+      "course_id": "BSG-INT-205",
+      "module_id": "BSG-INT-205-M02",
+      "competency_id": "BSG-C015",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "APPLIED_EXERCISE",
+      "question": "In the context of committee reporting, a compliance calendar contains an AI-suggested deadline absent from the verified obligation list. Which response is most appropriate?",
+      "options": [
+        "Publish the deadline immediately",
+        "Treat it as a verified requirement because AI found it",
+        "Flag it as unverified and check an authoritative source or qualified adviser before adding it as an obligation",
+        "Remove all compliance deadlines"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "10-statutory-records-compliance-and-governance-reporting-prompts.md",
+          "12-confidentiality-ethics-and-professional-growth-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Statutory Records",
+          "Compliance",
+          "Governance Reporting",
+          "Ethics and Professional Practice"
+        ],
+        "source_prompt_id": [
+          "P006",
+          "P009",
+          "P017",
+          "P019",
+          "P126",
+          "P127"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q051",
+      "course_id": "BSG-INT-201",
+      "module_id": "BSG-INT-201-M03",
+      "competency_id": "BSG-C016",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "SINGLE_ANSWER_MCQ",
+      "question": "In the context of director support, a board-pack tracker shows two versions of the same paper with unclear approval status. What is the best next step?",
+      "options": [
+        "Select the newest file automatically",
+        "Include both versions in the pack",
+        "Verify the authoritative version and approval status with the responsible owner and record the exception",
+        "Ask AI to compare them and choose"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "06-governance-calendar-and-meeting-planning-prompts.md",
+          "07-agenda-board-pack-and-paper-coordination-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Governance Calendar and Meeting Planning",
+          "Agenda Coordination",
+          "Chain 1: Board Meeting Cycle Chain"
+        ],
+        "source_prompt_id": [
+          "P026",
+          "P027",
+          "P028",
+          "P029",
+          "P032",
+          "P033"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q052",
+      "course_id": "BSG-INT-202",
+      "module_id": "BSG-INT-202-M04",
+      "competency_id": "BSG-C017",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "MULTIPLE_ANSWER_MCQ",
+      "question": "In the context of governance correspondence, which elements belong in a controlled exception report for a late or incomplete governance input?",
+      "options": [
+        "Verified issue",
+        "Operational impact",
+        "Owner",
+        "Deadline or dependency",
+        "Invented reason for delay",
+        "Required escalation"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "07-agenda-board-pack-and-paper-coordination-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Board Pack Coordination",
+          "Chain 2: Board Pack Coordination Chain"
+        ],
+        "source_prompt_id": [
+          "P053",
+          "P058",
+          "P207",
+          "P208",
+          "P209",
+          "CHAIN-02"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q053",
+      "course_id": "BSG-INT-203",
+      "module_id": "BSG-INT-203-M04",
+      "competency_id": "BSG-C018",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "TRUE_FALSE",
+      "question": "In the context of records maintenance, a committee recommendation may be summarized as a board decision when the recommendation is strongly worded.",
+      "options": [
+        "TRUE",
+        "FALSE"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "08-minutes-resolutions-and-action-tracking-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Minutes, Resolutions, and Action Tracking",
+          "Chain 3: Minutes and Action Chain",
+          "Chain 4: Resolution Support Chain"
+        ],
+        "source_prompt_id": [
+          "P007",
+          "P015",
+          "P016",
+          "P076",
+          "P084",
+          "P220"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q054",
+      "course_id": "BSG-INT-204",
+      "module_id": "BSG-INT-204-M05",
+      "competency_id": "BSG-C019",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "SCENARIO_QUESTION",
+      "question": "In the context of compliance support, an AI-generated action tracker assigns an owner who was not named in the source notes. What is the correct workflow?",
+      "options": [
+        "Keep the owner because every action needs one",
+        "Mark the owner as unverified and obtain confirmation before treating the assignment as authoritative",
+        "Delete the action",
+        "Assign the meeting chair"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "09-committee-coordination-and-director-support-prompts.md",
+          "11-board-correspondence-evaluation-and-induction-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Committee Coordination",
+          "Director Support",
+          "Board Correspondence",
+          "Evaluation",
+          "Induction"
+        ],
+        "source_prompt_id": [
+          "P004",
+          "P010",
+          "P018",
+          "P022",
+          "P110",
+          "P116"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q055",
+      "course_id": "BSG-INT-205",
+      "module_id": "BSG-INT-205-M07",
+      "competency_id": "BSG-C020",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "APPLIED_EXERCISE",
+      "question": "In the context of conflict information, a compliance calendar contains an AI-suggested deadline absent from the verified obligation list. Which response is most appropriate?",
+      "options": [
+        "Publish the deadline immediately",
+        "Treat it as a verified requirement because AI found it",
+        "Flag it as unverified and check an authoritative source or qualified adviser before adding it as an obligation",
+        "Remove all compliance deadlines"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "10-statutory-records-compliance-and-governance-reporting-prompts.md",
+          "12-confidentiality-ethics-and-professional-growth-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Statutory Records",
+          "Compliance",
+          "Governance Reporting",
+          "Ethics and Professional Practice"
+        ],
+        "source_prompt_id": [
+          "P006",
+          "P009",
+          "P017",
+          "P019",
+          "P126",
+          "P127"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q056",
+      "course_id": "BSG-INT-201",
+      "module_id": "BSG-INT-201-M02",
+      "competency_id": "BSG-C021",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "SINGLE_ANSWER_MCQ",
+      "question": "In the context of director induction, a board-pack tracker shows two versions of the same paper with unclear approval status. What is the best next step?",
+      "options": [
+        "Select the newest file automatically",
+        "Include both versions in the pack",
+        "Verify the authoritative version and approval status with the responsible owner and record the exception",
+        "Ask AI to compare them and choose"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "06-governance-calendar-and-meeting-planning-prompts.md",
+          "07-agenda-board-pack-and-paper-coordination-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Governance Calendar and Meeting Planning",
+          "Agenda Coordination",
+          "Chain 1: Board Meeting Cycle Chain"
+        ],
+        "source_prompt_id": [
+          "P026",
+          "P027",
+          "P028",
+          "P029",
+          "P032",
+          "P033"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q057",
+      "course_id": "BSG-INT-202",
+      "module_id": "BSG-INT-202-M03",
+      "competency_id": "BSG-C022",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "MULTIPLE_ANSWER_MCQ",
+      "question": "In the context of meeting readiness, which elements belong in a controlled exception report for a late or incomplete governance input?",
+      "options": [
+        "Verified issue",
+        "Operational impact",
+        "Owner",
+        "Deadline or dependency",
+        "Invented reason for delay",
+        "Required escalation"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "07-agenda-board-pack-and-paper-coordination-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Board Pack Coordination",
+          "Chain 2: Board Pack Coordination Chain"
+        ],
+        "source_prompt_id": [
+          "P053",
+          "P058",
+          "P207",
+          "P208",
+          "P209",
+          "CHAIN-02"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q058",
+      "course_id": "BSG-INT-203",
+      "module_id": "BSG-INT-203-M02",
+      "competency_id": "BSG-C023",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "TRUE_FALSE",
+      "question": "In the context of version control, a committee recommendation may be summarized as a board decision when the recommendation is strongly worded.",
+      "options": [
+        "TRUE",
+        "FALSE"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "08-minutes-resolutions-and-action-tracking-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Minutes, Resolutions, and Action Tracking",
+          "Chain 3: Minutes and Action Chain",
+          "Chain 4: Resolution Support Chain"
+        ],
+        "source_prompt_id": [
+          "P007",
+          "P015",
+          "P016",
+          "P076",
+          "P084",
+          "P220"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q059",
+      "course_id": "BSG-INT-204",
+      "module_id": "BSG-INT-204-M03",
+      "competency_id": "BSG-C024",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "SCENARIO_QUESTION",
+      "question": "In the context of AI adoption, an AI-generated action tracker assigns an owner who was not named in the source notes. What is the correct workflow?",
+      "options": [
+        "Keep the owner because every action needs one",
+        "Mark the owner as unverified and obtain confirmation before treating the assignment as authoritative",
+        "Delete the action",
+        "Assign the meeting chair"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "09-committee-coordination-and-director-support-prompts.md",
+          "11-board-correspondence-evaluation-and-induction-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Committee Coordination",
+          "Director Support",
+          "Board Correspondence",
+          "Evaluation",
+          "Induction"
+        ],
+        "source_prompt_id": [
+          "P004",
+          "P010",
+          "P018",
+          "P022",
+          "P110",
+          "P116"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q060",
+      "course_id": "BSG-INT-205",
+      "module_id": "BSG-INT-205-M04",
+      "competency_id": "BSG-C025",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "APPLIED_EXERCISE",
+      "question": "In the context of records auditability, a compliance calendar contains an AI-suggested deadline absent from the verified obligation list. Which response is most appropriate?",
+      "options": [
+        "Publish the deadline immediately",
+        "Treat it as a verified requirement because AI found it",
+        "Flag it as unverified and check an authoritative source or qualified adviser before adding it as an obligation",
+        "Remove all compliance deadlines"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "10-statutory-records-compliance-and-governance-reporting-prompts.md",
+          "12-confidentiality-ethics-and-professional-growth-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Statutory Records",
+          "Compliance",
+          "Governance Reporting",
+          "Ethics and Professional Practice"
+        ],
+        "source_prompt_id": [
+          "P006",
+          "P009",
+          "P017",
+          "P019",
+          "P126",
+          "P127"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q061",
+      "course_id": "BSG-INT-201",
+      "module_id": "BSG-INT-201-M01",
+      "competency_id": "BSG-C026",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "SINGLE_ANSWER_MCQ",
+      "question": "In the context of board meeting cycle, a board-pack tracker shows two versions of the same paper with unclear approval status. What is the best next step?",
+      "options": [
+        "Select the newest file automatically",
+        "Include both versions in the pack",
+        "Verify the authoritative version and approval status with the responsible owner and record the exception",
+        "Ask AI to compare them and choose"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "06-governance-calendar-and-meeting-planning-prompts.md",
+          "07-agenda-board-pack-and-paper-coordination-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Governance Calendar and Meeting Planning",
+          "Agenda Coordination",
+          "Chain 1: Board Meeting Cycle Chain"
+        ],
+        "source_prompt_id": [
+          "P026",
+          "P027",
+          "P028",
+          "P029",
+          "P032",
+          "P033"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q062",
+      "course_id": "BSG-INT-202",
+      "module_id": "BSG-INT-202-M02",
+      "competency_id": "BSG-C027",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "MULTIPLE_ANSWER_MCQ",
+      "question": "In the context of governance calendar, which elements belong in a controlled exception report for a late or incomplete governance input?",
+      "options": [
+        "Verified issue",
+        "Operational impact",
+        "Owner",
+        "Deadline or dependency",
+        "Invented reason for delay",
+        "Required escalation"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "07-agenda-board-pack-and-paper-coordination-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Board Pack Coordination",
+          "Chain 2: Board Pack Coordination Chain"
+        ],
+        "source_prompt_id": [
+          "P053",
+          "P058",
+          "P207",
+          "P208",
+          "P209",
+          "CHAIN-02"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q063",
+      "course_id": "BSG-INT-203",
+      "module_id": "BSG-INT-203-M07",
+      "competency_id": "BSG-C028",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "TRUE_FALSE",
+      "question": "In the context of agenda coordination, a committee recommendation may be summarized as a board decision when the recommendation is strongly worded.",
+      "options": [
+        "TRUE",
+        "FALSE"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "08-minutes-resolutions-and-action-tracking-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Minutes, Resolutions, and Action Tracking",
+          "Chain 3: Minutes and Action Chain",
+          "Chain 4: Resolution Support Chain"
+        ],
+        "source_prompt_id": [
+          "P007",
+          "P015",
+          "P016",
+          "P076",
+          "P084",
+          "P220"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q064",
+      "course_id": "BSG-INT-204",
+      "module_id": "BSG-INT-204-M01",
+      "competency_id": "BSG-C029",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "SCENARIO_QUESTION",
+      "question": "In the context of board paper workflow, an AI-generated action tracker assigns an owner who was not named in the source notes. What is the correct workflow?",
+      "options": [
+        "Keep the owner because every action needs one",
+        "Mark the owner as unverified and obtain confirmation before treating the assignment as authoritative",
+        "Delete the action",
+        "Assign the meeting chair"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "09-committee-coordination-and-director-support-prompts.md",
+          "11-board-correspondence-evaluation-and-induction-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Committee Coordination",
+          "Director Support",
+          "Board Correspondence",
+          "Evaluation",
+          "Induction"
+        ],
+        "source_prompt_id": [
+          "P004",
+          "P010",
+          "P018",
+          "P022",
+          "P110",
+          "P116"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q065",
+      "course_id": "BSG-INT-205",
+      "module_id": "BSG-INT-205-M01",
+      "competency_id": "BSG-C030",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "APPLIED_EXERCISE",
+      "question": "In the context of board pack quality review, a compliance calendar contains an AI-suggested deadline absent from the verified obligation list. Which response is most appropriate?",
+      "options": [
+        "Publish the deadline immediately",
+        "Treat it as a verified requirement because AI found it",
+        "Flag it as unverified and check an authoritative source or qualified adviser before adding it as an obligation",
+        "Remove all compliance deadlines"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "10-statutory-records-compliance-and-governance-reporting-prompts.md",
+          "12-confidentiality-ethics-and-professional-growth-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Statutory Records",
+          "Compliance",
+          "Governance Reporting",
+          "Ethics and Professional Practice"
+        ],
+        "source_prompt_id": [
+          "P006",
+          "P009",
+          "P017",
+          "P019",
+          "P126",
+          "P127"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q066",
+      "course_id": "BSG-INT-201",
+      "module_id": "BSG-INT-201-M06",
+      "competency_id": "BSG-C031",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "SINGLE_ANSWER_MCQ",
+      "question": "In the context of minutes drafting, a board-pack tracker shows two versions of the same paper with unclear approval status. What is the best next step?",
+      "options": [
+        "Select the newest file automatically",
+        "Include both versions in the pack",
+        "Verify the authoritative version and approval status with the responsible owner and record the exception",
+        "Ask AI to compare them and choose"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "06-governance-calendar-and-meeting-planning-prompts.md",
+          "07-agenda-board-pack-and-paper-coordination-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Governance Calendar and Meeting Planning",
+          "Agenda Coordination",
+          "Chain 1: Board Meeting Cycle Chain"
+        ],
+        "source_prompt_id": [
+          "P026",
+          "P027",
+          "P028",
+          "P029",
+          "P032",
+          "P033"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q067",
+      "course_id": "BSG-INT-202",
+      "module_id": "BSG-INT-202-M01",
+      "competency_id": "BSG-C032",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "MULTIPLE_ANSWER_MCQ",
+      "question": "In the context of decision verification, which elements belong in a controlled exception report for a late or incomplete governance input?",
+      "options": [
+        "Verified issue",
+        "Operational impact",
+        "Owner",
+        "Deadline or dependency",
+        "Invented reason for delay",
+        "Required escalation"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "07-agenda-board-pack-and-paper-coordination-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Board Pack Coordination",
+          "Chain 2: Board Pack Coordination Chain"
+        ],
+        "source_prompt_id": [
+          "P053",
+          "P058",
+          "P207",
+          "P208",
+          "P209",
+          "CHAIN-02"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q068",
+      "course_id": "BSG-INT-203",
+      "module_id": "BSG-INT-203-M05",
+      "competency_id": "BSG-C033",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "TRUE_FALSE",
+      "question": "In the context of resolution support, a committee recommendation may be summarized as a board decision when the recommendation is strongly worded.",
+      "options": [
+        "TRUE",
+        "FALSE"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "08-minutes-resolutions-and-action-tracking-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Minutes, Resolutions, and Action Tracking",
+          "Chain 3: Minutes and Action Chain",
+          "Chain 4: Resolution Support Chain"
+        ],
+        "source_prompt_id": [
+          "P007",
+          "P015",
+          "P016",
+          "P076",
+          "P084",
+          "P220"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q069",
+      "course_id": "BSG-INT-204",
+      "module_id": "BSG-INT-204-M06",
+      "competency_id": "BSG-C034",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "SCENARIO_QUESTION",
+      "question": "In the context of action tracking, an AI-generated action tracker assigns an owner who was not named in the source notes. What is the correct workflow?",
+      "options": [
+        "Keep the owner because every action needs one",
+        "Mark the owner as unverified and obtain confirmation before treating the assignment as authoritative",
+        "Delete the action",
+        "Assign the meeting chair"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "09-committee-coordination-and-director-support-prompts.md",
+          "11-board-correspondence-evaluation-and-induction-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Committee Coordination",
+          "Director Support",
+          "Board Correspondence",
+          "Evaluation",
+          "Induction"
+        ],
+        "source_prompt_id": [
+          "P004",
+          "P010",
+          "P018",
+          "P022",
+          "P110",
+          "P116"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q070",
+      "course_id": "BSG-INT-205",
+      "module_id": "BSG-INT-205-M06",
+      "competency_id": "BSG-C035",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "APPLIED_EXERCISE",
+      "question": "In the context of committee reporting, a compliance calendar contains an AI-suggested deadline absent from the verified obligation list. Which response is most appropriate?",
+      "options": [
+        "Publish the deadline immediately",
+        "Treat it as a verified requirement because AI found it",
+        "Flag it as unverified and check an authoritative source or qualified adviser before adding it as an obligation",
+        "Remove all compliance deadlines"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "10-statutory-records-compliance-and-governance-reporting-prompts.md",
+          "12-confidentiality-ethics-and-professional-growth-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Statutory Records",
+          "Compliance",
+          "Governance Reporting",
+          "Ethics and Professional Practice"
+        ],
+        "source_prompt_id": [
+          "P006",
+          "P009",
+          "P017",
+          "P019",
+          "P126",
+          "P127"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q071",
+      "course_id": "BSG-INT-201",
+      "module_id": "BSG-INT-201-M05",
+      "competency_id": "BSG-C001",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "SINGLE_ANSWER_MCQ",
+      "question": "In the context of director support, a board-pack tracker shows two versions of the same paper with unclear approval status. What is the best next step?",
+      "options": [
+        "Select the newest file automatically",
+        "Include both versions in the pack",
+        "Verify the authoritative version and approval status with the responsible owner and record the exception",
+        "Ask AI to compare them and choose"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "06-governance-calendar-and-meeting-planning-prompts.md",
+          "07-agenda-board-pack-and-paper-coordination-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Governance Calendar and Meeting Planning",
+          "Agenda Coordination",
+          "Chain 1: Board Meeting Cycle Chain"
+        ],
+        "source_prompt_id": [
+          "P026",
+          "P027",
+          "P028",
+          "P029",
+          "P032",
+          "P033"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q072",
+      "course_id": "BSG-INT-202",
+      "module_id": "BSG-INT-202-M06",
+      "competency_id": "BSG-C002",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "MULTIPLE_ANSWER_MCQ",
+      "question": "In the context of governance correspondence, which elements belong in a controlled exception report for a late or incomplete governance input?",
+      "options": [
+        "Verified issue",
+        "Operational impact",
+        "Owner",
+        "Deadline or dependency",
+        "Invented reason for delay",
+        "Required escalation"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "07-agenda-board-pack-and-paper-coordination-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Board Pack Coordination",
+          "Chain 2: Board Pack Coordination Chain"
+        ],
+        "source_prompt_id": [
+          "P053",
+          "P058",
+          "P207",
+          "P208",
+          "P209",
+          "CHAIN-02"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q073",
+      "course_id": "BSG-INT-203",
+      "module_id": "BSG-INT-203-M03",
+      "competency_id": "BSG-C003",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "TRUE_FALSE",
+      "question": "In the context of records maintenance, a committee recommendation may be summarized as a board decision when the recommendation is strongly worded.",
+      "options": [
+        "TRUE",
+        "FALSE"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "08-minutes-resolutions-and-action-tracking-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Minutes, Resolutions, and Action Tracking",
+          "Chain 3: Minutes and Action Chain",
+          "Chain 4: Resolution Support Chain"
+        ],
+        "source_prompt_id": [
+          "P007",
+          "P015",
+          "P016",
+          "P076",
+          "P084",
+          "P220"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q074",
+      "course_id": "BSG-INT-204",
+      "module_id": "BSG-INT-204-M04",
+      "competency_id": "BSG-C004",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "SCENARIO_QUESTION",
+      "question": "In the context of compliance support, an AI-generated action tracker assigns an owner who was not named in the source notes. What is the correct workflow?",
+      "options": [
+        "Keep the owner because every action needs one",
+        "Mark the owner as unverified and obtain confirmation before treating the assignment as authoritative",
+        "Delete the action",
+        "Assign the meeting chair"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "09-committee-coordination-and-director-support-prompts.md",
+          "11-board-correspondence-evaluation-and-induction-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Committee Coordination",
+          "Director Support",
+          "Board Correspondence",
+          "Evaluation",
+          "Induction"
+        ],
+        "source_prompt_id": [
+          "P004",
+          "P010",
+          "P018",
+          "P022",
+          "P110",
+          "P116"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q075",
+      "course_id": "BSG-INT-205",
+      "module_id": "BSG-INT-205-M03",
+      "competency_id": "BSG-C005",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "APPLIED_EXERCISE",
+      "question": "In the context of conflict information, a compliance calendar contains an AI-suggested deadline absent from the verified obligation list. Which response is most appropriate?",
+      "options": [
+        "Publish the deadline immediately",
+        "Treat it as a verified requirement because AI found it",
+        "Flag it as unverified and check an authoritative source or qualified adviser before adding it as an obligation",
+        "Remove all compliance deadlines"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "10-statutory-records-compliance-and-governance-reporting-prompts.md",
+          "12-confidentiality-ethics-and-professional-growth-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Statutory Records",
+          "Compliance",
+          "Governance Reporting",
+          "Ethics and Professional Practice"
+        ],
+        "source_prompt_id": [
+          "P006",
+          "P009",
+          "P017",
+          "P019",
+          "P126",
+          "P127"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q076",
+      "course_id": "BSG-INT-201",
+      "module_id": "BSG-INT-201-M04",
+      "competency_id": "BSG-C006",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "SINGLE_ANSWER_MCQ",
+      "question": "In the context of director induction, a board-pack tracker shows two versions of the same paper with unclear approval status. What is the best next step?",
+      "options": [
+        "Select the newest file automatically",
+        "Include both versions in the pack",
+        "Verify the authoritative version and approval status with the responsible owner and record the exception",
+        "Ask AI to compare them and choose"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "06-governance-calendar-and-meeting-planning-prompts.md",
+          "07-agenda-board-pack-and-paper-coordination-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Governance Calendar and Meeting Planning",
+          "Agenda Coordination",
+          "Chain 1: Board Meeting Cycle Chain"
+        ],
+        "source_prompt_id": [
+          "P026",
+          "P027",
+          "P028",
+          "P029",
+          "P032",
+          "P033"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q077",
+      "course_id": "BSG-INT-202",
+      "module_id": "BSG-INT-202-M05",
+      "competency_id": "BSG-C007",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "MULTIPLE_ANSWER_MCQ",
+      "question": "In the context of meeting readiness, which elements belong in a controlled exception report for a late or incomplete governance input?",
+      "options": [
+        "Verified issue",
+        "Operational impact",
+        "Owner",
+        "Deadline or dependency",
+        "Invented reason for delay",
+        "Required escalation"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "07-agenda-board-pack-and-paper-coordination-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Board Pack Coordination",
+          "Chain 2: Board Pack Coordination Chain"
+        ],
+        "source_prompt_id": [
+          "P053",
+          "P058",
+          "P207",
+          "P208",
+          "P209",
+          "CHAIN-02"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q078",
+      "course_id": "BSG-INT-203",
+      "module_id": "BSG-INT-203-M01",
+      "competency_id": "BSG-C008",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "TRUE_FALSE",
+      "question": "In the context of version control, a committee recommendation may be summarized as a board decision when the recommendation is strongly worded.",
+      "options": [
+        "TRUE",
+        "FALSE"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "08-minutes-resolutions-and-action-tracking-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Minutes, Resolutions, and Action Tracking",
+          "Chain 3: Minutes and Action Chain",
+          "Chain 4: Resolution Support Chain"
+        ],
+        "source_prompt_id": [
+          "P007",
+          "P015",
+          "P016",
+          "P076",
+          "P084",
+          "P220"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q079",
+      "course_id": "BSG-INT-204",
+      "module_id": "BSG-INT-204-M02",
+      "competency_id": "BSG-C009",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "SCENARIO_QUESTION",
+      "question": "In the context of AI adoption, an AI-generated action tracker assigns an owner who was not named in the source notes. What is the correct workflow?",
+      "options": [
+        "Keep the owner because every action needs one",
+        "Mark the owner as unverified and obtain confirmation before treating the assignment as authoritative",
+        "Delete the action",
+        "Assign the meeting chair"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "09-committee-coordination-and-director-support-prompts.md",
+          "11-board-correspondence-evaluation-and-induction-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Committee Coordination",
+          "Director Support",
+          "Board Correspondence",
+          "Evaluation",
+          "Induction"
+        ],
+        "source_prompt_id": [
+          "P004",
+          "P010",
+          "P018",
+          "P022",
+          "P110",
+          "P116"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q080",
+      "course_id": "BSG-INT-205",
+      "module_id": "BSG-INT-205-M08",
+      "competency_id": "BSG-C010",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "APPLIED_EXERCISE",
+      "question": "In the context of records auditability, a compliance calendar contains an AI-suggested deadline absent from the verified obligation list. Which response is most appropriate?",
+      "options": [
+        "Publish the deadline immediately",
+        "Treat it as a verified requirement because AI found it",
+        "Flag it as unverified and check an authoritative source or qualified adviser before adding it as an obligation",
+        "Remove all compliance deadlines"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "10-statutory-records-compliance-and-governance-reporting-prompts.md",
+          "12-confidentiality-ethics-and-professional-growth-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Statutory Records",
+          "Compliance",
+          "Governance Reporting",
+          "Ethics and Professional Practice"
+        ],
+        "source_prompt_id": [
+          "P006",
+          "P009",
+          "P017",
+          "P019",
+          "P126",
+          "P127"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q081",
+      "course_id": "BSG-INT-201",
+      "module_id": "BSG-INT-201-M03",
+      "competency_id": "BSG-C011",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "SINGLE_ANSWER_MCQ",
+      "question": "In the context of board meeting cycle, a board-pack tracker shows two versions of the same paper with unclear approval status. What is the best next step?",
+      "options": [
+        "Select the newest file automatically",
+        "Include both versions in the pack",
+        "Verify the authoritative version and approval status with the responsible owner and record the exception",
+        "Ask AI to compare them and choose"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "06-governance-calendar-and-meeting-planning-prompts.md",
+          "07-agenda-board-pack-and-paper-coordination-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Governance Calendar and Meeting Planning",
+          "Agenda Coordination",
+          "Chain 1: Board Meeting Cycle Chain"
+        ],
+        "source_prompt_id": [
+          "P026",
+          "P027",
+          "P028",
+          "P029",
+          "P032",
+          "P033"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q082",
+      "course_id": "BSG-INT-202",
+      "module_id": "BSG-INT-202-M04",
+      "competency_id": "BSG-C012",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "MULTIPLE_ANSWER_MCQ",
+      "question": "In the context of governance calendar, which elements belong in a controlled exception report for a late or incomplete governance input?",
+      "options": [
+        "Verified issue",
+        "Operational impact",
+        "Owner",
+        "Deadline or dependency",
+        "Invented reason for delay",
+        "Required escalation"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "07-agenda-board-pack-and-paper-coordination-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Board Pack Coordination",
+          "Chain 2: Board Pack Coordination Chain"
+        ],
+        "source_prompt_id": [
+          "P053",
+          "P058",
+          "P207",
+          "P208",
+          "P209",
+          "CHAIN-02"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q083",
+      "course_id": "BSG-INT-203",
+      "module_id": "BSG-INT-203-M06",
+      "competency_id": "BSG-C013",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "TRUE_FALSE",
+      "question": "In the context of agenda coordination, a committee recommendation may be summarized as a board decision when the recommendation is strongly worded.",
+      "options": [
+        "TRUE",
+        "FALSE"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "08-minutes-resolutions-and-action-tracking-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Minutes, Resolutions, and Action Tracking",
+          "Chain 3: Minutes and Action Chain",
+          "Chain 4: Resolution Support Chain"
+        ],
+        "source_prompt_id": [
+          "P007",
+          "P015",
+          "P016",
+          "P076",
+          "P084",
+          "P220"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q084",
+      "course_id": "BSG-INT-204",
+      "module_id": "BSG-INT-204-M07",
+      "competency_id": "BSG-C014",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "SCENARIO_QUESTION",
+      "question": "In the context of board paper workflow, an AI-generated action tracker assigns an owner who was not named in the source notes. What is the correct workflow?",
+      "options": [
+        "Keep the owner because every action needs one",
+        "Mark the owner as unverified and obtain confirmation before treating the assignment as authoritative",
+        "Delete the action",
+        "Assign the meeting chair"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "09-committee-coordination-and-director-support-prompts.md",
+          "11-board-correspondence-evaluation-and-induction-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Committee Coordination",
+          "Director Support",
+          "Board Correspondence",
+          "Evaluation",
+          "Induction"
+        ],
+        "source_prompt_id": [
+          "P004",
+          "P010",
+          "P018",
+          "P022",
+          "P110",
+          "P116"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q085",
+      "course_id": "BSG-INT-205",
+      "module_id": "BSG-INT-205-M05",
+      "competency_id": "BSG-C015",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "APPLIED_EXERCISE",
+      "question": "In the context of board pack quality review, a compliance calendar contains an AI-suggested deadline absent from the verified obligation list. Which response is most appropriate?",
+      "options": [
+        "Publish the deadline immediately",
+        "Treat it as a verified requirement because AI found it",
+        "Flag it as unverified and check an authoritative source or qualified adviser before adding it as an obligation",
+        "Remove all compliance deadlines"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "10-statutory-records-compliance-and-governance-reporting-prompts.md",
+          "12-confidentiality-ethics-and-professional-growth-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Statutory Records",
+          "Compliance",
+          "Governance Reporting",
+          "Ethics and Professional Practice"
+        ],
+        "source_prompt_id": [
+          "P006",
+          "P009",
+          "P017",
+          "P019",
+          "P126",
+          "P127"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q086",
+      "course_id": "BSG-INT-201",
+      "module_id": "BSG-INT-201-M02",
+      "competency_id": "BSG-C016",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "SINGLE_ANSWER_MCQ",
+      "question": "In the context of minutes drafting, a board-pack tracker shows two versions of the same paper with unclear approval status. What is the best next step?",
+      "options": [
+        "Select the newest file automatically",
+        "Include both versions in the pack",
+        "Verify the authoritative version and approval status with the responsible owner and record the exception",
+        "Ask AI to compare them and choose"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "06-governance-calendar-and-meeting-planning-prompts.md",
+          "07-agenda-board-pack-and-paper-coordination-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Governance Calendar and Meeting Planning",
+          "Agenda Coordination",
+          "Chain 1: Board Meeting Cycle Chain"
+        ],
+        "source_prompt_id": [
+          "P026",
+          "P027",
+          "P028",
+          "P029",
+          "P032",
+          "P033"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q087",
+      "course_id": "BSG-INT-202",
+      "module_id": "BSG-INT-202-M03",
+      "competency_id": "BSG-C017",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "MULTIPLE_ANSWER_MCQ",
+      "question": "In the context of decision verification, which elements belong in a controlled exception report for a late or incomplete governance input?",
+      "options": [
+        "Verified issue",
+        "Operational impact",
+        "Owner",
+        "Deadline or dependency",
+        "Invented reason for delay",
+        "Required escalation"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "07-agenda-board-pack-and-paper-coordination-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Board Pack Coordination",
+          "Chain 2: Board Pack Coordination Chain"
+        ],
+        "source_prompt_id": [
+          "P053",
+          "P058",
+          "P207",
+          "P208",
+          "P209",
+          "CHAIN-02"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q088",
+      "course_id": "BSG-INT-203",
+      "module_id": "BSG-INT-203-M04",
+      "competency_id": "BSG-C018",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "TRUE_FALSE",
+      "question": "In the context of resolution support, a committee recommendation may be summarized as a board decision when the recommendation is strongly worded.",
+      "options": [
+        "TRUE",
+        "FALSE"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "08-minutes-resolutions-and-action-tracking-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Minutes, Resolutions, and Action Tracking",
+          "Chain 3: Minutes and Action Chain",
+          "Chain 4: Resolution Support Chain"
+        ],
+        "source_prompt_id": [
+          "P007",
+          "P015",
+          "P016",
+          "P076",
+          "P084",
+          "P220"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q089",
+      "course_id": "BSG-INT-204",
+      "module_id": "BSG-INT-204-M05",
+      "competency_id": "BSG-C019",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "SCENARIO_QUESTION",
+      "question": "In the context of action tracking, an AI-generated action tracker assigns an owner who was not named in the source notes. What is the correct workflow?",
+      "options": [
+        "Keep the owner because every action needs one",
+        "Mark the owner as unverified and obtain confirmation before treating the assignment as authoritative",
+        "Delete the action",
+        "Assign the meeting chair"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "09-committee-coordination-and-director-support-prompts.md",
+          "11-board-correspondence-evaluation-and-induction-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Committee Coordination",
+          "Director Support",
+          "Board Correspondence",
+          "Evaluation",
+          "Induction"
+        ],
+        "source_prompt_id": [
+          "P004",
+          "P010",
+          "P018",
+          "P022",
+          "P110",
+          "P116"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q090",
+      "course_id": "BSG-INT-205",
+      "module_id": "BSG-INT-205-M02",
+      "competency_id": "BSG-C020",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "APPLIED_EXERCISE",
+      "question": "In the context of committee reporting, a compliance calendar contains an AI-suggested deadline absent from the verified obligation list. Which response is most appropriate?",
+      "options": [
+        "Publish the deadline immediately",
+        "Treat it as a verified requirement because AI found it",
+        "Flag it as unverified and check an authoritative source or qualified adviser before adding it as an obligation",
+        "Remove all compliance deadlines"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "10-statutory-records-compliance-and-governance-reporting-prompts.md",
+          "12-confidentiality-ethics-and-professional-growth-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Statutory Records",
+          "Compliance",
+          "Governance Reporting",
+          "Ethics and Professional Practice"
+        ],
+        "source_prompt_id": [
+          "P006",
+          "P009",
+          "P017",
+          "P019",
+          "P126",
+          "P127"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q091",
+      "course_id": "BSG-INT-201",
+      "module_id": "BSG-INT-201-M01",
+      "competency_id": "BSG-C021",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "SINGLE_ANSWER_MCQ",
+      "question": "In the context of director support, a board-pack tracker shows two versions of the same paper with unclear approval status. What is the best next step?",
+      "options": [
+        "Select the newest file automatically",
+        "Include both versions in the pack",
+        "Verify the authoritative version and approval status with the responsible owner and record the exception",
+        "Ask AI to compare them and choose"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "06-governance-calendar-and-meeting-planning-prompts.md",
+          "07-agenda-board-pack-and-paper-coordination-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Governance Calendar and Meeting Planning",
+          "Agenda Coordination",
+          "Chain 1: Board Meeting Cycle Chain"
+        ],
+        "source_prompt_id": [
+          "P026",
+          "P027",
+          "P028",
+          "P029",
+          "P032",
+          "P033"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q092",
+      "course_id": "BSG-INT-202",
+      "module_id": "BSG-INT-202-M02",
+      "competency_id": "BSG-C022",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "MULTIPLE_ANSWER_MCQ",
+      "question": "In the context of governance correspondence, which elements belong in a controlled exception report for a late or incomplete governance input?",
+      "options": [
+        "Verified issue",
+        "Operational impact",
+        "Owner",
+        "Deadline or dependency",
+        "Invented reason for delay",
+        "Required escalation"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "07-agenda-board-pack-and-paper-coordination-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Board Pack Coordination",
+          "Chain 2: Board Pack Coordination Chain"
+        ],
+        "source_prompt_id": [
+          "P053",
+          "P058",
+          "P207",
+          "P208",
+          "P209",
+          "CHAIN-02"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q093",
+      "course_id": "BSG-INT-203",
+      "module_id": "BSG-INT-203-M02",
+      "competency_id": "BSG-C023",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "TRUE_FALSE",
+      "question": "In the context of records maintenance, a committee recommendation may be summarized as a board decision when the recommendation is strongly worded.",
+      "options": [
+        "TRUE",
+        "FALSE"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "08-minutes-resolutions-and-action-tracking-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Minutes, Resolutions, and Action Tracking",
+          "Chain 3: Minutes and Action Chain",
+          "Chain 4: Resolution Support Chain"
+        ],
+        "source_prompt_id": [
+          "P007",
+          "P015",
+          "P016",
+          "P076",
+          "P084",
+          "P220"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q094",
+      "course_id": "BSG-INT-204",
+      "module_id": "BSG-INT-204-M03",
+      "competency_id": "BSG-C024",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "SCENARIO_QUESTION",
+      "question": "In the context of compliance support, an AI-generated action tracker assigns an owner who was not named in the source notes. What is the correct workflow?",
+      "options": [
+        "Keep the owner because every action needs one",
+        "Mark the owner as unverified and obtain confirmation before treating the assignment as authoritative",
+        "Delete the action",
+        "Assign the meeting chair"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "09-committee-coordination-and-director-support-prompts.md",
+          "11-board-correspondence-evaluation-and-induction-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Committee Coordination",
+          "Director Support",
+          "Board Correspondence",
+          "Evaluation",
+          "Induction"
+        ],
+        "source_prompt_id": [
+          "P004",
+          "P010",
+          "P018",
+          "P022",
+          "P110",
+          "P116"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q095",
+      "course_id": "BSG-INT-205",
+      "module_id": "BSG-INT-205-M07",
+      "competency_id": "BSG-C025",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "APPLIED_EXERCISE",
+      "question": "In the context of conflict information, a compliance calendar contains an AI-suggested deadline absent from the verified obligation list. Which response is most appropriate?",
+      "options": [
+        "Publish the deadline immediately",
+        "Treat it as a verified requirement because AI found it",
+        "Flag it as unverified and check an authoritative source or qualified adviser before adding it as an obligation",
+        "Remove all compliance deadlines"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "10-statutory-records-compliance-and-governance-reporting-prompts.md",
+          "12-confidentiality-ethics-and-professional-growth-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Statutory Records",
+          "Compliance",
+          "Governance Reporting",
+          "Ethics and Professional Practice"
+        ],
+        "source_prompt_id": [
+          "P006",
+          "P009",
+          "P017",
+          "P019",
+          "P126",
+          "P127"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q096",
+      "course_id": "BSG-INT-201",
+      "module_id": "BSG-INT-201-M06",
+      "competency_id": "BSG-C026",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "SINGLE_ANSWER_MCQ",
+      "question": "In the context of director induction, a board-pack tracker shows two versions of the same paper with unclear approval status. What is the best next step?",
+      "options": [
+        "Select the newest file automatically",
+        "Include both versions in the pack",
+        "Verify the authoritative version and approval status with the responsible owner and record the exception",
+        "Ask AI to compare them and choose"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "06-governance-calendar-and-meeting-planning-prompts.md",
+          "07-agenda-board-pack-and-paper-coordination-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Governance Calendar and Meeting Planning",
+          "Agenda Coordination",
+          "Chain 1: Board Meeting Cycle Chain"
+        ],
+        "source_prompt_id": [
+          "P026",
+          "P027",
+          "P028",
+          "P029",
+          "P032",
+          "P033"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q097",
+      "course_id": "BSG-INT-202",
+      "module_id": "BSG-INT-202-M01",
+      "competency_id": "BSG-C027",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "MULTIPLE_ANSWER_MCQ",
+      "question": "In the context of meeting readiness, which elements belong in a controlled exception report for a late or incomplete governance input?",
+      "options": [
+        "Verified issue",
+        "Operational impact",
+        "Owner",
+        "Deadline or dependency",
+        "Invented reason for delay",
+        "Required escalation"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "07-agenda-board-pack-and-paper-coordination-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Board Pack Coordination",
+          "Chain 2: Board Pack Coordination Chain"
+        ],
+        "source_prompt_id": [
+          "P053",
+          "P058",
+          "P207",
+          "P208",
+          "P209",
+          "CHAIN-02"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q098",
+      "course_id": "BSG-INT-203",
+      "module_id": "BSG-INT-203-M07",
+      "competency_id": "BSG-C028",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "TRUE_FALSE",
+      "question": "In the context of version control, a committee recommendation may be summarized as a board decision when the recommendation is strongly worded.",
+      "options": [
+        "TRUE",
+        "FALSE"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "08-minutes-resolutions-and-action-tracking-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Minutes, Resolutions, and Action Tracking",
+          "Chain 3: Minutes and Action Chain",
+          "Chain 4: Resolution Support Chain"
+        ],
+        "source_prompt_id": [
+          "P007",
+          "P015",
+          "P016",
+          "P076",
+          "P084",
+          "P220"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q099",
+      "course_id": "BSG-INT-204",
+      "module_id": "BSG-INT-204-M01",
+      "competency_id": "BSG-C029",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "SCENARIO_QUESTION",
+      "question": "In the context of AI adoption, an AI-generated action tracker assigns an owner who was not named in the source notes. What is the correct workflow?",
+      "options": [
+        "Keep the owner because every action needs one",
+        "Mark the owner as unverified and obtain confirmation before treating the assignment as authoritative",
+        "Delete the action",
+        "Assign the meeting chair"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "09-committee-coordination-and-director-support-prompts.md",
+          "11-board-correspondence-evaluation-and-induction-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Committee Coordination",
+          "Director Support",
+          "Board Correspondence",
+          "Evaluation",
+          "Induction"
+        ],
+        "source_prompt_id": [
+          "P004",
+          "P010",
+          "P018",
+          "P022",
+          "P110",
+          "P116"
+        ]
+      }
+    },
+    {
+      "question_id": "BSG-INT-BANK-Q100",
+      "course_id": "BSG-INT-205",
+      "module_id": "BSG-INT-205-M04",
+      "competency_id": "BSG-C030",
+      "difficulty": "INTERMEDIATE",
+      "question_type": "APPLIED_EXERCISE",
+      "question": "In the context of records auditability, a compliance calendar contains an AI-suggested deadline absent from the verified obligation list. Which response is most appropriate?",
+      "options": [
+        "Publish the deadline immediately",
+        "Treat it as a verified requirement because AI found it",
+        "Flag it as unverified and check an authoritative source or qualified adviser before adding it as an obligation",
+        "Remove all compliance deadlines"
+      ],
+      "source_reference": {
+        "source_book": "Prompt Bank for Board Secretaries and Company Secretaries",
+        "source_chapter": [
+          "10-statutory-records-compliance-and-governance-reporting-prompts.md",
+          "12-confidentiality-ethics-and-professional-growth-prompts.md",
+          "13-board-secretary-workflow-prompt-chains.md"
+        ],
+        "source_section": [
+          "Statutory Records",
+          "Compliance",
+          "Governance Reporting",
+          "Ethics and Professional Practice"
+        ],
+        "source_prompt_id": [
+          "P006",
+          "P009",
+          "P017",
+          "P019",
+          "P126",
+          "P127"
+        ]
+      }
+    }
+  ]
+}

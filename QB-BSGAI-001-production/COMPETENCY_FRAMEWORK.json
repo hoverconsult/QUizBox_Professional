@@ -1,0 +1,636 @@
+{
+  "track_id": "QB-BSGAI-001",
+  "competency_families": [],
+  "competencies": [
+    {
+      "competency_id": "BSG-C001",
+      "competency_name": "Responsible AI Use",
+      "description": "Use AI as controlled professional support rather than autonomous governance authority.",
+      "professional_domain": "Board Secretariat and Corporate Governance",
+      "level": "FOUNDATION",
+      "related_roles": [
+        "Board Secretary",
+        "Company Secretary",
+        "Governance Officer",
+        "Committee Secretary",
+        "Board Administrator",
+        "Head of Governance"
+      ],
+      "source_chapters": [],
+      "source_prompt_ids": [],
+      "prerequisites": []
+    },
+    {
+      "competency_id": "BSG-C002",
+      "competency_name": "Confidentiality and Safe Inputs",
+      "description": "Protect sensitive information and apply input minimization and approved-use controls.",
+      "professional_domain": "Board Secretariat and Corporate Governance",
+      "level": "FOUNDATION",
+      "related_roles": [
+        "Board Secretary",
+        "Company Secretary",
+        "Governance Officer",
+        "Committee Secretary",
+        "Board Administrator",
+        "Head of Governance"
+      ],
+      "source_chapters": [],
+      "source_prompt_ids": [],
+      "prerequisites": []
+    },
+    {
+      "competency_id": "BSG-C003",
+      "competency_name": "Verification and Source Fidelity",
+      "description": "Verify AI-supported outputs against authoritative source material.",
+      "professional_domain": "Board Secretariat and Corporate Governance",
+      "level": "FOUNDATION",
+      "related_roles": [
+        "Board Secretary",
+        "Company Secretary",
+        "Governance Officer",
+        "Committee Secretary",
+        "Board Administrator",
+        "Head of Governance"
+      ],
+      "source_chapters": [],
+      "source_prompt_ids": [],
+      "prerequisites": []
+    },
+    {
+      "competency_id": "BSG-C004",
+      "competency_name": "Records Integrity",
+      "description": "Preserve draft, review, approval and official-record distinctions.",
+      "professional_domain": "Board Secretariat and Corporate Governance",
+      "level": "FOUNDATION",
+      "related_roles": [
+        "Board Secretary",
+        "Company Secretary",
+        "Governance Officer",
+        "Committee Secretary",
+        "Board Administrator",
+        "Head of Governance"
+      ],
+      "source_chapters": [],
+      "source_prompt_ids": [],
+      "prerequisites": []
+    },
+    {
+      "competency_id": "BSG-C005",
+      "competency_name": "Structured Governance Prompting",
+      "description": "Construct context-rich prompts with constraints and verification requirements.",
+      "professional_domain": "Board Secretariat and Corporate Governance",
+      "level": "FOUNDATION",
+      "related_roles": [
+        "Board Secretary",
+        "Company Secretary",
+        "Governance Officer",
+        "Committee Secretary",
+        "Board Administrator",
+        "Head of Governance"
+      ],
+      "source_chapters": [],
+      "source_prompt_ids": [],
+      "prerequisites": []
+    },
+    {
+      "competency_id": "BSG-C006",
+      "competency_name": "Professional Judgment",
+      "description": "Recognize where human review, approval or qualified advice is required.",
+      "professional_domain": "Board Secretariat and Corporate Governance",
+      "level": "FOUNDATION",
+      "related_roles": [
+        "Board Secretary",
+        "Company Secretary",
+        "Governance Officer",
+        "Committee Secretary",
+        "Board Administrator",
+        "Head of Governance"
+      ],
+      "source_chapters": [],
+      "source_prompt_ids": [],
+      "prerequisites": []
+    },
+    {
+      "competency_id": "BSG-C007",
+      "competency_name": "AI Output Quality Review",
+      "description": "Review accuracy, completeness, neutrality and unsupported inference.",
+      "professional_domain": "Board Secretariat and Corporate Governance",
+      "level": "FOUNDATION",
+      "related_roles": [
+        "Board Secretary",
+        "Company Secretary",
+        "Governance Officer",
+        "Committee Secretary",
+        "Board Administrator",
+        "Head of Governance"
+      ],
+      "source_chapters": [],
+      "source_prompt_ids": [],
+      "prerequisites": []
+    },
+    {
+      "competency_id": "BSG-C008",
+      "competency_name": "Secretariat Prioritization",
+      "description": "Prioritize recurring governance work by urgency, impact and dependency.",
+      "professional_domain": "Board Secretariat and Corporate Governance",
+      "level": "FOUNDATION",
+      "related_roles": [
+        "Board Secretary",
+        "Company Secretary",
+        "Governance Officer",
+        "Committee Secretary",
+        "Board Administrator",
+        "Head of Governance"
+      ],
+      "source_chapters": [],
+      "source_prompt_ids": [],
+      "prerequisites": []
+    },
+    {
+      "competency_id": "BSG-C009",
+      "competency_name": "Exception Monitoring",
+      "description": "Identify and track overdue, incomplete or blocked governance work.",
+      "professional_domain": "Board Secretariat and Corporate Governance",
+      "level": "FOUNDATION",
+      "related_roles": [
+        "Board Secretary",
+        "Company Secretary",
+        "Governance Officer",
+        "Committee Secretary",
+        "Board Administrator",
+        "Head of Governance"
+      ],
+      "source_chapters": [],
+      "source_prompt_ids": [],
+      "prerequisites": []
+    },
+    {
+      "competency_id": "BSG-C010",
+      "competency_name": "Governance Calendar Management",
+      "description": "Coordinate meetings and related governance milestones.",
+      "professional_domain": "Board Secretariat and Corporate Governance",
+      "level": "FOUNDATION",
+      "related_roles": [
+        "Board Secretary",
+        "Company Secretary",
+        "Governance Officer",
+        "Committee Secretary",
+        "Board Administrator",
+        "Head of Governance"
+      ],
+      "source_chapters": [],
+      "source_prompt_ids": [],
+      "prerequisites": []
+    },
+    {
+      "competency_id": "BSG-C011",
+      "competency_name": "Meeting Readiness",
+      "description": "Assess administrative readiness and verification gaps.",
+      "professional_domain": "Board Secretariat and Corporate Governance",
+      "level": "FOUNDATION",
+      "related_roles": [
+        "Board Secretary",
+        "Company Secretary",
+        "Governance Officer",
+        "Committee Secretary",
+        "Board Administrator",
+        "Head of Governance"
+      ],
+      "source_chapters": [],
+      "source_prompt_ids": [],
+      "prerequisites": []
+    },
+    {
+      "competency_id": "BSG-C012",
+      "competency_name": "Meeting Cycle Control",
+      "description": "Manage dependencies across the end-to-end meeting cycle.",
+      "professional_domain": "Board Secretariat and Corporate Governance",
+      "level": "INTERMEDIATE",
+      "related_roles": [
+        "Board Secretary",
+        "Company Secretary",
+        "Governance Officer",
+        "Committee Secretary",
+        "Board Administrator",
+        "Head of Governance"
+      ],
+      "source_chapters": [],
+      "source_prompt_ids": [],
+      "prerequisites": []
+    },
+    {
+      "competency_id": "BSG-C013",
+      "competency_name": "Agenda Coordination",
+      "description": "Structure and coordinate agenda development.",
+      "professional_domain": "Board Secretariat and Corporate Governance",
+      "level": "FOUNDATION",
+      "related_roles": [
+        "Board Secretary",
+        "Company Secretary",
+        "Governance Officer",
+        "Committee Secretary",
+        "Board Administrator",
+        "Head of Governance"
+      ],
+      "source_chapters": [],
+      "source_prompt_ids": [],
+      "prerequisites": []
+    },
+    {
+      "competency_id": "BSG-C014",
+      "competency_name": "Board Paper Coordination",
+      "description": "Request, track and coordinate board papers.",
+      "professional_domain": "Board Secretariat and Corporate Governance",
+      "level": "FOUNDATION",
+      "related_roles": [
+        "Board Secretary",
+        "Company Secretary",
+        "Governance Officer",
+        "Committee Secretary",
+        "Board Administrator",
+        "Head of Governance"
+      ],
+      "source_chapters": [],
+      "source_prompt_ids": [],
+      "prerequisites": []
+    },
+    {
+      "competency_id": "BSG-C015",
+      "competency_name": "Board Pack Quality Control",
+      "description": "Review completeness, version and distribution readiness.",
+      "professional_domain": "Board Secretariat and Corporate Governance",
+      "level": "INTERMEDIATE",
+      "related_roles": [
+        "Board Secretary",
+        "Company Secretary",
+        "Governance Officer",
+        "Committee Secretary",
+        "Board Administrator",
+        "Head of Governance"
+      ],
+      "source_chapters": [],
+      "source_prompt_ids": [],
+      "prerequisites": []
+    },
+    {
+      "competency_id": "BSG-C016",
+      "competency_name": "Minutes Drafting",
+      "description": "Produce evidence-constrained draft minutes from verified information.",
+      "professional_domain": "Board Secretariat and Corporate Governance",
+      "level": "FOUNDATION",
+      "related_roles": [
+        "Board Secretary",
+        "Company Secretary",
+        "Governance Officer",
+        "Committee Secretary",
+        "Board Administrator",
+        "Head of Governance"
+      ],
+      "source_chapters": [],
+      "source_prompt_ids": [],
+      "prerequisites": []
+    },
+    {
+      "competency_id": "BSG-C017",
+      "competency_name": "Decision and Resolution Control",
+      "description": "Distinguish discussion, recommendation, decision and resolution states.",
+      "professional_domain": "Board Secretariat and Corporate Governance",
+      "level": "INTERMEDIATE",
+      "related_roles": [
+        "Board Secretary",
+        "Company Secretary",
+        "Governance Officer",
+        "Committee Secretary",
+        "Board Administrator",
+        "Head of Governance"
+      ],
+      "source_chapters": [],
+      "source_prompt_ids": [],
+      "prerequisites": []
+    },
+    {
+      "competency_id": "BSG-C018",
+      "competency_name": "Action Tracking",
+      "description": "Track actions, owners, deadlines, evidence and closure.",
+      "professional_domain": "Board Secretariat and Corporate Governance",
+      "level": "FOUNDATION",
+      "related_roles": [
+        "Board Secretary",
+        "Company Secretary",
+        "Governance Officer",
+        "Committee Secretary",
+        "Board Administrator",
+        "Head of Governance"
+      ],
+      "source_chapters": [],
+      "source_prompt_ids": [],
+      "prerequisites": []
+    },
+    {
+      "competency_id": "BSG-C019",
+      "competency_name": "Committee Coordination",
+      "description": "Support committee workflows and committee-to-board reporting.",
+      "professional_domain": "Board Secretariat and Corporate Governance",
+      "level": "INTERMEDIATE",
+      "related_roles": [
+        "Board Secretary",
+        "Company Secretary",
+        "Governance Officer",
+        "Committee Secretary",
+        "Board Administrator",
+        "Head of Governance"
+      ],
+      "source_chapters": [],
+      "source_prompt_ids": [],
+      "prerequisites": []
+    },
+    {
+      "competency_id": "BSG-C020",
+      "competency_name": "Director Support",
+      "description": "Coordinate director information and support workflows.",
+      "professional_domain": "Board Secretariat and Corporate Governance",
+      "level": "INTERMEDIATE",
+      "related_roles": [
+        "Board Secretary",
+        "Company Secretary",
+        "Governance Officer",
+        "Committee Secretary",
+        "Board Administrator",
+        "Head of Governance"
+      ],
+      "source_chapters": [],
+      "source_prompt_ids": [],
+      "prerequisites": []
+    },
+    {
+      "competency_id": "BSG-C021",
+      "competency_name": "Governance Records Management",
+      "description": "Maintain controlled governance records.",
+      "professional_domain": "Board Secretariat and Corporate Governance",
+      "level": "FOUNDATION",
+      "related_roles": [
+        "Board Secretary",
+        "Company Secretary",
+        "Governance Officer",
+        "Committee Secretary",
+        "Board Administrator",
+        "Head of Governance"
+      ],
+      "source_chapters": [],
+      "source_prompt_ids": [],
+      "prerequisites": []
+    },
+    {
+      "competency_id": "BSG-C022",
+      "competency_name": "Register Maintenance",
+      "description": "Review and maintain governance registers without inventing facts.",
+      "professional_domain": "Board Secretariat and Corporate Governance",
+      "level": "INTERMEDIATE",
+      "related_roles": [
+        "Board Secretary",
+        "Company Secretary",
+        "Governance Officer",
+        "Committee Secretary",
+        "Board Administrator",
+        "Head of Governance"
+      ],
+      "source_chapters": [],
+      "source_prompt_ids": [],
+      "prerequisites": []
+    },
+    {
+      "competency_id": "BSG-C023",
+      "competency_name": "Compliance Support",
+      "description": "Track verified compliance obligations and evidence.",
+      "professional_domain": "Board Secretariat and Corporate Governance",
+      "level": "INTERMEDIATE",
+      "related_roles": [
+        "Board Secretary",
+        "Company Secretary",
+        "Governance Officer",
+        "Committee Secretary",
+        "Board Administrator",
+        "Head of Governance"
+      ],
+      "source_chapters": [],
+      "source_prompt_ids": [],
+      "prerequisites": []
+    },
+    {
+      "competency_id": "BSG-C024",
+      "competency_name": "Governance Correspondence",
+      "description": "Prepare precise, controlled and records-ready correspondence.",
+      "professional_domain": "Board Secretariat and Corporate Governance",
+      "level": "FOUNDATION",
+      "related_roles": [
+        "Board Secretary",
+        "Company Secretary",
+        "Governance Officer",
+        "Committee Secretary",
+        "Board Administrator",
+        "Head of Governance"
+      ],
+      "source_chapters": [],
+      "source_prompt_ids": [],
+      "prerequisites": []
+    },
+    {
+      "competency_id": "BSG-C025",
+      "competency_name": "Sensitive Communication",
+      "description": "Handle confidential and restricted governance communication appropriately.",
+      "professional_domain": "Board Secretariat and Corporate Governance",
+      "level": "INTERMEDIATE",
+      "related_roles": [
+        "Board Secretary",
+        "Company Secretary",
+        "Governance Officer",
+        "Committee Secretary",
+        "Board Administrator",
+        "Head of Governance"
+      ],
+      "source_chapters": [],
+      "source_prompt_ids": [],
+      "prerequisites": []
+    },
+    {
+      "competency_id": "BSG-C026",
+      "competency_name": "Board Evaluation Administration",
+      "description": "Support evaluation administration without fabricating feedback.",
+      "professional_domain": "Board Secretariat and Corporate Governance",
+      "level": "INTERMEDIATE",
+      "related_roles": [
+        "Board Secretary",
+        "Company Secretary",
+        "Governance Officer",
+        "Committee Secretary",
+        "Board Administrator",
+        "Head of Governance"
+      ],
+      "source_chapters": [],
+      "source_prompt_ids": [],
+      "prerequisites": []
+    },
+    {
+      "competency_id": "BSG-C027",
+      "competency_name": "Director Induction",
+      "description": "Coordinate structured director induction workflows.",
+      "professional_domain": "Board Secretariat and Corporate Governance",
+      "level": "INTERMEDIATE",
+      "related_roles": [
+        "Board Secretary",
+        "Company Secretary",
+        "Governance Officer",
+        "Committee Secretary",
+        "Board Administrator",
+        "Head of Governance"
+      ],
+      "source_chapters": [],
+      "source_prompt_ids": [],
+      "prerequisites": []
+    },
+    {
+      "competency_id": "BSG-C028",
+      "competency_name": "Governance Risk Awareness",
+      "description": "Identify issues requiring verification or escalation.",
+      "professional_domain": "Board Secretariat and Corporate Governance",
+      "level": "INTERMEDIATE",
+      "related_roles": [
+        "Board Secretary",
+        "Company Secretary",
+        "Governance Officer",
+        "Committee Secretary",
+        "Board Administrator",
+        "Head of Governance"
+      ],
+      "source_chapters": [],
+      "source_prompt_ids": [],
+      "prerequisites": []
+    },
+    {
+      "competency_id": "BSG-C029",
+      "competency_name": "Conflict Awareness",
+      "description": "Handle declared and potential conflict information without unsupported conclusions.",
+      "professional_domain": "Board Secretariat and Corporate Governance",
+      "level": "INTERMEDIATE",
+      "related_roles": [
+        "Board Secretary",
+        "Company Secretary",
+        "Governance Officer",
+        "Committee Secretary",
+        "Board Administrator",
+        "Head of Governance"
+      ],
+      "source_chapters": [],
+      "source_prompt_ids": [],
+      "prerequisites": []
+    },
+    {
+      "competency_id": "BSG-C030",
+      "competency_name": "Governance Document Review",
+      "description": "Structure governance-document review and identify verification questions.",
+      "professional_domain": "Board Secretariat and Corporate Governance",
+      "level": "INTERMEDIATE",
+      "related_roles": [
+        "Board Secretary",
+        "Company Secretary",
+        "Governance Officer",
+        "Committee Secretary",
+        "Board Administrator",
+        "Head of Governance"
+      ],
+      "source_chapters": [],
+      "source_prompt_ids": [],
+      "prerequisites": []
+    },
+    {
+      "competency_id": "BSG-C031",
+      "competency_name": "Workflow Prompt Chaining",
+      "description": "Connect prompts through controlled quality gates.",
+      "professional_domain": "Board Secretariat and Corporate Governance",
+      "level": "INTERMEDIATE",
+      "related_roles": [
+        "Board Secretary",
+        "Company Secretary",
+        "Governance Officer",
+        "Committee Secretary",
+        "Board Administrator",
+        "Head of Governance"
+      ],
+      "source_chapters": [],
+      "source_prompt_ids": [],
+      "prerequisites": []
+    },
+    {
+      "competency_id": "BSG-C032",
+      "competency_name": "End-to-End Governance Workflow Control",
+      "description": "Design controlled secretariat systems with dependencies and verification gates.",
+      "professional_domain": "Board Secretariat and Corporate Governance",
+      "level": "SENIOR",
+      "related_roles": [
+        "Board Secretary",
+        "Company Secretary",
+        "Governance Officer",
+        "Committee Secretary",
+        "Board Administrator",
+        "Head of Governance"
+      ],
+      "source_chapters": [],
+      "source_prompt_ids": [],
+      "prerequisites": []
+    },
+    {
+      "competency_id": "BSG-C033",
+      "competency_name": "Controlled AI Adoption",
+      "description": "Assess readiness and phase AI use across secretariat workflows.",
+      "professional_domain": "Board Secretariat and Corporate Governance",
+      "level": "SENIOR",
+      "related_roles": [
+        "Board Secretary",
+        "Company Secretary",
+        "Governance Officer",
+        "Committee Secretary",
+        "Board Administrator",
+        "Head of Governance"
+      ],
+      "source_chapters": [],
+      "source_prompt_ids": [],
+      "prerequisites": []
+    },
+    {
+      "competency_id": "BSG-C034",
+      "competency_name": "Secretariat AI Standards and Quality Controls",
+      "description": "Design operational standards, review tiers and controls.",
+      "professional_domain": "Board Secretariat and Corporate Governance",
+      "level": "SENIOR",
+      "related_roles": [
+        "Board Secretary",
+        "Company Secretary",
+        "Governance Officer",
+        "Committee Secretary",
+        "Board Administrator",
+        "Head of Governance"
+      ],
+      "source_chapters": [],
+      "source_prompt_ids": [],
+      "prerequisites": []
+    },
+    {
+      "competency_id": "BSG-C035",
+      "competency_name": "AI-Enabled Secretariat Continuous Improvement",
+      "description": "Measure, standardize and improve AI-supported governance operations.",
+      "professional_domain": "Board Secretariat and Corporate Governance",
+      "level": "SENIOR",
+      "related_roles": [
+        "Board Secretary",
+        "Company Secretary",
+        "Governance Officer",
+        "Committee Secretary",
+        "Board Administrator",
+        "Head of Governance"
+      ],
+      "source_chapters": [],
+      "source_prompt_ids": [],
+      "prerequisites": []
+    }
+  ]
+}
